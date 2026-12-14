@@ -402,4 +402,16 @@ window.PORTFOLIO_PROJECTS = [
     tags: ["Parcel tracking", "Shipment booking", "Rate calculator", "Dashboard"],
     featured: false
   }
+  ,{
+    id: "agromart",
+    name: "AgroMart",
+    category: "Agriculture & Marketplace",
+    type: "Farm produce marketplace",
+    description: "A complete Bangladesh agriculture marketplace with 18 live harvest listings (search/filter/sort, seller enquiries, wishlist), daily haat market prices with 7-day trend charts and price alerts, a free seller listing flow, cart and checkout with order tracking, and full accounts with a personal dashboard.",
+    image: "images/agromart.jpg",
+    imageAlt: "Terraced rice fields on AgroMart",
+    url: "https://mdtamimhasan4375-prog.github.io/agromart/",
+    tags: ["Marketplace", "Market prices", "Sell listings", "Checkout"],
+    featured: false
+  }
 ];
