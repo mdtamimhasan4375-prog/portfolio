@@ -199,4 +199,17 @@ window.PORTFOLIO_PROJECTS = [
     tags: ["Seat maps", "QR e-tickets", "Promo checkout", "Organizer tools"],
     featured: false
   }
+  ,
+  {
+    id: "kindhands",
+    name: "KindHands Foundation",
+    category: "Charity & NGO",
+    type: "Charity & NGO platform",
+    description: "A complete charity platform with twelve live appeals and progress tracking, an impact-tied donation flow with monthly giving, fee cover and dedications, volunteer roles and applications, transparency reports with field stories, and a donor dashboard with receipts and monthly-gift controls.",
+    image: "images/kindhands.jpg",
+    imageAlt: "Volunteers handing supplies to neighbours at a relief table",
+    url: "https://mdtamimhasan4375-prog.github.io/kindhands/",
+    tags: ["Donations", "Monthly giving", "Volunteering", "Donor dashboard"],
+    featured: false
+  }
 ];
