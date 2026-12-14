@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MD Tamim Hasan — Website Designer & Digital Marketer</title>
+<meta name="description" content="Portfolio of MD Tamim Hasan: complete, responsive websites across SaaS, e-commerce, food, health, real estate, education and fitness — plus digital marketing and data entry services.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%236d5cff'/%3E%3Ctext x='32' y='42' font-family='Arial' font-size='28' font-weight='700' fill='white' text-anchor='middle'%3ET%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+<script>
+  // Apply the saved theme before first paint to avoid a flash.
+  (function () {
+    try {
+      var saved = localStorage.getItem("tamim-portfolio-theme");
+      if (saved === "light" || saved === "dark") document.documentElement.dataset.theme = saved;
+      else if (window.matchMedia("(prefers-color-scheme: light)").matches) document.documentElement.dataset.theme = "light";
+    } catch (e) { /* storage unavailable: keep default */ }
+  })();
+</script>
+</head>
+<body>
+<a class="skip-link" href="#projects">Skip to projects</a>
+<div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+<header class="site-header" id="siteHeader">
+  <div class="container nav-wrap">
+    <a class="brand" href="#top" aria-label="MD Tamim Hasan — home">
+      <span class="brand-mark" aria-hidden="true">T</span>
+      <span class="brand-text">MD Tamim Hasan<small>Websites · Marketing · Data</small></span>
+    </a>
+    <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+      <a href="#projects" data-spy="projects">Projects</a>
+      <a href="#services" data-spy="services">Services</a>
+      <a href="#process" data-spy="process">Process</a>
+      <a href="#about" data-spy="about">About</a>
+      <a href="#faq" data-spy="faq">FAQ</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="icon-btn" id="themeToggle" type="button" aria-label="Switch colour theme" title="Switch colour theme">
+        <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 17a5 5 0 1 1 0-10 5 5 0 0 1 0 10Zm0-15v2m0 16v2M2 12h2m16 0h2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4m0-14.2-1.4 1.4M6.3 17.7l-1.4 1.4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 13.5A8.5 8.5 0 1 1 10.5 4a7 7 0 0 0 9.5 9.5Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      </button>
+      <a class="btn btn-primary btn-small nav-cta" href="#contact">Hire me</a>
+      <button class="icon-btn menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mainNav">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <!-- ============ HERO ============ -->
+  <section class="hero">
+    <div class="hero-glow hero-glow-a" aria-hidden="true"></div>
+    <div class="hero-glow hero-glow-b" aria-hidden="true"></div>
+    <div class="container hero-grid">
+      <div class="hero-copy reveal">
+        <p class="eyebrow"><span class="pulse-dot" aria-hidden="true"></span> Available for freelance projects worldwide</p>
+        <h1>I build complete websites that <span class="gradient-text">work beautifully</span> on every screen.</h1>
+        <p class="hero-lead">I'm <strong>MD Tamim Hasan</strong>, a website designer and digital marketer from Bangladesh. I design and build full, polished web experiences — storefronts, dashboards, booking systems, learning platforms and more — and support them with marketing and accurate data work.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#projects">Explore my projects
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a class="btn btn-ghost" href="mailto:mdtamimhasan4375@gmail.com">Email me directly</a>
+        </div>
+        <ul class="hero-skills" aria-label="Core skills">
+          <li>Website Design</li><li>Digital Marketing</li><li>Data Entry</li><li>Responsive UI</li>
+        </ul>
+      </div>
+      <div class="hero-visual reveal">
+        <figure class="hero-card">
+          <img src="images/hero-workspace.jpg" alt="Laptop on a bright desk showing website code in an editor" width="940" height="627" fetchpriority="high">
+          <figcaption class="hero-card-badge">
+            <strong><span data-count-projects>7</span> live websites</strong>
+            <span>Each one a complete, working project — open any of them below.</span>
+          </figcaption>
+        </figure>
+        <div class="floating-chip chip-a" aria-hidden="true">Search · Filter · Sort</div>
+        <div class="floating-chip chip-b" aria-hidden="true">Mobile-first design</div>
+      </div>
+    </div>
+    <div class="container">
+      <dl class="stats reveal" aria-label="Portfolio highlights">
+        <div><dt><span class="counter" data-count-projects>7</span></dt><dd>Live published websites</dd></div>
+        <div><dt><span class="counter" data-counter="7">0</span></dt><dd>Different industries covered</dd></div>
+        <div><dt><span class="counter" data-counter="3">0</span></dt><dd>Core services offered</dd></div>
+        <div><dt><span class="counter" data-counter="100">0</span>%</dt><dd>Responsive, phone-tested layouts</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- ============ PROJECTS ============ -->
+  <section class="section" id="projects">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">Selected work</p>
+        <h2>Live projects, ready to explore</h2>
+        <p>Every project below is published and working. Search by name or feature, filter by category, sort the list — then click any card to open the real website in a new tab.</p>
+      </div>
+
+      <div class="project-tools reveal" role="search">
+        <label class="search-box">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-3.5-3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          <span class="sr-only">Search projects</span>
+          <input type="search" id="projectSearch" placeholder="Search projects, categories or features…" autocomplete="off">
+          <button type="button" id="clearSearch" class="clear-search" aria-label="Clear search" hidden>×</button>
+        </label>
+        <label class="sort-box">
+          <span>Sort</span>
+          <select id="projectSort" aria-label="Sort projects">
+            <option value="featured">Featured first</option>
+            <option value="name-asc">Name A–Z</option>
+            <option value="name-desc">Name Z–A</option>
+            <option value="category">Category A–Z</option>
+          </select>
+        </label>
+      </div>
+      <div class="filter-chips reveal" id="filterChips" role="group" aria-label="Filter projects by category"></div>
+      <p class="result-count" id="resultCount" aria-live="polite"></p>
+
+      <div class="project-grid" id="projectGrid"></div>
+      <div class="empty-state" id="emptyState" hidden>
+        <h3>No projects match that search</h3>
+        <p>Try a different keyword, or clear the search and filters to see the full collection again.</p>
+        <button class="btn btn-primary" type="button" id="resetFilters">Show all projects</button>
+      </div>
+      <noscript><p class="noscript-note">Enable JavaScript to browse the project collection, or email <a href="mailto:mdtamimhasan4375@gmail.com">mdtamimhasan4375@gmail.com</a> for direct links.</p></noscript>
+    </div>
+  </section>
+
+  <!-- ============ SERVICES ============ -->
+  <section class="section section-alt" id="services">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">Services</p>
+        <h2>What I can do for your business</h2>
+        <p>Three focused services that work together: a website that looks right, marketing that brings people to it, and clean data behind the scenes.</p>
+      </div>
+      <div class="bento">
+        <article class="service-card service-large reveal">
+          <div class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 8h18M8 21h8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></div>
+          <h3>Website Design &amp; Build</h3>
+          <p>Complete, original websites designed around your brand — not half-finished pages. Landing pages, online stores, dashboards, booking systems, course platforms and business sites, each finished end to end.</p>
+          <ul class="check-list">
+            <li>Responsive design that works on phones, tablets and desktops</li>
+            <li>Working search, filters, forms, carts and account areas</li>
+            <li>Dark and light themes, smooth animation, fast loading</li>
+            <li>Published live with a shareable link you can open anywhere</li>
+          </ul>
+          <a class="text-link" href="#projects">See live examples above →</a>
+        </article>
+        <article class="service-card reveal">
+          <div class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 19V5m0 14h16M8 15v-4m4 4V8m4 7v-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></div>
+          <h3>Digital Marketing</h3>
+          <p>Practical promotion that helps the right people find your business: social media content, page setup and campaigns planned around clear goals.</p>
+          <ul class="check-list">
+            <li>Social media pages &amp; content planning</li>
+            <li>Campaign setup and audience targeting</li>
+            <li>Clear reporting on what is working</li>
+          </ul>
+        </article>
+        <article class="service-card reveal">
+          <div class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="7" ry="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M5 5v14c0 1.7 3.1 3 7 3s7-1.3 7-3V5M5 12c0 1.7 3.1 3 7 3s7-1.3 7-3" fill="none" stroke="currentColor" stroke-width="2"/></svg></div>
+          <h3>Data Entry &amp; Organisation</h3>
+          <p>Accurate, tidy data work you can rely on — spreadsheets, product listings, research lists and records cleaned, checked and delivered on time.</p>
+          <ul class="check-list">
+            <li>Spreadsheet entry, cleaning &amp; formatting</li>
+            <li>Product and catalogue uploads</li>
+            <li>Web research and lead lists</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PROCESS ============ -->
+  <section class="section" id="process">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">How I work</p>
+        <h2>A clear process, from first message to live link</h2>
+        <p>You always know what stage your project is at, and you test the real result on your own phone before we call it done.</p>
+      </div>
+      <ol class="process-grid">
+        <li class="process-card reveal"><span class="step-num">01</span><h3>Understand</h3><p>We talk through your goal, your audience and the pages or features you need. I confirm the scope in writing before starting.</p></li>
+        <li class="process-card reveal"><span class="step-num">02</span><h3>Design</h3><p>I research what works for your type of website, then design an original layout, colours and content structure around your brand.</p></li>
+        <li class="process-card reveal"><span class="step-num">03</span><h3>Build</h3><p>The full site is built with every system it needs — navigation, search, forms, accounts and responsive layouts for every screen.</p></li>
+        <li class="process-card reveal"><span class="step-num">04</span><h3>Test &amp; publish</h3><p>Every button and link is checked, the site goes live, and you receive the verified link to test yourself. Feedback is refined until it feels right.</p></li>
+      </ol>
+
+      <div class="commitments reveal">
+        <h3>What you can expect from working with me</h3>
+        <div class="commitment-grid">
+          <div><h4>Complete, not half-finished</h4><p>Every project is delivered as a finished whole — all pages, systems and details included, nothing left as a rough draft.</p></div>
+          <div><h4>Honest progress</h4><p>I report exactly which stage is done and which is not, and I never call something finished before it truly works.</p></div>
+          <div><h4>Tested where you will use it</h4><p>Links are opened and verified live, and layouts are checked at phone size — the same way you and your customers will see them.</p></div>
+          <div><h4>Original work</h4><p>Designs, brand names and content are created for your project, with properly licensed photography throughout.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="section section-alt" id="about">
+    <div class="container about-grid">
+      <div class="reveal">
+        <p class="eyebrow">About</p>
+        <h2>Hello, I'm Tamim</h2>
+        <p>I'm a freelance website designer and digital marketer based in Bangladesh, working with clients online wherever they are. My focus is simple: build websites that feel complete and professional from the first click, and support businesses with the marketing and data work that keeps them growing.</p>
+        <p>The projects on this page show the range I work in — analytics dashboards, fashion e-commerce, restaurants, healthcare, real estate, online learning and fitness. Each one was designed, built, tested and published as a full working website, and the collection keeps growing.</p>
+        <div class="about-actions">
+          <a class="btn btn-primary" href="#contact">Start a project</a>
+          <button class="btn btn-ghost" type="button" id="copyEmail">Copy my email</button>
+        </div>
+      </div>
+      <div class="skill-panels reveal">
+        <div class="skill-panel">
+          <h3>Website design</h3>
+          <div class="tag-cloud"><span>HTML &amp; CSS</span><span>JavaScript</span><span>Responsive UI</span><span>Dashboards</span><span>E-commerce</span><span>Booking systems</span><span>GitHub Pages</span></div>
+        </div>
+        <div class="skill-panel">
+          <h3>Digital marketing</h3>
+          <div class="tag-cloud"><span>Social media</span><span>Content planning</span><span>Campaigns</span><span>Audience research</span><span>Page management</span></div>
+        </div>
+        <div class="skill-panel">
+          <h3>Data entry</h3>
+          <div class="tag-cloud"><span>Spreadsheets</span><span>Data cleaning</span><span>Product listings</span><span>Web research</span><span>Accuracy checks</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FAQ ============ -->
+  <section class="section" id="faq">
+    <div class="container narrow">
+      <div class="section-head reveal">
+        <p class="eyebrow">FAQ</p>
+        <h2>Common questions</h2>
+      </div>
+      <div class="faq-list reveal">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">What kinds of websites can you build?<span class="faq-icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>Business and landing pages, online stores, dashboards, restaurant and booking sites, clinic and appointment platforms, real estate listings, course platforms, gym sites and more. The live projects above show several of these — if your idea is different, ask and I will tell you honestly whether I can build it well.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">Will my website work properly on phones?<span class="faq-icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>Yes. Every site is designed responsively and checked at phone size before delivery, because most visitors will open it on a mobile screen. Menus, cards, forms and buttons are all built to stay easy to use on small displays.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">How do we start, and what do you need from me?<span class="faq-icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>Send a message through the contact section below or by email with a short description of your project. It helps to share your business name, what the site should do, any colours or examples you like, and your timeline. I will reply with the next steps and a clear scope.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">Can you also help with marketing and data work?<span class="faq-icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>Yes — digital marketing and data entry are core services alongside website design. That means one person can build your site, help promote it, and keep its product or customer data accurate and organised.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">How will I receive and check the finished website?<span class="faq-icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>You receive a live link to the published website, which you can open on your phone or computer and test like a real visitor. I verify the link myself before sending it, and we refine anything that does not feel right.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">Do you work with clients outside Bangladesh?<span class="faq-icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>Yes, I work online with clients internationally. Communication is by email and messaging, and I keep progress updates clear so distance never becomes a problem.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="section section-alt" id="contact">
+    <div class="container contact-grid">
+      <div class="reveal">
+        <p class="eyebrow">Contact</p>
+        <h2>Let's build something complete</h2>
+        <p>Tell me about your project — a new website, marketing support, or data work. The fastest way to reach me is email; I read every message personally.</p>
+        <a class="email-card" href="mailto:mdtamimhasan4375@gmail.com">
+          <span class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="m3 7 9 6 9-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span>
+          <span><small>Email me at</small><strong>mdtamimhasan4375@gmail.com</strong></span>
+          <span class="email-arrow" aria-hidden="true">→</span>
+        </a>
+        <ul class="contact-points">
+          <li>Based in Bangladesh, working with clients worldwide</li>
+          <li>Website design · Digital marketing · Data entry</li>
+          <li>Replies with clear next steps, not vague promises</li>
+        </ul>
+      </div>
+      <form class="contact-form reveal" id="contactForm" novalidate>
+        <h3>Send a project enquiry</h3>
+        <div class="form-row">
+          <label>Your name
+            <input type="text" id="fieldName" name="name" placeholder="e.g. Sarah Ahmed" autocomplete="name">
+            <small class="field-error" id="errorName"></small>
+          </label>
+          <label>Your email
+            <input type="email" id="fieldEmail" name="email" placeholder="you@example.com" autocomplete="email">
+            <small class="field-error" id="errorEmail"></small>
+          </label>
+        </div>
+        <label>What do you need?
+          <select id="fieldService" name="service">
+            <option value="Website design">Website design</option>
+            <option value="Digital marketing">Digital marketing</option>
+            <option value="Data entry">Data entry</option>
+            <option value="Something else">Something else</option>
+          </select>
+        </label>
+        <label>Project details
+          <textarea id="fieldMessage" name="message" rows="5" placeholder="Tell me about your project: what it is, what it should do, and your timeline…"></textarea>
+          <small class="field-error" id="errorMessage"></small>
+        </label>
+        <button class="btn btn-primary btn-block" type="submit" id="submitBtn">Send enquiry</button>
+        <p class="form-note">Submitting opens your email app with the message ready to send to mdtamimhasan4375@gmail.com — just press send there.</p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true">T</span><span class="brand-text">MD Tamim Hasan<small>Websites · Marketing · Data</small></span></a>
+      <p>Complete, responsive websites and practical digital support for businesses everywhere.</p>
+    </div>
+    <nav aria-label="Footer navigation">
+      <h3>Explore</h3>
+      <a href="#projects">Projects</a><a href="#services">Services</a><a href="#process">Process</a><a href="#about">About</a><a href="#faq">FAQ</a>
+    </nav>
+    <div>
+      <h3>Get in touch</h3>
+      <a href="mailto:mdtamimhasan4375@gmail.com">mdtamimhasan4375@gmail.com</a>
+      <a href="#contact">Send a project enquiry</a>
+      <a href="#projects">Browse live projects</a>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <p>© <span id="year">2026</span> MD Tamim Hasan. All projects shown are live and open in a new tab.</p>
+    <a href="#top">Back to top ↑</a>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" type="button" aria-label="Back to top">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+<script src="projects.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

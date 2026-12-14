@@ -1,0 +1,90 @@
+/* Project catalogue for the portfolio hub.
+   To add a new project, copy one object, update every field, and place its
+   image inside the images/ folder. Search, filters, sorting, counts and
+   cards are generated automatically from this array. */
+window.PORTFOLIO_PROJECTS = [
+  {
+    id: "novametrics",
+    name: "NovaMetrics",
+    category: "SaaS & Analytics",
+    type: "SaaS analytics dashboard",
+    description: "A product analytics platform with live-feeling dashboards, charts, reports, team settings and a complete account area for data-driven teams.",
+    image: "images/novametrics.jpg",
+    imageAlt: "Laptop showing an analytics dashboard with charts and metrics",
+    url: "https://mdtamimhasan4375-prog.github.io/novametrics/",
+    tags: ["Dashboard", "Charts", "Reports", "Account area"],
+    featured: true
+  },
+  {
+    id: "velvet-thread",
+    name: "Velvet Thread",
+    category: "E-commerce",
+    type: "Fashion e-commerce store",
+    description: "A complete fashion storefront with product browsing, search and filters, wishlist, cart, checkout flow and customer account pages.",
+    image: "images/velvet-thread.jpg",
+    imageAlt: "Clothing rails inside a modern fashion store",
+    url: "https://mdtamimhasan4375-prog.github.io/velvetthread/",
+    tags: ["Storefront", "Cart", "Checkout", "Wishlist"],
+    featured: true
+  },
+  {
+    id: "saffron-house",
+    name: "Saffron House",
+    category: "Food & Hospitality",
+    type: "Restaurant & food delivery",
+    description: "A warm restaurant experience with a full menu, dish discovery, ordering flow, table booking and customer account features.",
+    image: "images/saffron-house.jpg",
+    imageAlt: "Chef carefully plating a gourmet restaurant dish",
+    url: "https://mdtamimhasan4375-prog.github.io/saffronhouse/",
+    tags: ["Menu", "Ordering", "Reservations", "Delivery"],
+    featured: true
+  },
+  {
+    id: "pulsecare",
+    name: "PulseCare",
+    category: "Health",
+    type: "Telemedicine & clinic appointments",
+    description: "A patient-friendly healthcare platform for finding doctors, booking appointments and managing visits from a personal dashboard.",
+    image: "images/pulsecare.jpg",
+    imageAlt: "Doctor holding a video consultation from a laptop",
+    url: "https://mdtamimhasan4375-prog.github.io/pulsecare/",
+    tags: ["Doctors", "Appointments", "Patient dashboard", "Telehealth"],
+    featured: false
+  },
+  {
+    id: "estatevista",
+    name: "EstateVista",
+    category: "Real Estate",
+    type: "Real estate listings",
+    description: "A property marketplace with rich listings, location and price filters, saved homes, viewing requests and agent contact flows.",
+    image: "images/estatevista.jpg",
+    imageAlt: "Modern house with a landscaped garden under a blue sky",
+    url: "https://mdtamimhasan4375-prog.github.io/estatevista/",
+    tags: ["Listings", "Filters", "Saved homes", "Viewings"],
+    featured: false
+  },
+  {
+    id: "learnloop",
+    name: "LearnLoop",
+    category: "Education",
+    type: "LMS & online courses",
+    description: "An online learning platform with course discovery, enrolment, lesson progress, quizzes and a learner dashboard that keeps study on track.",
+    image: "images/learnloop.jpg",
+    imageAlt: "Student learning online with a tablet and notebook",
+    url: "https://mdtamimhasan4375-prog.github.io/learnloop/",
+    tags: ["Courses", "Progress", "Quizzes", "Learner dashboard"],
+    featured: false
+  },
+  {
+    id: "fitforge",
+    name: "FitForge",
+    category: "Fitness",
+    type: "Gym & fitness coaching",
+    description: "An energetic gym and coaching site with programmes, class schedules, trainer profiles, membership plans and member account features.",
+    image: "images/fitforge.jpg",
+    imageAlt: "Athlete training with a plyometric box in a gym",
+    url: "https://mdtamimhasan4375-prog.github.io/fitforge/",
+    tags: ["Programmes", "Classes", "Trainers", "Membership"],
+    featured: false
+  }
+];
