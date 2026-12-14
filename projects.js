@@ -147,5 +147,17 @@ window.PORTFOLIO_PROJECTS = [
     url: "https://mdtamimhasan4375-prog.github.io/northbank/",
     tags: ["Banking dashboard", "Cards", "Loan calculator", "Savings goals"],
     featured: false
+  },
+  {
+    id: "hirebridge",
+    name: "HireBridge",
+    category: "Jobs & Careers",
+    type: "Job portal",
+    description: "A complete job portal with salary-transparent listings, search and filters, company profiles, a two-minute apply flow, employer job posting with live preview, career advice and a candidate dashboard tracking applications, saved jobs and alerts.",
+    image: "images/hirebridge.jpg",
+    imageAlt: "Professionals collaborating in a bright modern office",
+    url: "https://mdtamimhasan4375-prog.github.io/hirebridge/",
+    tags: ["Job search", "Applications", "Company profiles", "Employer posting"],
+    featured: false
   }
 ];
