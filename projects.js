@@ -249,4 +249,17 @@ window.PORTFOLIO_PROJECTS = [
     tags: ["Online booking", "Stylists", "Packages", "Gift cards"],
     featured: false
   }
+  ,
+  {
+    id: "pawnest",
+    name: "PawNest",
+    category: "Pet Care & Veterinary",
+    type: "Pet care & veterinary hospital website",
+    description: "A complete pet hospital and care studio with 18 services, 8 vet profiles, a four-step booking flow with time slots, add-ons and promo codes, wellness plans, a pet shop with cart checkout, pet profiles with health reminders and a client dashboard.",
+    image: "images/pawnest.jpg",
+    imageAlt: "Pet parent cuddling a small dog at the PawNest clinic",
+    url: "https://mdtamimhasan4375-prog.github.io/pawnest/",
+    tags: ["Vet booking", "Wellness plans", "Pet shop", "Pet dashboard"],
+    featured: false
+  }
 ];
