@@ -275,4 +275,17 @@ window.PORTFOLIO_PROJECTS = [
     tags: ["Grocery delivery", "Weekly boxes", "Slot checkout", "Order tracking"],
     featured: false
   }
+  ,
+  {
+    id: "mediplus",
+    name: "MediPlus Care",
+    category: "Health & Pharmacy",
+    type: "Pharmacy website",
+    description: "A complete pharmacy site with 28 medicines and care products showing generic names, pack sizes and Rx marking, prescription upload with pharmacist verification, a refill calculator and reminder plans, health-service booking, store directory, promo checkout and a customer dashboard with orders, prescriptions and CarePoints.",
+    image: "images/mediplus.jpg",
+    imageAlt: "Pharmacist helping a customer choose her medication at MediPlus Care",
+    url: "https://mdtamimhasan4375-prog.github.io/mediplus/",
+    tags: ["Prescription upload", "Refill plans", "Health services", "Pharmacy checkout"],
+    featured: false
+  }
 ];
