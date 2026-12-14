@@ -110,5 +110,17 @@ window.PORTFOLIO_PROJECTS = [
     url: "https://mdtamimhasan4375-prog.github.io/azurestay/",
     tags: ["Hotels", "Room booking", "Saved hotels", "Guest dashboard"],
     featured: false
+    },
+  {
+    id: "pixelforge",
+    name: "PixelForge Studio",
+    category: "Agency & Portfolio",
+    type: "Digital agency portfolio",
+    description: "A bold digital agency site with searchable case studies, services, packages with a live quote builder, client accounts and a project dashboard.",
+    image: "images/pixelforge.jpg",
+    imageAlt: "Creative agency team collaborating around a table with laptops",
+    url: "https://mdtamimhasan4375-prog.github.io/pixelforge/",
+    tags: ["Case studies", "Quote builder", "Client dashboard", "Insights"],
+    featured: false
   }
 ];
