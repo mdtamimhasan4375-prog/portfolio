@@ -288,4 +288,16 @@ window.PORTFOLIO_PROJECTS = [
     tags: ["Prescription upload", "Refill plans", "Health services", "Pharmacy checkout"],
     featured: false
   }
+  ,{
+    id: "streamvault",
+    name: "StreamVault",
+    category: "Video & Streaming",
+    type: "Video streaming platform",
+    description: "A complete streaming service with a billboard home, Top 10 and genre rails, Continue Watching, a searchable 27-title catalogue, episode pages with ratings, a full player with seek, speed, subtitles and resume, promo-code plan checkout, up to five profiles including kids, and an account dashboard.",
+    image: "images/streamvault.jpg",
+    imageAlt: "Audience watching a premiere in a dark cinema hall",
+    url: "https://mdtamimhasan4375-prog.github.io/streamvault/",
+    tags: ["Video player", "Profiles", "Plans checkout", "Continue Watching"],
+    featured: false
+  }
 ];
