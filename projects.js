@@ -389,4 +389,17 @@ window.PORTFOLIO_PROJECTS = [
     tags: ["Market table", "Price alerts", "Portfolio & P&L", "Converter"],
     featured: false
   }
+
+  ,{
+    id: "swiftroute",
+    name: "SwiftRoute",
+    category: "Logistics & Courier",
+    type: "Courier / logistics tracking platform",
+    description: "A complete Bangladesh courier and logistics platform with parcel tracking (route map, 7-stage scan timeline and ETA), shipment booking with live price calculation and shipping-label confirmation, a rate calculator, six services including COD and warehousing, and accounts with a personal dashboard, address book and notifications.",
+    image: "images/swiftroute.jpg",
+    imageAlt: "Delivery boxes in a SwiftRoute logistics warehouse",
+    url: "https://mdtamimhasan4375-prog.github.io/swiftroute/",
+    tags: ["Parcel tracking", "Shipment booking", "Rate calculator", "Dashboard"],
+    featured: false
+  }
 ];
