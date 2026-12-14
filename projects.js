@@ -160,4 +160,17 @@ window.PORTFOLIO_PROJECTS = [
     tags: ["Job search", "Applications", "Company profiles", "Employer posting"],
     featured: false
   }
+  ,
+  {
+    id: "dailysignal",
+    name: "DailySignal",
+    category: "News & Media",
+    type: "News portal",
+    description: "A complete digital newspaper with a breaking-news ticker, lead and most-read front page, colour-coded sections, full article pages with comments and bookmarks, a self-updating live blog, author directory, subscription checkout and a personal reader dashboard.",
+    image: "images/dailysignal.jpg",
+    imageAlt: "City skyline under a bright blue sky",
+    url: "https://mdtamimhasan4375-prog.github.io/dailysignal/",
+    tags: ["Breaking news", "Live blog", "Comments", "Subscriptions"],
+    featured: false
+  }
 ];
