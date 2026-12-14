@@ -24,3 +24,4 @@ then verified visually for relevance before use.
 | `azurestay.jpg` | AzureStay card | https://www.pexels.com/photo/aerial-view-of-a-resort-9400920/ | https://images.pexels.com/photos/9400920/pexels-photo-9400920.jpeg?auto=compress&cs=tinysrgb&h=627&fit=crop&w=1200 | Pexels License |
 | `pixelforge.jpg` | PixelForge Studio card | https://www.pexels.com/photo/8117462/ | https://images.pexels.com/photos/8117462/pexels-photo-8117462.jpeg | Pexels License |
 | `echowave.jpg` | EchoWave card | https://www.pexels.com/photo/6782458/ | https://images.pexels.com/photos/6782458/pexels-photo-6782458.jpeg | Pexels License |
+| `northbank.jpg` | NorthBank Digital card | https://www.pexels.com/photo/6801647/ | https://images.pexels.com/photos/6801647/pexels-photo-6801647.jpeg | Pexels License |
