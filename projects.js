@@ -173,4 +173,17 @@ window.PORTFOLIO_PROJECTS = [
     tags: ["Breaking news", "Live blog", "Comments", "Subscriptions"],
     featured: false
   }
+  ,
+  {
+    id: "drivenest",
+    name: "DriveNest",
+    category: "Travel & Transport",
+    type: "Car rental platform",
+    description: "A complete car rental service with a searchable fleet, category chips and filters, car detail pages with live price calculation, booking checkout with extras and promo codes, eight pickup locations and a member dashboard with bookings, favourites and loyalty points.",
+    image: "images/drivenest.jpg",
+    imageAlt: "Adventure 4x4 pickup truck at sunset in the mountains",
+    url: "https://mdtamimhasan4375-prog.github.io/drivenest/",
+    tags: ["Fleet search", "Booking checkout", "Promo codes", "Member dashboard"],
+    featured: false
+  }
 ];
