@@ -25,3 +25,6 @@ then verified visually for relevance before use.
 | `pixelforge.jpg` | PixelForge Studio card | https://www.pexels.com/photo/8117462/ | https://images.pexels.com/photos/8117462/pexels-photo-8117462.jpeg | Pexels License |
 | `echowave.jpg` | EchoWave card | https://www.pexels.com/photo/6782458/ | https://images.pexels.com/photos/6782458/pexels-photo-6782458.jpeg | Pexels License |
 | `northbank.jpg` | NorthBank Digital card | https://www.pexels.com/photo/6801647/ | https://images.pexels.com/photos/6801647/pexels-photo-6801647.jpeg | Pexels License |
+| `drivenest.jpg` | DriveNest card | https://www.pexels.com/photo/1149137/ | https://images.pexels.com/photos/1149137/pexels-photo-1149137.jpeg | Pexels License |
+| `tickettide.jpg` | TicketTide card | https://www.pexels.com/photo/1190297/ | https://images.pexels.com/photos/1190297/pexels-photo-1190297.jpeg | Pexels License |
+| `kindhands.jpg` | KindHands Foundation card | https://www.pexels.com/photo/6646918/ | https://images.pexels.com/photos/6646918/pexels-photo-6646918.jpeg | Pexels License |
