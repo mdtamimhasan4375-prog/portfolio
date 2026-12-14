@@ -337,4 +337,17 @@ window.PORTFOLIO_PROJECTS = [
     tags: ["Editorial magazine", "Subscriptions", "Writing studio", "Reading list"],
     featured: false
   }
+
+  ,{
+    id: "vowvenue",
+    name: "Vow & Venue",
+    category: "Wedding & Events",
+    type: "Wedding planner platform",
+    description: "A complete wedding-planning platform for Bangladesh with 12 partner venues (search/filter/sort, date-availability check and free courtesy holds), 12 vetted vendors with enquiries, 4 transparent packages with an all-in budget estimator, real wedding stories with honest budgets, a filterable gallery, and full planning tools — month-by-month checklist, budget tracker and guest list with RSVP — plus accounts and a personal dashboard.",
+    image: "images/vowvenue.jpg",
+    imageAlt: "Couple at sunset on the beach at a Vow & Venue wedding in Cox's Bazar",
+    url: "https://mdtamimhasan4375-prog.github.io/vowvenue/",
+    tags: ["Venue booking", "Vendor directory", "Budget & guest tools", "Dashboard"],
+    featured: false
+  }
 ];
