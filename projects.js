@@ -98,5 +98,17 @@ window.PORTFOLIO_PROJECTS = [
     url: "https://mdtamimhasan4375-prog.github.io/wanderly/",
     tags: ["Tours", "Booking", "Wishlist", "Traveller dashboard"],
     featured: false
+  }  ,
+  {
+    id: "azurestay",
+    name: "AzureStay",
+    category: "Travel",
+    type: "Hotel booking",
+    description: "A hotel and resort booking platform with destination search, amenity filters, room selection, itemised checkout with promo codes, saved hotels and a bookings dashboard.",
+    image: "images/azurestay.jpg",
+    imageAlt: "Aerial view of a resort with turquoise pools among tropical gardens",
+    url: "https://mdtamimhasan4375-prog.github.io/azurestay/",
+    tags: ["Hotels", "Room booking", "Saved hotels", "Guest dashboard"],
+    featured: false
   }
 ];
