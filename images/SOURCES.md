@@ -32,3 +32,5 @@ then verified visually for relevance before use.
 | `glowhaven.jpg` | GlowHaven card | https://www.pexels.com/photo/853427/ | https://images.pexels.com/photos/853427/pexels-photo-853427.jpeg | Pexels License |
 | `streamvault.jpg` | StreamVault card | https://www.pexels.com/photo/7991329/ | https://images.pexels.com/photos/7991329/pexels-photo-7991329.jpeg | Pexels License |
 | `circlehub.jpg` | CircleHub card | https://www.pexels.com/photo/3184291/ | https://images.pexels.com/photos/3184291/pexels-photo-3184291.jpeg | Pexels License |
+| talksquare.jpg | 3184292 | https://www.pexels.com/photo/3184292/ |
+| vowvenue.jpg | 1024993 | https://www.pexels.com/photo/1024993/ |
