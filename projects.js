@@ -236,5 +236,17 @@ window.PORTFOLIO_PROJECTS = [
     url: "https://mdtamimhasan4375-prog.github.io/buildcore/",
     tags: ["Case studies", "Cost estimator", "Quote booking", "Client portal"],
     featured: false
+  },
+  {
+    id: "glowhaven",
+    name: "GlowHaven",
+    category: "Beauty & Wellness",
+    type: "Salon & spa booking website",
+    description: "A complete salon and spa booking site with eighteen services and honest all-inclusive prices, eight stylist profiles with per-person booking, a four-step appointment flow with add-ons, time slots, promo codes and deposits, packages, gift cards, a gallery, journal and a client dashboard with loyalty points.",
+    image: "images/glowhaven.jpg",
+    imageAlt: "Bright modern salon interior with styling chairs and mirrors",
+    url: "https://mdtamimhasan4375-prog.github.io/glowhaven/",
+    tags: ["Online booking", "Stylists", "Packages", "Gift cards"],
+    featured: false
   }
 ];
