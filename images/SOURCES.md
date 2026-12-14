@@ -1,0 +1,21 @@
+# Image sources
+
+All photographs are from **Pexels** and are used under the
+[Pexels License](https://www.pexels.com/license/) — free to use, including
+commercially, with no attribution required. Files were downloaded locally
+(no hotlinking), resized to a maximum width of 1200px and re-encoded as
+JPEG for the web. No watermarks.
+
+| Local file | Used for | Source (Pexels photo page) | Downloaded file | License |
+|---|---|---|---|---|
+| `hero-workspace.jpg` | Hero | https://www.pexels.com/photo/34804008/ | https://images.pexels.com/photos/34804008/pexels-photo-34804008.jpeg?auto=compress&cs=tinysrgb&h=650&w=940 | Pexels License |
+| `novametrics.jpg` | NovaMetrics card | https://www.pexels.com/photo/7857560/ | https://images.pexels.com/photos/7857560/pexels-photo-7857560.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940 | Pexels License |
+| `velvet-thread.jpg` | Velvet Thread card | https://www.pexels.com/photo/8311885/ | https://images.pexels.com/photos/8311885/pexels-photo-8311885.jpeg?auto=compress&cs=tinysrgb&h=627&fit=crop&w=1200 | Pexels License |
+| `saffron-house.jpg` | Saffron House card | https://www.pexels.com/photo/4253320/ | https://images.pexels.com/photos/4253320/pexels-photo-4253320.jpeg?auto=compress&cs=tinysrgb&w=1200 | Pexels License |
+| `pulsecare.jpg` | PulseCare card | https://www.pexels.com/photo/8376152/ | https://images.pexels.com/photos/8376152/pexels-photo-8376152.jpeg?auto=compress&w=600 | Pexels License |
+| `estatevista.jpg` | EstateVista card | https://www.pexels.com/photo/7031604/ | https://images.pexels.com/photos/7031604/pexels-photo-7031604.jpeg?auto=compress&cs=tinysrgb&w=1920 | Pexels License |
+| `learnloop.jpg` | LearnLoop card | https://www.pexels.com/photo/8055465/ | https://images.pexels.com/photos/8055465/pexels-photo-8055465.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940 | Pexels License |
+| `fitforge.jpg` | FitForge card | https://www.pexels.com/photo/7676553/ | https://images.pexels.com/photos/7676553/pexels-photo-7676553.jpeg?auto=compress&w=1260&h=750&dpr=1 | Pexels License |
+
+Retrieved 2026-12-14 via image search (locators above used byte-for-byte),
+then verified visually for relevance before use.
