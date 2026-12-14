@@ -34,3 +34,4 @@ then verified visually for relevance before use.
 | `circlehub.jpg` | CircleHub card | https://www.pexels.com/photo/3184291/ | https://images.pexels.com/photos/3184291/pexels-photo-3184291.jpeg | Pexels License |
 | talksquare.jpg | 3184292 | https://www.pexels.com/photo/3184292/ |
 | vowvenue.jpg | 1024993 | https://www.pexels.com/photo/1024993/ |
+| lenscraft.jpg | 1024993 | https://www.pexels.com/photo/1024993/ |
