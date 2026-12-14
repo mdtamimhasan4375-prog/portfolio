@@ -414,4 +414,16 @@ window.PORTFOLIO_PROJECTS = [
     tags: ["Marketplace", "Market prices", "Sell listings", "Checkout"],
     featured: false
   }
+  ,{
+    id: "civicserve",
+    name: "CivicServe",
+    category: "Public Services",
+    type: "Public service portal",
+    description: "A complete Riverbend City public service portal with 18 city services (search/filter/sort, document checklists), a 4-step application flow with reference numbers, application and complaint tracking with status timelines, problem reporting, office appointment booking, utility bill lookup and payment with receipts, notices, service centres, and full accounts with a personal dashboard.",
+    image: "images/civicserve.jpg",
+    imageAlt: "Riverbend city skyline over the river at dusk on CivicServe",
+    url: "https://mdtamimhasan4375-prog.github.io/civicserve/",
+    tags: ["Service directory", "Apply & track", "Appointments", "Bill payment"],
+    featured: false
+  }
 ];
