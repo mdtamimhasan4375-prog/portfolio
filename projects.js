@@ -135,4 +135,17 @@ window.PORTFOLIO_PROJECTS = [
     tags: ["Music player", "Playlists", "Premium plans", "Library dashboard"],
     featured: false
   }
+  ,
+  {
+    id: "northbank",
+    name: "NorthBank Digital",
+    category: "Fintech & Banking",
+    type: "Fintech / digital banking platform",
+    description: "A complete digital bank with account and card catalogues, a loan calculator, investing pages and a working dashboard — transfers, bill pay, card freeze, savings goals and searchable transactions.",
+    image: "images/northbank.jpg",
+    imageAlt: "Customer reviewing banking charts on a laptop",
+    url: "https://mdtamimhasan4375-prog.github.io/northbank/",
+    tags: ["Banking dashboard", "Cards", "Loan calculator", "Savings goals"],
+    featured: false
+  }
 ];
