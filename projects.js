@@ -363,4 +363,17 @@ window.PORTFOLIO_PROJECTS = [
     tags: ["Photo gallery", "Lightbox & EXIF", "Session booking", "Print store"],
     featured: false
   }
+
+  ,{
+    id: "nexusplay",
+    name: "NexusPlay",
+    category: "Gaming & Esports",
+    type: "Gaming platform / game store",
+    description: "A complete gaming platform with a 24-title store (search/filter/sort, wishlist, promo-code cart and checkout), game pages with player reviews, a personal library with install and play states, prize tournaments with registration, a global leaderboard, community feed, news, a playable Snake arcade that earns XP, and accounts with achievements and order history.",
+    image: "images/nexusplay.jpg",
+    imageAlt: "Neon-lit gaming setup with RGB keyboard on NexusPlay",
+    url: "https://mdtamimhasan4375-prog.github.io/nexusplay/",
+    tags: ["Game store", "Tournaments", "Leaderboard", "Playable arcade"],
+    featured: false
+  }
 ];
