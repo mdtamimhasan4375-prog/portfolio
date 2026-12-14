@@ -122,5 +122,17 @@ window.PORTFOLIO_PROJECTS = [
     url: "https://mdtamimhasan4375-prog.github.io/pixelforge/",
     tags: ["Case studies", "Quote builder", "Client dashboard", "Insights"],
     featured: false
+  }  ,
+  {
+    id: "echowave",
+    name: "EchoWave",
+    category: "Music & Media",
+    type: "Music streaming platform",
+    description: "A full music streaming app with a working player, searchable catalogue, albums, artists, editorial playlists, Premium checkout and a personal library dashboard.",
+    image: "images/echowave.jpg",
+    imageAlt: "Concert crowd under bright stage lights",
+    url: "https://mdtamimhasan4375-prog.github.io/echowave/",
+    tags: ["Music player", "Playlists", "Premium plans", "Library dashboard"],
+    featured: false
   }
 ];
