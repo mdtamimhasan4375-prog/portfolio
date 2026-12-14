@@ -324,4 +324,17 @@ window.PORTFOLIO_PROJECTS = [
     tags: ["Forum threads", "Solutions", "Member profiles", "Dashboard"],
     featured: false
   }
+
+  ,{
+    id: "inktrail",
+    name: "InkTrail Magazine",
+    category: "Blog & Magazine",
+    type: "Online magazine / blog platform",
+    description: "A complete editorial magazine with a masthead front page, 24 full articles across 8 topics by 8 staff writers, reading progress, claps, bookmarks and responses, topic and writer following, archive search/filter/sort, subscription plans with promo checkout, a contributor writing studio that publishes live, and a personal dashboard.",
+    image: "images/inktrail.jpg",
+    imageAlt: "Shelves of books inside the InkTrail Magazine reading room",
+    url: "https://mdtamimhasan4375-prog.github.io/inktrail/",
+    tags: ["Editorial magazine", "Subscriptions", "Writing studio", "Reading list"],
+    featured: false
+  }
 ];
