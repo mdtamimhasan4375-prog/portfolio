@@ -35,3 +35,4 @@ then verified visually for relevance before use.
 | talksquare.jpg | 3184292 | https://www.pexels.com/photo/3184292/ |
 | vowvenue.jpg | 1024993 | https://www.pexels.com/photo/1024993/ |
 | lenscraft.jpg | 1024993 | https://www.pexels.com/photo/1024993/ |
+| swiftroute.jpg | 2199293 | https://www.pexels.com/photo/2199293/ |
