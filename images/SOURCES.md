@@ -21,3 +21,4 @@ Retrieved 2026-12-14 via image search (locators above used byte-for-byte),
 then verified visually for relevance before use.
 
 | `wanderly.jpg` | Wanderly card | https://www.pexels.com/photo/white-and-brown-concrete-houses-near-body-of-water-7780136/ | https://images.pexels.com/photos/7780136/pexels-photo-7780136.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1 | Pexels License |
+| `azurestay.jpg` | AzureStay card | https://www.pexels.com/photo/aerial-view-of-a-resort-9400920/ | https://images.pexels.com/photos/9400920/pexels-photo-9400920.jpeg?auto=compress&cs=tinysrgb&h=627&fit=crop&w=1200 | Pexels License |
