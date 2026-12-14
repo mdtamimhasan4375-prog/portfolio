@@ -211,5 +211,17 @@ window.PORTFOLIO_PROJECTS = [
     url: "https://mdtamimhasan4375-prog.github.io/kindhands/",
     tags: ["Donations", "Monthly giving", "Volunteering", "Donor dashboard"],
     featured: false
+  },
+  {
+    id: "sterlinghart",
+    name: "Sterling & Hart",
+    category: "Legal Services",
+    type: "Law firm website",
+    description: "A complete law firm site with ten practice areas, attorney profiles with language filters, a consultation booking flow with time slots and promo codes, case results, legal insights, a fee estimator and a client dashboard.",
+    image: "images/sterlinghart.jpg",
+    imageAlt: "Attorneys gathered in a wood-panelled law office library",
+    url: "https://mdtamimhasan4375-prog.github.io/sterlinghart/",
+    tags: ["Practice areas", "Attorneys", "Consultation booking", "Client dashboard"],
+    featured: false
   }
 ];
