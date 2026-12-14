@@ -262,4 +262,17 @@ window.PORTFOLIO_PROJECTS = [
     tags: ["Vet booking", "Wellness plans", "Pet shop", "Pet dashboard"],
     featured: false
   }
+  ,
+  {
+    id: "freshcart",
+    name: "FreshCart",
+    category: "Grocery & Delivery",
+    type: "Grocery delivery website",
+    description: "A complete grocery delivery site with eight aisles and 28 products with quick-add steppers, search/filter/sort, deals with live countdown, weekly subscription boxes, recipes with one-tap ingredient baskets, delivery-slot checkout with promo codes and substitution preferences, order tracking, favourites and FreshPoints dashboard.",
+    image: "images/freshcart.jpg",
+    imageAlt: "Fresh groceries being packed into a FreshCart delivery box",
+    url: "https://mdtamimhasan4375-prog.github.io/freshcart/",
+    tags: ["Grocery delivery", "Weekly boxes", "Slot checkout", "Order tracking"],
+    featured: false
+  }
 ];
