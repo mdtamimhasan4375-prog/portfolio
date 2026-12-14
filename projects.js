@@ -224,4 +224,17 @@ window.PORTFOLIO_PROJECTS = [
     tags: ["Practice areas", "Attorneys", "Consultation booking", "Client dashboard"],
     featured: false
   }
+  ,
+  {
+    id: "buildcore",
+    name: "BuildCore",
+    category: "Construction",
+    type: "Construction company website",
+    description: "A complete construction company site with eight services, twelve project case studies with values and programmes, an interactive cost estimator with itemised breakdown, free site-visit quote booking with time slots and promo code, careers with applications, insights and a client portal.",
+    image: "images/buildcore.jpg",
+    imageAlt: "Construction engineers reviewing steelwork on a building site",
+    url: "https://mdtamimhasan4375-prog.github.io/buildcore/",
+    tags: ["Case studies", "Cost estimator", "Quote booking", "Client portal"],
+    featured: false
+  }
 ];
