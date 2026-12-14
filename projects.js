@@ -300,4 +300,16 @@ window.PORTFOLIO_PROJECTS = [
     tags: ["Video player", "Profiles", "Plans checkout", "Continue Watching"],
     featured: false
   }
+  ,{
+    id: "circlehub",
+    name: "CircleHub",
+    category: "Social & Community",
+    type: "Social community platform",
+    description: "A complete community platform with a live-feeling feed and post composer, likes, comments, save and share, 12 interest groups with search, filters and join/leave, events with one-tap RSVP, a member directory with profiles and follow, messaging with saved threads, and a personal dashboard with notifications and profile settings.",
+    image: "images/circlehub.jpg",
+    imageAlt: "Neighbours laughing together around a table at a CircleHub meetup",
+    url: "https://mdtamimhasan4375-prog.github.io/circlehub/",
+    tags: ["Community feed", "Groups", "Events RSVP", "Messaging"],
+    featured: false
+  }
 ];
