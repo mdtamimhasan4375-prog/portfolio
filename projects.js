@@ -86,5 +86,17 @@ window.PORTFOLIO_PROJECTS = [
     url: "https://mdtamimhasan4375-prog.github.io/fitforge/",
     tags: ["Programmes", "Classes", "Trainers", "Membership"],
     featured: false
+  },
+  {
+    id: "wanderly",
+    name: "Wanderly",
+    category: "Travel",
+    type: "Travel booking (guided tours)",
+    description: "A small-group tour booking platform with destination search, filters, detailed itineraries, a full checkout with promo codes, wishlist and a traveller dashboard.",
+    image: "images/wanderly.jpg",
+    imageAlt: "Whitewashed cliffside village of Oia in Santorini overlooking the Aegean Sea",
+    url: "https://mdtamimhasan4375-prog.github.io/wanderly/",
+    tags: ["Tours", "Booking", "Wishlist", "Traveller dashboard"],
+    featured: false
   }
 ];
