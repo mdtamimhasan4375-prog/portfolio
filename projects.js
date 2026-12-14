@@ -312,4 +312,16 @@ window.PORTFOLIO_PROJECTS = [
     tags: ["Community feed", "Groups", "Events RSVP", "Messaging"],
     featured: false
   }
+  ,{
+    id: "talksquare",
+    name: "TalkSquare",
+    category: "Community & Forum",
+    type: "Discussion forum platform",
+    description: "A complete community forum with eight categories, 24 discussion threads with replies and marked solutions, prefixes and tags, search/filter/sort, a member directory with reputation and badges, thread creation with drafts, bookmarks, watched threads, notifications and a personal dashboard.",
+    image: "images/talksquare.jpg",
+    imageAlt: "Members discussing ideas around a table at TalkSquare",
+    url: "https://mdtamimhasan4375-prog.github.io/talksquare/",
+    tags: ["Forum threads", "Solutions", "Member profiles", "Dashboard"],
+    featured: false
+  }
 ];
