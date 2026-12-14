@@ -376,4 +376,17 @@ window.PORTFOLIO_PROJECTS = [
     tags: ["Game store", "Tournaments", "Leaderboard", "Playable arcade"],
     featured: false
   }
+
+  ,{
+    id: "coinscope",
+    name: "CoinScope",
+    category: "Finance & Crypto",
+    type: "Crypto market dashboard",
+    description: "A complete crypto market tracker with 24 assets (search/filter/sort, live-refreshing prices with tick flash and sparklines), coin pages with interactive charts and price alerts, a watchlist, a portfolio with holdings, allocation donut and real profit/loss, an instant converter, a Learn library with full articles, and accounts with a personal dashboard.",
+    image: "images/coinscope.jpg",
+    imageAlt: "Bitcoin, Ethereum and Ripple coins on CoinScope",
+    url: "https://mdtamimhasan4375-prog.github.io/coinscope/",
+    tags: ["Market table", "Price alerts", "Portfolio & P&L", "Converter"],
+    featured: false
+  }
 ];
