@@ -350,4 +350,17 @@ window.PORTFOLIO_PROJECTS = [
     tags: ["Venue booking", "Vendor directory", "Budget & guest tools", "Dashboard"],
     featured: false
   }
+
+  ,{
+    id: "lenscraft",
+    name: "LensCraft",
+    category: "Photography & Creative",
+    type: "Photography portfolio & studio",
+    description: "A complete photography studio website with a 41-frame masonry gallery (search/filter/sort, full-screen lightbox with camera EXIF details and favourites), five collections, transparent packages, session booking with date-availability check, a fine-art print store with cart and checkout, and accounts with a personal dashboard.",
+    image: "images/lenscraft.jpg",
+    imageAlt: "Couple at sunset by the sea in a LensCraft wedding photograph",
+    url: "https://mdtamimhasan4375-prog.github.io/lenscraft/",
+    tags: ["Photo gallery", "Lightbox & EXIF", "Session booking", "Print store"],
+    featured: false
+  }
 ];
