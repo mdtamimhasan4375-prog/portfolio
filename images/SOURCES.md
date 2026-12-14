@@ -19,3 +19,5 @@ JPEG for the web. No watermarks.
 
 Retrieved 2026-12-14 via image search (locators above used byte-for-byte),
 then verified visually for relevance before use.
+
+| `wanderly.jpg` | Wanderly card | https://www.pexels.com/photo/white-and-brown-concrete-houses-near-body-of-water-7780136/ | https://images.pexels.com/photos/7780136/pexels-photo-7780136.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1 | Pexels License |
