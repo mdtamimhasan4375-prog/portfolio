@@ -30,3 +30,4 @@ then verified visually for relevance before use.
 | `kindhands.jpg` | KindHands Foundation card | https://www.pexels.com/photo/6646918/ | https://images.pexels.com/photos/6646918/pexels-photo-6646918.jpeg | Pexels License |
 | `sterlinghart.jpg` | Sterling & Hart card | https://www.pexels.com/photo/4427430/ | https://images.pexels.com/photos/4427430/pexels-photo-4427430.jpeg | Pexels License |
 | `glowhaven.jpg` | GlowHaven card | https://www.pexels.com/photo/853427/ | https://images.pexels.com/photos/853427/pexels-photo-853427.jpeg | Pexels License |
+| `streamvault.jpg` | StreamVault card | https://www.pexels.com/photo/7991329/ | https://images.pexels.com/photos/7991329/pexels-photo-7991329.jpeg | Pexels License |
