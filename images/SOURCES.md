@@ -28,3 +28,4 @@ then verified visually for relevance before use.
 | `drivenest.jpg` | DriveNest card | https://www.pexels.com/photo/1149137/ | https://images.pexels.com/photos/1149137/pexels-photo-1149137.jpeg | Pexels License |
 | `tickettide.jpg` | TicketTide card | https://www.pexels.com/photo/1190297/ | https://images.pexels.com/photos/1190297/pexels-photo-1190297.jpeg | Pexels License |
 | `kindhands.jpg` | KindHands Foundation card | https://www.pexels.com/photo/6646918/ | https://images.pexels.com/photos/6646918/pexels-photo-6646918.jpeg | Pexels License |
+| `sterlinghart.jpg` | Sterling & Hart card | https://www.pexels.com/photo/4427430/ | https://images.pexels.com/photos/4427430/pexels-photo-4427430.jpeg | Pexels License |
