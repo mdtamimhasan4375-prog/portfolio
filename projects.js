@@ -186,4 +186,17 @@ window.PORTFOLIO_PROJECTS = [
     tags: ["Fleet search", "Booking checkout", "Promo codes", "Member dashboard"],
     featured: false
   }
+  ,
+  {
+    id: "tickettide",
+    name: "TicketTide",
+    category: "Events & Ticketing",
+    type: "Event ticketing platform",
+    description: "A complete event ticketing platform with searchable listings, live seat maps with VIP/Premium/Standard zones, a 10-minute seat hold, promo-code checkout, QR e-tickets with transfer and refund, partner venues and an organizer flow to publish your own event.",
+    image: "images/tickettide.jpg",
+    imageAlt: "Arena concert crowd under purple stage lights",
+    url: "https://mdtamimhasan4375-prog.github.io/tickettide/",
+    tags: ["Seat maps", "QR e-tickets", "Promo checkout", "Organizer tools"],
+    featured: false
+  }
 ];
