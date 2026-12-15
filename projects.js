@@ -487,4 +487,16 @@ window.PORTFOLIO_PROJECTS = [
     tags: ["Map & list view", "Reviews & booking", "Add a business", "9 cities"],
     featured: false
   }
+  ,{
+    id: "tradepost",
+    name: "TradePost",
+    category: "Marketplace",
+    type: "Classifieds marketplace",
+    description: "A complete Bangladesh classifieds marketplace with 30 realistic ads across 9 categories, search with category/city/condition/price filters and sorting, ad pages with photo gallery, seller messaging and offers, favourites, search alerts, free ad posting, and a member dashboard to manage, bump and mark ads sold.",
+    image: "images/tradepost.jpg",
+    imageAlt: "Smartphone listed for sale on TradePost",
+    url: "https://mdtamimhasan4375-prog.github.io/tradepost/",
+    tags: ["Classifieds search", "Post free ads", "Offers & messaging", "Seller dashboard"],
+    featured: false
+  }
 ];
