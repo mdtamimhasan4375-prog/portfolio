@@ -499,4 +499,17 @@ window.PORTFOLIO_PROJECTS = [
     tags: ["Classifieds search", "Post free ads", "Offers & messaging", "Seller dashboard"],
     featured: false
   }
+
+  ,{
+    id: "bidarena",
+    name: "BidArena",
+    category: "Marketplace",
+    type: "Online auction house",
+    description: "A complete online auction house with 27 live lots across 7 categories, live countdowns, proxy (maximum) bidding with quick-bid buttons, soft-close extensions, rival bidder activity and outbid alerts, buy-it-now, watchlist, transparent bid history, fee breakdowns, free lot listing with a commission calculator, and a bidder dashboard with won-lot checkout.",
+    image: "images/bidarena.jpg",
+    imageAlt: "Two-tone GMT watch lot on BidArena",
+    url: "https://mdtamimhasan4375-prog.github.io/bidarena/",
+    tags: ["Live bidding & proxy bids", "Soft-close countdowns", "Watchlist & alerts", "Sell a lot"],
+    featured: false
+  }
 ];
