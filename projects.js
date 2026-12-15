@@ -426,4 +426,16 @@ window.PORTFOLIO_PROJECTS = [
     tags: ["Service directory", "Apply & track", "Appointments", "Bill payment"],
     featured: false
   }
+  ,{
+    id: "brightpath",
+    name: "BrightPath School",
+    category: "Education",
+    type: "School website & parent portal",
+    description: "A complete Dhaka school website (Playgroup to Class 12) with 12 programmes (search/filter/sort and detail pages), online admissions application with reference-number tracking, campus tour booking, teacher directory, events calendar with RSVP, notice board, photo gallery, fees calculator with sibling discounts, and a parent portal with dashboard.",
+    image: "images/brightpath.jpg",
+    imageAlt: "Teacher high-fiving students at BrightPath School",
+    url: "https://mdtamimhasan4375-prog.github.io/brightpath/",
+    tags: ["Admissions & tracking", "Tour booking", "Fees calculator", "Parent portal"],
+    featured: false
+  }
 ];
