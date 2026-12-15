@@ -450,4 +450,16 @@ window.PORTFOLIO_PROJECTS = [
     tags: ["Programme compare", "Apply & track", "Tuition calculator", "Student portal"],
     featured: false
   }
+  ,{
+    id: "openshelf",
+    name: "OpenShelf Library",
+    category: "Education",
+    type: "Public library & member portal",
+    description: "A complete Dhaka public library website with a searchable catalogue of 24 titles (category/format/branch/availability filters, sorting and detail pages), borrow/reserve/reading-list system, member dashboard with loans, renewals, returns, holds and fines, four branch pages, events with seat reservation, study-room booking with reference numbers, and online membership application.",
+    image: "images/openshelf.jpg",
+    imageAlt: "Sweeping multi-level shelves at OpenShelf Central Library",
+    url: "https://mdtamimhasan4375-prog.github.io/openshelf/",
+    tags: ["Catalogue search", "Borrow & holds", "Room booking", "Member dashboard"],
+    featured: false
+  }
 ];
