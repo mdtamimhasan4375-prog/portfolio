@@ -474,4 +474,17 @@ window.PORTFOLIO_PROJECTS = [
     tags: ["Hourly & 14-day forecast", "Radar map", "Weather alerts", "Saved places"],
     featured: false
   }
+
+  ,{
+    id: "cityguide",
+    name: "CityGuide BD",
+    category: "Maps & Directory",
+    type: "Maps & local directory",
+    description: "A complete Bangladesh local directory with 24 places across 9 cities, two-field search, category/city/rating/price/open-now filters and sorting, a split list-and-map view with rating pins, place pages with gallery, hours, reviews and booking with reference numbers, categories and neighbourhood browsing, add-a-business publishing, and a personal dashboard.",
+    image: "images/cityguide.jpg",
+    imageAlt: "City skyline and lake at dusk on CityGuide BD",
+    url: "https://mdtamimhasan4375-prog.github.io/cityguide/",
+    tags: ["Map & list view", "Reviews & booking", "Add a business", "9 cities"],
+    featured: false
+  }
 ];
