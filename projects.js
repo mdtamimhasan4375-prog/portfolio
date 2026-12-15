@@ -438,4 +438,16 @@ window.PORTFOLIO_PROJECTS = [
     tags: ["Admissions & tracking", "Tour booking", "Fees calculator", "Parent portal"],
     featured: false
   }
+  ,{
+    id: "westfield",
+    name: "Westfield University",
+    category: "Education",
+    type: "University website & student portal",
+    description: "A complete Dhaka university website with 16 programmes (search/filter/sort, detail pages and side-by-side comparison), faculties, online admissions application with reference-number tracking, tuition calculator with waivers and instalments, campus visit booking, faculty directory, events with RSVP, news, gallery, and a student portal with dashboard.",
+    image: "images/westfield.jpg",
+    imageAlt: "Students on the library steps at Westfield University",
+    url: "https://mdtamimhasan4375-prog.github.io/westfield/",
+    tags: ["Programme compare", "Apply & track", "Tuition calculator", "Student portal"],
+    featured: false
+  }
 ];
