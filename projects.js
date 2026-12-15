@@ -462,4 +462,16 @@ window.PORTFOLIO_PROJECTS = [
     tags: ["Catalogue search", "Borrow & holds", "Room booking", "Member dashboard"],
     featured: false
   }
+  ,{
+    id: "skypulse",
+    name: "SkyPulse Weather",
+    category: "Weather & Data",
+    type: "Weather forecast & radar platform",
+    description: "A complete weather platform covering all eight Bangladesh divisions and 15 world cities, with live-feeling conditions, 24-hour and 14-day forecasts with charts, an animated precipitation/cloud/temperature/wind radar map, severe-weather alerts with subscriptions, saved places, and a personal dashboard with morning briefing.",
+    image: "images/skypulse.jpg",
+    imageAlt: "Sun shining over scattered clouds in a blue sky",
+    url: "https://mdtamimhasan4375-prog.github.io/skypulse/",
+    tags: ["Hourly & 14-day forecast", "Radar map", "Weather alerts", "Saved places"],
+    featured: false
+  }
 ];
