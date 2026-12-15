@@ -512,4 +512,17 @@ window.PORTFOLIO_PROJECTS = [
     tags: ["Live bidding & proxy bids", "Soft-close countdowns", "Watchlist & alerts", "Sell a lot"],
     featured: false
   }
+
+  ,{
+    id: "fundrise",
+    name: "FundRise",
+    category: "Community & Social",
+    type: "Crowdfunding platform",
+    description: "A complete crowdfunding platform with 24 live campaigns across 8 categories, search and progress filters, campaign pages with public budget breakdowns, timelines, updates and comments, all-or-nothing pledging with reward tiers, a start-a-campaign flow with fee calculator and tier builder, and a backer/creator dashboard.",
+    image: "images/fundrise.jpg",
+    imageAlt: "Solar panels funding clean light on FundRise",
+    url: "https://mdtamimhasan4375-prog.github.io/fundrise/",
+    tags: ["All-or-nothing pledging", "Reward tiers", "Start a campaign", "Creator dashboard"],
+    featured: false
+  }
 ];
