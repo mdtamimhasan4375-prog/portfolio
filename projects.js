@@ -563,4 +563,17 @@ window.PORTFOLIO_PROJECTS = [
     tags: ["Kanban board", "Timeline & calendar", "Workload", "Reports"],
     featured: false
   }
+
+  ,{
+    id: "supportdesk",
+    name: "SupportDesk Pro",
+    category: "SaaS & Analytics",
+    type: "Helpdesk & customer support platform",
+    description: "A complete helpdesk with a unified ticket inbox of 36 tickets across email, chat and phone, saved views, bulk actions, SLA countdowns, replies with internal notes and macros, resolve-with-CSAT, an 18-article knowledge base, toggleable automation rules, reports with agent leaderboard and staffing planner, and pricing with a seat calculator.",
+    image: "images/supportdesk.jpg",
+    imageAlt: "Support specialist helping a customer with a headset on SupportDesk Pro",
+    url: "https://mdtamimhasan4375-prog.github.io/supportdesk/",
+    tags: ["Ticket inbox & SLA", "Knowledge base", "Automations & macros", "CSAT reports"],
+    featured: false
+  }
 ];
