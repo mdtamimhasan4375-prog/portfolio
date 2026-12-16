@@ -613,4 +613,16 @@ window.PORTFOLIO_PROJECTS = [
     tags: ["Case studies & filters", "Moodboard builder", "Budget estimator", "Consultation booking"],
     featured: false
   }
+  ,{
+    id: "autovista",
+    name: "AutoVista Motors",
+    category: "Automotive",
+    type: "Automobile dealership",
+    description: "A complete car dealership site with 26 new, certified, used and heritage cars — searchable inventory with filters, sorting, favourites and 3-car comparison, vehicle pages with galleries and monthly finance estimates, test-drive booking and refundable reservations, a finance calculator with pre-qualification, an instant trade-in valuation tool, service booking, and a customer dashboard for saved cars, bookings and enquiries.",
+    image: "images/autovista.jpg",
+    imageAlt: "Aurelion GT-R Coupe in the AutoVista Motors showroom",
+    url: "https://mdtamimhasan4375-prog.github.io/autovista/",
+    tags: ["Inventory & compare", "Finance calculator", "Trade-in valuation", "Test-drive booking"],
+    featured: false
+  }
 ];
