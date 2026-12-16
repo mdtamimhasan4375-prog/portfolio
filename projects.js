@@ -551,4 +551,16 @@ window.PORTFOLIO_PROJECTS = [
     tags: ["Sales pipeline", "Contacts & companies", "Forecast", "Tasks"],
     featured: false
   }
+  ,{
+    id: "taskorbit",
+    name: "TaskOrbit",
+    category: "SaaS & Analytics",
+    type: "Project management platform",
+    description: "A complete project management platform with a drag-and-drop task board across five stages, 36 tasks with subtasks, comments and time logging, 12 projects with health flags, a Gantt timeline, deadline calendar, team workload directory, burndown reports with capacity planner, and pricing with a seat calculator.",
+    image: "images/taskorbit.jpg",
+    imageAlt: "Team planning a project together on TaskOrbit",
+    url: "https://mdtamimhasan4375-prog.github.io/taskorbit/",
+    tags: ["Kanban board", "Timeline & calendar", "Workload", "Reports"],
+    featured: false
+  }
 ];
