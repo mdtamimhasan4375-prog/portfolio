@@ -538,4 +538,17 @@ window.PORTFOLIO_PROJECTS = [
     tags: ["Campaign builder", "Automations", "Audience segments", "Analytics"],
     featured: false
   }
+
+  ,{
+    id: "clientcore",
+    name: "ClientCore CRM",
+    category: "SaaS & Analytics",
+    type: "CRM platform",
+    description: "A complete CRM with a drag-and-drop sales pipeline across six stages, 24 contacts with activity timelines, company accounts, tasks and follow-ups, live reports with weighted forecast and quota check, pricing with a seat calculator, and a full workspace dashboard.",
+    image: "images/clientcore.jpg",
+    imageAlt: "Sales team reviewing their pipeline together on ClientCore CRM",
+    url: "https://mdtamimhasan4375-prog.github.io/clientcore/",
+    tags: ["Sales pipeline", "Contacts & companies", "Forecast", "Tasks"],
+    featured: false
+  }
 ];
