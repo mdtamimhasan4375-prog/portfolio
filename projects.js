@@ -601,4 +601,16 @@ window.PORTFOLIO_PROJECTS = [
     tags: ["Invoice editor & preview", "Clients & payments", "Recurring billing", "Reports & aging"],
     featured: false
   }
+  ,{
+    id: "casalume",
+    name: "CasaLume",
+    category: "Design & Creative",
+    type: "Interior design studio",
+    description: "A complete interior design studio site with 12 filterable project case studies (real budgets, areas and timelines), a before/after slider, services and process, pricing tiers with a live budget estimator, a moodboard builder with colour palettes, consultation booking with date/time slots, and a client dashboard for bookings, saved projects, moodboards and messages.",
+    image: "images/casalume.jpg",
+    imageAlt: "CasaLume penthouse living room with layered lighting",
+    url: "https://mdtamimhasan4375-prog.github.io/casalume/",
+    tags: ["Case studies & filters", "Moodboard builder", "Budget estimator", "Consultation booking"],
+    featured: false
+  }
 ];
