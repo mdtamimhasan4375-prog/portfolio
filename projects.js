@@ -525,4 +525,17 @@ window.PORTFOLIO_PROJECTS = [
     tags: ["All-or-nothing pledging", "Reward tiers", "Start a campaign", "Creator dashboard"],
     featured: false
   }
+
+  ,{
+    id: "mailflow",
+    name: "MailFlow",
+    category: "SaaS & Analytics",
+    type: "Email marketing platform",
+    description: "A complete email marketing platform with an 18-template library, block campaign builder with live phone preview and A/B subject scoring, audience segments with import/export, toggleable automations, analytics with revenue attribution, pricing calculator and a full workspace dashboard.",
+    image: "images/mailflow.jpg",
+    imageAlt: "Marketing team planning an email campaign on MailFlow",
+    url: "https://mdtamimhasan4375-prog.github.io/mailflow/",
+    tags: ["Campaign builder", "Automations", "Audience segments", "Analytics"],
+    featured: false
+  }
 ];
