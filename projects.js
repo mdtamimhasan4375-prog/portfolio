@@ -576,4 +576,17 @@ window.PORTFOLIO_PROJECTS = [
     tags: ["Ticket inbox & SLA", "Knowledge base", "Automations & macros", "CSAT reports"],
     featured: false
   }
+
+  ,{
+    id: "bookease",
+    name: "BookEase",
+    category: "SaaS & Analytics",
+    type: "Appointment booking platform",
+    description: "A complete appointment booking platform with a public booking page (service, provider, 14-day date strip and morning/afternoon/evening slots with conflict checks), week and agenda calendar with reschedule and cancel, 12 editable services, 8 providers with availability toggles and time-off blocking, client history, reminder automations, live reports and pricing with a seat estimator.",
+    image: "images/bookease.jpg",
+    imageAlt: "Consultant meeting a client booked through BookEase",
+    url: "https://mdtamimhasan4375-prog.github.io/bookease/",
+    tags: ["Booking page & slots", "Calendar & reschedule", "Reminders", "Clients & reports"],
+    featured: false
+  }
 ];
