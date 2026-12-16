@@ -589,4 +589,16 @@ window.PORTFOLIO_PROJECTS = [
     tags: ["Booking page & slots", "Calendar & reschedule", "Reminders", "Clients & reports"],
     featured: false
   }
+  ,{
+    id: "invoicejet",
+    name: "InvoiceJet",
+    category: "SaaS & Analytics",
+    type: "Invoice & billing platform",
+    description: "A complete invoicing workspace with a live-preview invoice editor (line items, tax, discounts), a 24-invoice ledger with search, filters, reminders and CSV export, a 12-client ledger with outstanding balances, payments with partial-payment support, recurring billing schedules, reports with monthly collections, aging and a late-fee calculator, and pricing with a plan estimator.",
+    image: "images/invoicejet.jpg",
+    imageAlt: "Business owner working through invoices with a calculator on InvoiceJet",
+    url: "https://mdtamimhasan4375-prog.github.io/invoicejet/",
+    tags: ["Invoice editor & preview", "Clients & payments", "Recurring billing", "Reports & aging"],
+    featured: false
+  }
 ];
