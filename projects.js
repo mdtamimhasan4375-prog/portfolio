@@ -677,4 +677,17 @@ window.PORTFOLIO_PROJECTS = [
     tags: ["30-piece catalogue & compare", "Room planner", "Design service", "White-glove delivery"],
     featured: false
   }
+
+  ,{
+    id: "voltedge",
+    name: "VoltEdge",
+    category: "E-commerce",
+    type: "Electronics megastore",
+    description: "A complete electronics megastore with 38 products across 8 categories (search, brand/price/rating filters, sorting, wishlist and 3-product spec comparison), product pages with galleries, configuration variants, colour swatches and protection plans, cart and checkout with promo codes and VoltPoints, repair and installation booking, a trade-in estimator, weekly deals with countdown, store finder, and an account dashboard for orders, tracking, bookings and points.",
+    image: "images/voltedge.jpg",
+    imageAlt: "Gaming setup with monitors and RGB lighting at VoltEdge",
+    url: "https://mdtamimhasan4375-prog.github.io/voltedge/",
+    tags: ["38 products & compare", "Repair & trade-in", "Deals countdown", "VoltPoints account"],
+    featured: false
+  }
 ];
