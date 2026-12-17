@@ -690,4 +690,17 @@ window.PORTFOLIO_PROJECTS = [
     tags: ["38 products & compare", "Repair & trade-in", "Deals countdown", "VoltPoints account"],
     featured: false
   }
+
+  ,{
+    id: "aureliagems",
+    name: "Aurelia Gems",
+    category: "E-commerce",
+    type: "Jewelry boutique",
+    description: "A complete fine-jewelry boutique with 32 pieces across rings, necklaces, earrings, bracelets, bridal and gift sets (search, collection/metal/gemstone/price filters, sorting, wishlist and 3-piece compare), product pages with metal swatches, ring sizes, engraving preview and live pricing, a step-by-step ring builder with SVG preview and itemised pricing, atelier services with appointment booking, boutique finder, promo checkout with gift wrap, and an Aurelia Circle account dashboard for orders, saved designs, appointments and loyalty points.",
+    image: "images/aureliagems.jpg",
+    imageAlt: "Model wearing the Aurelia gold necklace at Aurelia Gems",
+    url: "https://mdtamimhasan4375-prog.github.io/aureliagems/",
+    tags: ["32-piece boutique & compare", "Ring builder", "Atelier appointments", "Aurelia Circle account"],
+    featured: false
+  }
 ];
