@@ -36,3 +36,6 @@ then verified visually for relevance before use.
 | vowvenue.jpg | 1024993 | https://www.pexels.com/photo/1024993/ |
 | lenscraft.jpg | 1024993 | https://www.pexels.com/photo/1024993/ |
 | swiftroute.jpg | 2199293 | https://www.pexels.com/photo/2199293/ |
+| skypulse.jpg | 912364 | https://www.pexels.com/photo/912364/ |
+| mailflow.jpg | 3183150 | https://www.pexels.com/photo/3183150/ |
+| beanharbor.jpg | 302899 | https://www.pexels.com/photo/302899/ |
