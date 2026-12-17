@@ -625,4 +625,17 @@ window.PORTFOLIO_PROJECTS = [
     tags: ["Inventory & compare", "Finance calculator", "Trade-in valuation", "Test-drive booking"],
     featured: false
   }
+
+  ,{
+    id: "beanharbor",
+    name: "BeanHarbor",
+    category: "Food & Hospitality",
+    type: "Coffee shop chain, ordering & loyalty",
+    description: "A complete coffee shop chain site with a 25-item menu (search, category/dietary filters, sorting, favourites), drink customisation for size, milk, sweetness and extra shots, pickup/delivery checkout with promo codes, Harbor Club loyalty points with tiers and redeemable rewards, eight café locations, a whole-bean shop with 15%-off subscriptions and gift cards, and a member dashboard for orders, reordering, subscriptions and reward codes.",
+    image: "images/beanharbor.jpg",
+    imageAlt: "Barista pouring latte art at BeanHarbor",
+    url: "https://mdtamimhasan4375-prog.github.io/beanharbor/",
+    tags: ["Order ahead & customise", "Harbor Club loyalty", "Bean subscriptions", "8 locations"],
+    featured: false
+  }
 ];
