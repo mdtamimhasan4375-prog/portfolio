@@ -715,4 +715,16 @@ window.PORTFOLIO_PROJECTS = [
     tags: ["30 frames & compare", "Virtual try-on studio", "Face-shape finder", "Lens configurator"],
     featured: false
   }
+  ,{
+    id: "stridelab",
+    name: "StrideLab",
+    category: "E-commerce",
+    type: "Sneaker / shoe store",
+    description: "A complete sneaker store with 24 styles across running, court, trail, lifestyle and training, built around size-first shopping: filter by your exact UK size so only in-stock shoes show, with search, category/gender/price filters, sorting, wishlist and 3-shoe compare. Product pages carry colourways, honest fit notes, live size stock with back-in-stock alerts and a size-chart modal; plus a Fit Finder (foot-length calculator and fit quiz), limited-drop draw entries, store finder with gait-analysis booking and shoe-care services, promo checkout with free-shipping progress, and a StridePoints account dashboard for orders, tracking, returns and rewards.",
+    image: "images/stridelab.jpg",
+    imageAlt: "StrideLab Velocity Flux racing shoes on a volt background",
+    url: "https://mdtamimhasan4375-prog.github.io/stridelab/",
+    tags: ["24 styles & size-first filters", "Fit Finder & size chart", "Limited-drop draw", "StridePoints account"],
+    featured: false
+  }
 ];
