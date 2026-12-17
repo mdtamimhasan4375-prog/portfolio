@@ -664,4 +664,17 @@ window.PORTFOLIO_PROJECTS = [
     tags: ["24-bouquet shop & delivery", "Bouquet builder", "Subscriptions & weddings", "Petal Points account"],
     featured: false
   }
+
+  ,{
+    id: "oaknest",
+    name: "OakNest Living",
+    category: "E-commerce",
+    type: "Furniture e-commerce",
+    description: "A complete solid-wood furniture store with a 30-piece catalogue (room/category/material filters, price slider, sorting, wishlist and 3-piece compare), finish swatches with dimensions and 0% finance figures, a to-scale drag-and-drop room planner with saved designs, free design-consultation booking, white-glove delivery tracking, promo checkout with delivery slots, and an account dashboard for orders, designs and Nest Points.",
+    image: "images/oaknest.jpg",
+    imageAlt: "Light grey L-shaped sectional sofa in an OakNest living room",
+    url: "https://mdtamimhasan4375-prog.github.io/oaknest/",
+    tags: ["30-piece catalogue & compare", "Room planner", "Design service", "White-glove delivery"],
+    featured: false
+  }
 ];
