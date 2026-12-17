@@ -703,4 +703,16 @@ window.PORTFOLIO_PROJECTS = [
     tags: ["32-piece boutique & compare", "Ring builder", "Atelier appointments", "Aurelia Circle account"],
     featured: false
   }
+  ,{
+    id: "clearframe",
+    name: "ClearFrame",
+    category: "E-commerce",
+    type: "Eyewear store with virtual try-on",
+    description: "A complete eyewear store with 30 optical and sunglasses frames across 8 shapes (search, shape/material/width/price filters, sorting, wishlist and 3-frame compare), product pages with colourways, a lens-type/thickness/coating configurator with running total and validated prescription entry, a virtual try-on studio (own-photo upload that stays on the device, drag and fit sliders, saved looks), a face-shape finder quiz, free eye-test booking, a 5-frame home try-on box, PD measuring guide, store finder, promo checkout and a ClearPoints account dashboard.",
+    image: "images/clearframe.jpg",
+    imageAlt: "Woman in a red top wearing ClearFrame round glasses",
+    url: "https://mdtamimhasan4375-prog.github.io/clearframe/",
+    tags: ["30 frames & compare", "Virtual try-on studio", "Face-shape finder", "Lens configurator"],
+    featured: false
+  }
 ];
