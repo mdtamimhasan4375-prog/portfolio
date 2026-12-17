@@ -638,4 +638,17 @@ window.PORTFOLIO_PROJECTS = [
     tags: ["Order ahead & customise", "Harbor Club loyalty", "Bean subscriptions", "8 locations"],
     featured: false
   }
+
+  ,{
+    id: "crumbcraft",
+    name: "CrumbCraft",
+    category: "Food & Hospitality",
+    type: "Bakery & patisserie, online ordering",
+    description: "A complete bakery and patisserie site with a 24-item menu (search, category and dietary filters, sorting, favourites), a custom cake builder with live SVG preview, servings and itemised pricing, wedding and celebration packages with a servings calculator and tasting bookings, pickup/delivery checkout with promo codes, five stores with open-now status, and a Crumb Club dashboard for orders, saved designs and rewards.",
+    image: "images/crumbcraft.jpg",
+    imageAlt: "Patisserie counter full of cakes and pastries at CrumbCraft",
+    url: "https://mdtamimhasan4375-prog.github.io/crumbcraft/",
+    tags: ["24-item menu & ordering", "Custom cake builder", "Weddings & tastings", "Crumb Club rewards"],
+    featured: false
+  }
 ];
