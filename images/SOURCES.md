@@ -39,3 +39,4 @@ then verified visually for relevance before use.
 | skypulse.jpg | 912364 | https://www.pexels.com/photo/912364/ |
 | mailflow.jpg | 3183150 | https://www.pexels.com/photo/3183150/ |
 | beanharbor.jpg | 302899 | https://www.pexels.com/photo/302899/ |
+| crumbcraft.jpg | 205961 | https://www.pexels.com/photo/205961/ |
