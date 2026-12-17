@@ -651,4 +651,17 @@ window.PORTFOLIO_PROJECTS = [
     tags: ["24-item menu & ordering", "Custom cake builder", "Weddings & tastings", "Crumb Club rewards"],
     featured: false
   }
+
+  ,{
+    id: "bloomlane",
+    name: "BloomLane",
+    category: "E-commerce",
+    type: "Florist & flower delivery",
+    description: "A complete florist and flower-delivery site with a 24-bouquet shop (search, occasion and colour filters, sorting, favourites), bouquet sizes with vase options and handwritten card preview, a stem-by-stem bouquet builder with live SVG preview and itemised pricing, weekly/fortnightly/monthly flower subscriptions with pause/skip/cancel, wedding packages with a budget estimator and consultation booking, delivery-zone postcode checker with same-day cutoff countdown and order tracking, delivery/pickup checkout with promo codes, and a Petal Points account dashboard with orders, saved designs and occasion reminders.",
+    image: "images/bloomlane.jpg",
+    imageAlt: "Florist presenting a bouquet of pink roses at BloomLane",
+    url: "https://mdtamimhasan4375-prog.github.io/bloomlane/",
+    tags: ["24-bouquet shop & delivery", "Bouquet builder", "Subscriptions & weddings", "Petal Points account"],
+    featured: false
+  }
 ];
