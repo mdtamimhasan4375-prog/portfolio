@@ -790,4 +790,17 @@ window.PORTFOLIO_PROJECTS = [
     tags: ["24 formulas & shades", "Skin quiz & routine", "Ingredient glossary", "GlowPoints dashboard"],
     featured: false
   }
+
+  ,{
+    id: "tinynest",
+    name: "TinyNest",
+    category: "E-commerce",
+    type: "Baby products store",
+    description: "A complete baby essentials store with 30 products across seven categories (diapering, feeding, clothing, sleep, gear, bath and play), shop-by-stage browsing from expecting to big kid, safety-first product pages with age and weight guidance above the buy button, a baby registry builder with due-date countdown, checklist and shareable guest code, a diaper subscription club with size-up advice, parenting guides and size finders, promo checkout with gift options and a dashboard for orders, registry, subscriptions, wishlist and NestPoints.",
+    image: "images/tinynest.jpg",
+    imageAlt: "Mother holding her baby by a window at TinyNest",
+    url: "https://mdtamimhasan4375-prog.github.io/tinynest/",
+    tags: ["30 products by stage", "Baby registry builder", "Diaper club subscriptions", "NestPoints dashboard"],
+    featured: false
+  }
 ];
