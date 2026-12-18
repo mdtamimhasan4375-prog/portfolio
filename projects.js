@@ -777,4 +777,17 @@ window.PORTFOLIO_PROJECTS = [
     tags: ["32 appliances & compare", "Room bundles", "Engineer booking", "Warranty dashboard"],
     featured: false
   }
+
+  ,{
+    id: "lumiskin",
+    name: "LumiSkin",
+    category: "E-commerce",
+    type: "Cosmetics & beauty e-commerce",
+    description: "A complete beauty store with 24 skincare, sun-care and makeup formulas across six categories (search, category/skin-type/concern/price filters and sorting), product pages with shade picker, subscribe-and-save and skin-type-filtered reviews, a five-question skin quiz that builds AM/PM routines, a routine builder with combination warnings, curated bundles, an ingredient glossary, promo checkout and a dashboard for orders, subscriptions, wishlist, skin profile and GlowPoints.",
+    image: "images/lumiskin.jpg",
+    imageAlt: "Applying LumiSkin vitamin C serum with a dropper",
+    url: "https://mdtamimhasan4375-prog.github.io/lumiskin/",
+    tags: ["24 formulas & shades", "Skin quiz & routine", "Ingredient glossary", "GlowPoints dashboard"],
+    featured: false
+  }
 ];
