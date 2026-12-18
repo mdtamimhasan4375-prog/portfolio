@@ -739,4 +739,16 @@ window.PORTFOLIO_PROJECTS = [
     tags: ["30 products & compare", "Gear Finder quiz", "Kit Builder bundles", "Team quote calculator"],
     featured: false
   }
+  ,{
+    id: "wonderbox",
+    name: "WonderBox Toys",
+    category: "E-commerce",
+    type: "Toy store",
+    description: "A complete toy store built around age-first shopping: 30 toys across building, plush, puzzles & games, arts & crafts, pretend play, STEM and outdoor, with age-band navigation, search and category/skill/price/sale filters, sorting, wishlist and 3-toy compare. Product pages carry options, stock, plain-language safety notes and family reviews, plus a 4-question Gift Finder, a Birthday Club with child profiles, countdowns and shareable wishlist codes, play-session and party booking with a store finder, promo checkout with gift wrap and delivery-date picker, and a WonderPoints account dashboard.",
+    image: "images/wonderbox.jpg",
+    imageAlt: "Children playing with wooden blocks at WonderBox Toys",
+    url: "https://mdtamimhasan4375-prog.github.io/wonderbox/",
+    tags: ["30 toys & age-first filters", "Gift Finder quiz", "Birthday Club wishlists", "Play & party booking"],
+    featured: false
+  }
 ];
