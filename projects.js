@@ -803,4 +803,17 @@ window.PORTFOLIO_PROJECTS = [
     tags: ["30 products by stage", "Baby registry builder", "Diaper club subscriptions", "NestPoints dashboard"],
     featured: false
   }
+
+  ,{
+    id: "greensprout",
+    name: "GreenSprout",
+    category: "E-commerce",
+    type: "Plant nursery & gardening shop",
+    description: "A complete plant nursery and gardening shop with 32 products across seven categories (indoor plants, succulents & cacti, outdoor & garden, herbs & edibles, pots & planters, soil & care, tools & kits), light/water/difficulty/pet-safe filtering, a five-question Plant Finder quiz with match scores, detailed care profiles, a watering-schedule generator and light checker, workshop and plant-clinic booking, Sprout Club subscriptions, promo checkout and a dashboard with a my-plants journal, saved schedules, bookings and SproutPoints.",
+    image: "images/greensprout.jpg",
+    imageAlt: "Monstera leaves in bright light at GreenSprout nursery",
+    url: "https://mdtamimhasan4375-prog.github.io/greensprout/",
+    tags: ["32 plants & care filters", "Plant Finder quiz", "Watering schedules", "Workshops & Sprout Club"],
+    featured: false
+  }
 ];
