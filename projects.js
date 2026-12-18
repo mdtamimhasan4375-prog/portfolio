@@ -764,4 +764,17 @@ window.PORTFOLIO_PROJECTS = [
     tags: ["30 books & format switching", "Book clubs & voting", "Events booking", "Reading challenge"],
     featured: false
   }
+
+  ,{
+    id: "homehive",
+    name: "HomeHive Appliances",
+    category: "E-commerce",
+    type: "Home appliances store",
+    description: "A complete home-appliances store with 32 energy-rated models across refrigeration, laundry, cooking, dishwashers, climate, floor care, kitchen essentials and home comfort (search, category/brand/energy/price filters, sorting, wishlist and 3-product compare), product pages with finishes, HiveCare warranty plans and installation add-ons, room bundles saving up to 18%, installation/repair/maintenance booking with energy-savings and finance calculators, promo checkout with delivery slots, and a dashboard for orders, bookings, registered appliances with warranty countdowns and HivePoints.",
+    image: "images/homehive.jpg",
+    imageAlt: "Modern fitted kitchen with fridge, oven and hob at HomeHive Appliances",
+    url: "https://mdtamimhasan4375-prog.github.io/homehive/",
+    tags: ["32 appliances & compare", "Room bundles", "Engineer booking", "Warranty dashboard"],
+    featured: false
+  }
 ];
