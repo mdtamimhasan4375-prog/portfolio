@@ -727,4 +727,16 @@ window.PORTFOLIO_PROJECTS = [
     tags: ["24 styles & size-first filters", "Fit Finder & size chart", "Limited-drop draw", "StridePoints account"],
     featured: false
   }
+  ,{
+    id: "peakgear",
+    name: "PeakGear",
+    category: "E-commerce",
+    type: "Sports equipment store",
+    description: "A complete sports equipment store with 30 products across strength, running, court & field, combat, yoga & recovery, cycling and swim (search, activity/skill/price/sale filters, sorting, wishlist and 3-product compare), product pages with options, stock levels and reviews, a Gear Finder quiz matching goal, level and budget, a Kit Builder with automatic 10-20% bundle discounts, a Teams & Clubs quote calculator with tiered pricing, service booking with store finder, promo checkout and a PeakPoints loyalty dashboard.",
+    image: "images/peakgear.jpg",
+    imageAlt: "Athletes training with battle ropes at PeakGear",
+    url: "https://mdtamimhasan4375-prog.github.io/peakgear/",
+    tags: ["30 products & compare", "Gear Finder quiz", "Kit Builder bundles", "Team quote calculator"],
+    featured: false
+  }
 ];
