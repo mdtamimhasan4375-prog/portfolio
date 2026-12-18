@@ -751,4 +751,17 @@ window.PORTFOLIO_PROJECTS = [
     tags: ["30 toys & age-first filters", "Gift Finder quiz", "Birthday Club wishlists", "Play & party booking"],
     featured: false
   }
+
+  ,{
+    id: "pageturner",
+    name: "PageTurner",
+    category: "E-commerce",
+    type: "Bookstore e-commerce",
+    description: "A complete bookstore built around staff shelf-talkers and shelf-style browsing: 30 books across fiction, mystery, romance, sci-fi & fantasy, children & YA, non-fiction and poetry, with format switching (paperback, hardcover, eBook, audiobook) on every book page, search and genre/format/price/rating filters, wishlist and 3-book compare. Five book clubs with monthly-pick voting and meeting RSVPs, author events and storytime booking, a 4-question Book Finder, promo checkout with pickup or shipping, and a PagePoints dashboard with a 2026 reading challenge.",
+    image: "images/pageturner.jpg",
+    imageAlt: "Shelves of books inside the PageTurner bookstore",
+    url: "https://mdtamimhasan4375-prog.github.io/pageturner/",
+    tags: ["30 books & format switching", "Book clubs & voting", "Events booking", "Reading challenge"],
+    featured: false
+  }
 ];
