@@ -816,4 +816,17 @@ window.PORTFOLIO_PROJECTS = [
     tags: ["32 plants & care filters", "Plant Finder quiz", "Watering schedules", "Workshops & Sprout Club"],
     featured: false
   }
+
+  ,{
+    id: "craftora",
+    name: "Craftora",
+    category: "Marketplace",
+    type: "Handmade crafts marketplace",
+    description: "A complete handmade marketplace with 30 pieces across seven crafts (ceramics, textiles & knit, woodwork, jewellery, candles & soap, art & paper, baskets & home) from eight independent maker shops, ready-to-ship vs made-to-order and personalization filters, wishlist and three-piece compare, maker following and messaging, a custom-order commission flow with quote estimates, a sell-your-craft page with fee calculator and live listing publishing, a gift finder quiz, promo checkout with CraftCoins and a full account dashboard.",
+    image: "images/craftora.jpg",
+    imageAlt: "Hands shaping clay on a pottery wheel at Craftora",
+    url: "https://mdtamimhasan4375-prog.github.io/craftora/",
+    tags: ["30 handmade pieces, 8 makers", "Custom order commissions", "Sell your craft + fee calculator", "Gift finder & CraftCoins"],
+    featured: false
+  }
 ];
