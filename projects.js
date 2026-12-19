@@ -920,4 +920,16 @@ window.PORTFOLIO_PROJECTS = [
     tags: ["24 dishes, 9 packages", "4-step quote builder", "Tasting booking & area checker", "Compare & guest estimator"],
     featured: false
   }
+  ,{
+    id: "cookbox",
+    name: "CookBox Daily",
+    category: "Food & Hospitality",
+    type: "Meal-kit delivery",
+    description: "A complete meal-kit delivery service in warm cream, herb green and carrot orange with 24 weekly recipes across meat, fish, vegetarian, vegan, family, quick, calorie-smart and high-protein collections. The menu searches, filters and sorts by time, calories and rating across this week and next; recipe pages scale ingredients for 2, 4 or 6 servings with step-by-step cooking, macros and allergens; the plan selector prices people by meals per week with live per-serving and monthly maths plus add-on bundles; and checkout handles delivery day, postcode, promo codes and gift cards. Subscribers manage skip, pause, resume and cancel from the dashboard alongside upcoming boxes, order history, favourites and CookCoins.",
+    image: "images/cookbox.jpg",
+    imageAlt: "Colourful grain and vegetable bowl from CookBox Daily",
+    url: "https://mdtamimhasan4375-prog.github.io/cookbox/",
+    tags: ["24 weekly recipes, dietary filters", "Plan selector, live pricing", "Skip, pause & cancel controls", "Gift cards & CookCoins"],
+    featured: false
+  }
 ];
