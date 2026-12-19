@@ -907,4 +907,17 @@ window.PORTFOLIO_PROJECTS = [
     tags: ["6 virtual brands, 36 dishes", "One cart across all brands", "Combos & scheduled orders", "Live tracking & Cloud Points"],
     featured: false
   }
+
+  ,{
+    id: "feastplan",
+    name: "FeastPlan Catering",
+    category: "Food & Hospitality",
+    type: "Catering service",
+    description: "A complete catering service website in deep olive, cream and brass with 24 dishes and 9 packages across weddings, corporate, private celebrations and drop-off — every package showing per-guest pricing, minimums, staffing and inclusions, with side-by-side compare and a live guest-count estimator with add-ons. Menus search and filter by event type and dietary needs with allergen tags; a four-step quote builder produces an itemised estimate with service charge, travel fee, tax and deposit, then saves the booking with a reference code; tastings book by package, date and time slot; a service-area checker prices travel by postcode area; and the dashboard tracks quotes with a status timeline, tastings, saved menus and profile settings.",
+    image: "images/feastplan.jpg",
+    imageAlt: "Elegant banquet hall set for a FeastPlan wedding breakfast",
+    url: "https://mdtamimhasan4375-prog.github.io/feastplan/",
+    tags: ["24 dishes, 9 packages", "4-step quote builder", "Tasting booking & area checker", "Compare & guest estimator"],
+    featured: false
+  }
 ];
