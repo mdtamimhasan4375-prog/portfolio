@@ -881,4 +881,17 @@ window.PORTFOLIO_PROJECTS = [
     tags: ["27 products, creator margins", "Designer Studio live mockup", "Profit calculator & listings", "Bulk discounts, promo checkout"],
     featured: false
   }
+
+  ,{
+    id: "sliceworks",
+    name: "SliceWorks",
+    category: "Food & Hospitality",
+    type: "Pizza chain ordering",
+    description: "A complete pizza-chain ordering site with a warm wood-fired identity — deep tomato red, charcoal and cream. It features a 31-item menu (12 pizzas, sides, drinks and desserts) with search, category, vegetarian, spicy and favourites filters; full pizza customisation by size, crust and extra toppings; and a build-your-own builder with a live illustrated preview, running price and named saved creations. Deals carry countdowns and tap-to-copy promo codes, a postcode checker finds the nearest of 8 kitchens with ETA and delivery fee, and SlicePoints loyalty spans four tiers. Checkout supports delivery or pickup, promo codes and points redemption, and every order gets live stage-by-stage tracking; accounts, cart, orders and favourites all persist between visits.",
+    image: "images/sliceworks.jpg",
+    imageAlt: "Pepperoni pizza with a cheese pull at SliceWorks",
+    url: "https://mdtamimhasan4375-prog.github.io/sliceworks/",
+    tags: ["31-item menu, dietary filters", "Build-your-own live preview", "Postcode checker, 8 kitchens", "Live order tracking & points"],
+    featured: false
+  }
 ];
