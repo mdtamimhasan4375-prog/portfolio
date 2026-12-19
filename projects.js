@@ -842,4 +842,17 @@ window.PORTFOLIO_PROJECTS = [
     tags: ["30 one-of-one pieces, 8 sellers", "20-minute bag hold & just sold", "Consignment payout estimator", "Friday Drop & style quiz"],
     featured: false
   }
+
+  ,{
+    id: "tradebulk",
+    name: "TradeBulk",
+    category: "Marketplace",
+    type: "Wholesale B2B marketplace",
+    description: "A complete wholesale B2B marketplace with 30 bulk products from eight suppliers (six verified manufacturers and trading companies across eight countries) spanning packaging, textiles, electronics components, food bulk, building materials, beauty and office supplies — every listing printing its MOQ, pack size and full four-step tier price ladder. The catalog filters by category, country, MOQ, price, verified and ready-to-ship with a dense list/grid toggle and compare; the cart groups by supplier and enforces MOQ and pack rules while tier prices drop automatically; checkout adds promo codes, freight modes, BulkPoints, PO numbers and Net-30/60 terms; and there is a full RFQ-to-quote workflow, supplier messaging and following, a commission calculator with live listing publishing, a sea/air/express/road freight estimator with bookings, quick reorder and a nine-tab business dashboard.",
+    image: "images/tradebulk.jpg",
+    imageAlt: "Forklift operator lifting stacked boxes in a TradeBulk warehouse",
+    url: "https://mdtamimhasan4375-prog.github.io/tradebulk/",
+    tags: ["30 products, 8 suppliers, tier pricing", "RFQ quotes into cart", "Net-30/60 terms & PO checkout", "Freight estimator & bookings"],
+    featured: false
+  }
 ];
