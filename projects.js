@@ -855,4 +855,17 @@ window.PORTFOLIO_PROJECTS = [
     tags: ["30 products, 8 suppliers, tier pricing", "RFQ quotes into cart", "Net-30/60 terms & PO checkout", "Freight estimator & bookings"],
     featured: false
   }
+
+  ,{
+    id: "boxjoy",
+    name: "BoxJoy",
+    category: "E-commerce",
+    type: "Subscription box service",
+    description: "A complete subscription box service with 24 curated boxes across snacks, beauty, coffee & tea, books, fitness, pet, kids and home & self-care — every box showing its contents value, subscriber count, past-box contents and reviews. The catalogue searches, filters and compares up to three boxes; each box page prices monthly, 3, 6 and 12-month plans with add-ons; a five-question quiz matches visitors to a box; a build-your-own studio packs 18 items into a 10-slot box with a live total and bundle saving; gifts run fixed-term with a reveal card preview and never auto-renew; checkout applies JOY20/FIRSTBOX/GIFT15 promo codes and JoyPoints; and the dashboard manages subscriptions with skip, pause, cancel and resume plus a delivery timeline, orders, wishlist and saved custom boxes.",
+    image: "images/boxjoy.jpg",
+    imageAlt: "Colourful BoxJoy subscription gift boxes ready to ship",
+    url: "https://mdtamimhasan4375-prog.github.io/boxjoy/",
+    tags: ["24 boxes, 8 categories", "Quiz & build-your-own box", "Gift flow, never auto-renews", "Skip/pause/cancel dashboard"],
+    featured: false
+  }
 ];
