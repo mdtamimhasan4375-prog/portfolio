@@ -829,4 +829,17 @@ window.PORTFOLIO_PROJECTS = [
     tags: ["30 handmade pieces, 8 makers", "Custom order commissions", "Sell your craft + fee calculator", "Gift finder & CraftCoins"],
     featured: false
   }
+
+  ,{
+    id: "rethread",
+    name: "ReThread Vintage",
+    category: "Marketplace",
+    type: "Vintage & thrift clothing marketplace",
+    description: "A complete vintage and thrift clothing marketplace with 30 one-of-one pieces from eight independent sellers across denim & workwear, dresses, outerwear, knitwear, tees, skirts & trousers and accessories — every piece with era, condition grade and honest flaws, label size plus modern fit, flat measurements and dating clues. A 20-minute bag hold protects one-of-one pieces, checkout marks them sold and drops them off the rail, and there are seller offers and messaging, a consignment payout estimator with live listing publishing, alterations booking, a Friday Drop countdown, a style quiz, promo checkout with ThreadPoints and a full account dashboard.",
+    image: "images/rethread.jpg",
+    imageAlt: "Stacked faded work jeans and denim jackets at ReThread Vintage",
+    url: "https://mdtamimhasan4375-prog.github.io/rethread/",
+    tags: ["30 one-of-one pieces, 8 sellers", "20-minute bag hold & just sold", "Consignment payout estimator", "Friday Drop & style quiz"],
+    featured: false
+  }
 ];
