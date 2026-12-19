@@ -894,4 +894,17 @@ window.PORTFOLIO_PROJECTS = [
     tags: ["31-item menu, dietary filters", "Build-your-own live preview", "Postcode checker, 8 kitchens", "Live order tracking & points"],
     featured: false
   }
+
+  ,{
+    id: "kitchencloud",
+    name: "KitchenCloud",
+    category: "Food & Hospitality",
+    type: "Cloud kitchen (multi-brand)",
+    description: "A complete multi-brand cloud kitchen with six virtual brands — Dum & Co. biryani, Stack Theory burgers, Verde Bowls, Umami Lane sushi & ramen, Sugar Circuit desserts and Daybreak Club breakfast — each with its own colour identity, chef, story and menu, 36 dishes and 6 combos in total. One shared cart orders across every brand in a single checkout with scheduled delivery or pickup, promo codes and live stage-by-stage tracking; a postcode checker maps six kitchen zones, dishes customise by portion, spice level and add-ons, and accounts, favourites, reorders and Cloud Points persist between visits.",
+    image: "images/kitchencloud.jpg",
+    imageAlt: "Saffron chicken biryani platter at KitchenCloud",
+    url: "https://mdtamimhasan4375-prog.github.io/kitchencloud/",
+    tags: ["6 virtual brands, 36 dishes", "One cart across all brands", "Combos & scheduled orders", "Live tracking & Cloud Points"],
+    featured: false
+  }
 ];
