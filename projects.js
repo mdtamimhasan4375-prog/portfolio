@@ -868,4 +868,17 @@ window.PORTFOLIO_PROJECTS = [
     tags: ["24 boxes, 8 categories", "Quiz & build-your-own box", "Gift flow, never auto-renews", "Skip/pause/cancel dashboard"],
     featured: false
   }
+
+  ,{
+    id: "printnest",
+    name: "PrintNest",
+    category: "E-commerce",
+    type: "Print-on-demand merch store",
+    description: "A complete print-on-demand merch store with 27 products — tees, hoodies, mugs, totes, caps, posters, notebooks and more — each showing base cost, retail price, creator margin, print method and production time. The catalogue searches, filters and compares up to three products; the Designer Studio customises any product with text in seven fonts, 16 motifs, colours and position sliders on a live mockup with bulk discounts and itemised pricing; creators use a profit calculator and publish their own listings; cart and checkout apply NEST15/FIRSTPRINT promo codes with free shipping over $75; and the dashboard tracks orders, saved designs, listings and earnings.",
+    image: "images/printnest.jpg",
+    imageAlt: "Colourful garments on wooden hangers at PrintNest",
+    url: "https://mdtamimhasan4375-prog.github.io/printnest/",
+    tags: ["27 products, creator margins", "Designer Studio live mockup", "Profit calculator & listings", "Bulk discounts, promo checkout"],
+    featured: false
+  }
 ];
