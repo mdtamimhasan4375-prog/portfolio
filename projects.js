@@ -970,4 +970,16 @@ window.PORTFOLIO_PROJECTS = [
     tags: ["24 flavours, diet filters", "Sundae Builder with saved stacks", "Party packages & estimator", "Scoop Club stamps, 10th free"],
     featured: false
   }
+  ,{
+    id: "truckbites",
+    name: "TruckBites",
+    category: "Food & Hospitality",
+    type: "Food truck locator & menu",
+    description: "A street-food poster-style collective of eight fictional food trucks — BBQ, tacos, burgers, ramen, pizza, Indian street food, grain bowls and a midnight deli — each with ratings, dietary flags, queue estimates and a weekly schedule generated around today's date so open-now badges and next-stop countdowns are always live. The locator pairs a stylised SVG street map with clickable pins, cuisine and open-now filters, a distance slider and sorting; the 24-dish menu filters by category, diet, heat and price with favourites and sold-out flags; dish pages add priced extras and spice levels with live totals; and order-ahead checkout picks a pickup truck and time slot with promo codes. Catering packages include a guest estimator, nearby alerts ping you when a truck parks close, and the stamp card makes every eighth main free.",
+    image: "images/truckbites.jpg",
+    imageAlt: "Burger and fries fresh off the grill at TruckBites",
+    url: "https://mdtamimhasan4375-prog.github.io/truckbites/",
+    tags: ["8 trucks, live open-now locator", "24 dishes, diet & heat filters", "Order-ahead pickup + promos", "Catering estimator, 8th main free"],
+    featured: false
+  }
 ];
