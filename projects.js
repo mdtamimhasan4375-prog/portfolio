@@ -982,4 +982,16 @@ window.PORTFOLIO_PROJECTS = [
     tags: ["8 trucks, live open-now locator", "24 dishes, diet & heat filters", "Order-ahead pickup + promos", "Catering estimator, 8th main free"],
     featured: false
   }
+  ,{
+    id: "tastetrail",
+    name: "TasteTrail",
+    category: "Food & Hospitality",
+    type: "Recipe sharing platform",
+    description: "A warm editorial cookbook community with 24 fully written recipes across eight cuisines — every dish with structured ingredients, a 0.5x to 3x servings scaler, step-by-step cook mode with a built-in timer, nutrition, ratings and reviews. Recipes search by dish or ingredient and filter by cuisine, course, diet, time and difficulty; cooks have profiles you can follow, six collections gather weeknight and celebration menus, and publishing your own recipe puts it straight into search and your dashboard. Saved cookbook, grocery list built from any recipe at your chosen scale, and a 7-day meal planner all persist between visits.",
+    image: "images/tastetrail.jpg",
+    imageAlt: "A steaming bowl of ramen, the TasteTrail recipe of the day",
+    url: "https://mdtamimhasan4375-prog.github.io/tastetrail/",
+    tags: ["24 recipes, serving scaler", "Cook mode + timer", "Publish your own recipes", "Grocery list & meal planner"],
+    featured: false
+  }
 ];
