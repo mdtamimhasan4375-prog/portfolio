@@ -932,4 +932,17 @@ window.PORTFOLIO_PROJECTS = [
     tags: ["24 weekly recipes, dietary filters", "Plan selector, live pricing", "Skip, pause & cancel controls", "Gift cards & CookCoins"],
     featured: false
   }
+
+  ,{
+    id: "leafsteam",
+    name: "Leaf & Steam",
+    category: "Food & Hospitality",
+    type: "Tea brand / tea shop",
+    description: "A complete loose-leaf tea shop in deep forest green, cream and amber with 18 teas from nine growing regions — black, green, oolong, white, matcha, chai and herbal — each with origin, altitude, tasting notes, caffeine level and exact brewing temperature and steep time. The shop searches tasting notes and filters by type, mood and caffeine with a price slider and sorting; product pages offer three sizes, favourites and club pricing; the Tea Club builder lets you pick three teas and a 2/4/6-week rhythm at 15% off with skip, pause, swap and cancel from the dashboard; and the brew guide pairs every tea with a working steep timer. Gift sets and gift cards, a mood-based tea finder, cart with free-delivery progress, promo checkout and order tracking complete the store.",
+    image: "images/leafsteam.jpg",
+    imageAlt: "Glass cup of amber tea with fresh mint at Leaf & Steam",
+    url: "https://mdtamimhasan4375-prog.github.io/leafsteam/",
+    tags: ["18 teas, mood & caffeine filters", "Tea Club pick-3 subscription", "Brew guide & steep timer", "Tea finder quiz & gift sets"],
+    featured: false
+  }
 ];
