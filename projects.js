@@ -1006,4 +1006,17 @@ window.PORTFOLIO_PROJECTS = [
     tags: ["22 classes, 66 sessions", "Live seats & booking", "Gift cards & promos", "Certificates & dashboard"],
     featured: false
   }
+
+  ,{
+    id: "brightsmile",
+    name: "BrightSmile Dental",
+    category: "Health",
+    type: "Dental clinic",
+    description: "A calm teal-and-sand dental clinic with 18 treatments across general, cosmetic, orthodontics, implants, kids and emergency care — every treatment with honest prices, visits, steps, aftercare and reviews. Patients search and filter treatments, meet 8 dentists, and book in a four-step flow with real dates and time slots; a cost estimator prices treatment with sedation and premium materials minus membership discount, three membership plans join in one tap, and a smile quiz, shade guide, emergency triage checker and insurance checker round it out. Appointments, family members and treatment-plan progress live in the patient dashboard.",
+    image: "images/brightsmile.jpg",
+    imageAlt: "Smiling patient in the treatment chair at BrightSmile Dental",
+    url: "https://mdtamimhasan4375-prog.github.io/brightsmile/",
+    tags: ["18 treatments, honest prices", "4-step appointment booking", "Cost estimator & membership", "Emergency triage & smile quiz"],
+    featured: false
+  }
 ];
