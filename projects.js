@@ -958,4 +958,16 @@ window.PORTFOLIO_PROJECTS = [
     tags: ["24 drinks, goal & dietary filters", "Build-your-own smoothie lab", "1/3/5-day cleanse plans", "Loyalty stamps, 10th free"],
     featured: false
   }
+  ,{
+    id: "scoopstudio",
+    name: "ScoopStudio",
+    category: "Food & Hospitality",
+    type: "Ice cream parlor",
+    description: "A complete small-batch ice cream parlour in pastel pink, cream and chocolate with 24 items across scoops, sundaes, shakes & floats and pints & cakes — every flavour with tasting notes, calories, dietary flags and ratings. The menu searches and filters by category and diet with a price slider and sorting; flavour pages offer three sizes and six priced toppings with live totals; the Sundae Builder stacks up to three scoops with a vessel, sauces and crunch, a live stacked preview, and named creations saved to the dashboard; and party packages estimate per-guest costs with a validated booking flow. Four locations with live open-now badges, pickup or delivery checkout with promo codes, and Scoop Club stamps where the tenth scoop is free complete the parlour.",
+    image: "images/scoopstudio.jpg",
+    imageAlt: "Two scoops in a waffle cone at ScoopStudio",
+    url: "https://mdtamimhasan4375-prog.github.io/scoopstudio/",
+    tags: ["24 flavours, diet filters", "Sundae Builder with saved stacks", "Party packages & estimator", "Scoop Club stamps, 10th free"],
+    featured: false
+  }
 ];
