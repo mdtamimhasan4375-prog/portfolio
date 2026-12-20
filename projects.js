@@ -945,4 +945,17 @@ window.PORTFOLIO_PROJECTS = [
     tags: ["18 teas, mood & caffeine filters", "Tea Club pick-3 subscription", "Brew guide & steep timer", "Tea finder quiz & gift sets"],
     featured: false
   }
+
+  ,{
+    id: "pressedfresh",
+    name: "PressedFresh",
+    category: "Food & Hospitality",
+    type: "Juice & smoothie bar",
+    description: "A complete cold-pressed juice and smoothie bar in bright citrus, coral and lime with 24 drinks across cold-pressed juices, smoothies and bowls, wellness shots and seasonal specials — every drink listing its ingredients, calories, protein and dietary flags. The menu searches and filters by category, goal and dietary needs with a price slider and sorting; drink pages offer three sizes and ten priced boosters with live price and nutrition; the smoothie lab lets you build your own blend from bases, fruit and boosters with a live sweetness meter and saved creations; and 1, 3 and 5-day cleanse plans show the full daily lineup in order. A weekly bottle subscription with skip, pause and cancel, four locations with live open-now badges, pickup or delivery checkout with promo codes, and loyalty stamps where the tenth drink is free complete the bar.",
+    image: "images/pressedfresh.jpg",
+    imageAlt: "Colourful smoothie bowls and fresh juices at PressedFresh",
+    url: "https://mdtamimhasan4375-prog.github.io/pressedfresh/",
+    tags: ["24 drinks, goal & dietary filters", "Build-your-own smoothie lab", "1/3/5-day cleanse plans", "Loyalty stamps, 10th free"],
+    featured: false
+  }
 ];
