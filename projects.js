@@ -1019,4 +1019,17 @@ window.PORTFOLIO_PROJECTS = [
     tags: ["18 treatments, honest prices", "4-step appointment booking", "Cost estimator & membership", "Emergency triage & smile quiz"],
     featured: false
   }
+
+  ,{
+    id: "visioncare",
+    name: "VisionCare Plus",
+    category: "Health",
+    type: "Eye hospital & optometry",
+    description: "A complete Dhanmondi eye hospital with 18 services across cataract, LASIK/SMILE/ICL, retina, glaucoma, cornea, children's eye care and optical — searchable with honest all-inclusive prices, 8 named consultants, and a four-step booking flow with real dates and conflict-aware time slots. A LASIK candidacy checker, cost estimator with 0% instalments, insurance cashless checker, emergency symptom triage and an interactive Snellen eye-chart test sit alongside an optical shop with cart, promo checkout and a patient dashboard for appointments, orders, wishlist and family members.",
+    image: "images/visioncare.jpg",
+    imageAlt: "Ophthalmologist examining a patient with a phoropter at VisionCare Plus",
+    url: "https://mdtamimhasan4375-prog.github.io/visioncare/",
+    tags: ["18 services, honest prices", "4-step appointment booking", "LASIK checker & eye chart", "Optical shop & dashboard"],
+    featured: false
+  }
 ];
