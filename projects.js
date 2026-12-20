@@ -994,4 +994,16 @@ window.PORTFOLIO_PROJECTS = [
     tags: ["24 recipes, serving scaler", "Cook mode + timer", "Publish your own recipes", "Grocery list & meal planner"],
     featured: false
   }
+  ,{
+    id: "simmerschool",
+    name: "SimmerSchool",
+    category: "Food & Hospitality",
+    type: "Cooking classes platform",
+    description: "A deep-teal and saffron cooking school with 22 hands-on classes across Italian, Japanese, Thai, Mexican, baking and more — every class with a five-lesson syllabus, chef profile, reviews and three dated sessions with live seat counts. Classes search and filter by cuisine, level, format and price; booking a session decrements seats, lands in your My Kitchen dashboard and can be cancelled to free the seat. Gift cards issue real redeemable codes, promo codes stack at checkout, private and corporate events price by guest count, and certificates unlock as you complete classes.",
+    image: "images/simmerschool.jpg",
+    imageAlt: "Students cooking together in the SimmerSchool teaching kitchen",
+    url: "https://mdtamimhasan4375-prog.github.io/simmerschool/",
+    tags: ["22 classes, 66 sessions", "Live seats & booking", "Gift cards & promos", "Certificates & dashboard"],
+    featured: false
+  }
 ];
