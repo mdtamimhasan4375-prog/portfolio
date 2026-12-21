@@ -1071,4 +1071,17 @@ window.PORTFOLIO_PROJECTS = [
     tags: ["12 programs, 8 dietitians", "BMI, calorie & macro tools", "7-day meal planner + grocery list", "Booking, checkout & dashboard"],
     featured: false
   }
+
+  ,{
+    id: "lifedrop",
+    name: "LifeDrop",
+    category: "Health",
+    type: "Blood donation network",
+    description: "A crimson-and-white blood donation network for Bangladesh: 24 donors across 10 cities searchable by exact or compatible blood group with privacy-first contact requests, a live urgent-request board with pledges and countdowns, donation camps with slot booking, blood stock by group and centre with low-stock alerts, an 8-question eligibility checker, a full compatibility matrix, and a donor dashboard with card, 90-day eligibility ring and badges. Blood is never sold and donors are never paid.",
+    image: "images/lifedrop.jpg",
+    imageAlt: "Blood donation at a LifeDrop camp in Bangladesh",
+    url: "https://mdtamimhasan4375-prog.github.io/lifedrop/",
+    tags: ["24 donors, 10 cities", "Urgent requests + pledges", "Camps, stock & eligibility", "Donor card & dashboard"],
+    featured: false
+  }
 ];
