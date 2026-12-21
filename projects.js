@@ -1123,4 +1123,17 @@ window.PORTFOLIO_PROJECTS = [
     tags: ["32 tests, open ৳ prices", "Home collection booking", "Report portal + print", "6 packages & dashboard"],
     featured: false
   }
+
+  ,{
+    id: "breathspace",
+    name: "BreathSpace Yoga",
+    category: "Health",
+    type: "Yoga studio",
+    description: "A calm sage, cream and terracotta yoga studio for Gulshan, Dhaka: 18 class styles from Sunrise Hatha and Candlelight Yin to prenatal, senior, kids and 36° hot yoga, each with level, intensity and open ৳ prices, plus a live 7-day schedule of 42 weekly classes filterable by day, style, teacher and time with mats remaining. Eight teacher profiles, passes, packs and memberships with a best-plan calculator, six workshops, a new-student guide, an interactive 4–4–6 breathing exercise and class-finder quiz, and booking with promo codes, membership credits and a practice dashboard with streaks complete the studio.",
+    image: "images/breathspace.jpg",
+    imageAlt: "A BreathSpace Yoga class in warrior pose in a sunlit studio",
+    url: "https://mdtamimhasan4375-prog.github.io/breathspace/",
+    tags: ["18 classes, 42 weekly sessions", "Live schedule & booking", "Memberships & credits", "Breathing tool & dashboard"],
+    featured: false
+  }
 ];
