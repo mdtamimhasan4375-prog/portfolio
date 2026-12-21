@@ -1032,4 +1032,17 @@ window.PORTFOLIO_PROJECTS = [
     tags: ["18 services, honest prices", "4-step appointment booking", "LASIK checker & eye chart", "Optical shop & dashboard"],
     featured: false
   }
+
+  ,{
+    id: "movewell",
+    name: "MoveWell Physio",
+    category: "Health",
+    type: "Physiotherapy center",
+    description: "A deep-green physiotherapy center built around one question — what brings you in? Eighteen treatments across spine, sports, post-surgical, neuro, women's health and kids & elderly care, each with honest ৳ prices, typical sessions and a four-step recovery path. Patients pick a condition, meet 8 named physiotherapists and book in four steps with real dates and conflict-aware slots; a symptom checker suggests the right treatment with red-flag guidance, a 14-exercise home library tracks daily streaks, session packs and memberships price themselves in the estimator, and appointments, saved treatments and orders live in the patient dashboard.",
+    image: "images/movewell.jpg",
+    imageAlt: "Physiotherapist guiding a patient through a stretch at MoveWell Physio",
+    url: "https://mdtamimhasan4375-prog.github.io/movewell/",
+    tags: ["18 treatments, honest ৳ prices", "4-step booking, 8 therapists", "Symptom checker & red flags", "Exercise streaks & dashboard"],
+    featured: false
+  }
 ];
