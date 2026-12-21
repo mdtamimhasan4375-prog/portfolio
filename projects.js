@@ -1084,4 +1084,17 @@ window.PORTFOLIO_PROJECTS = [
     tags: ["24 donors, 10 cities", "Urgent requests + pledges", "Camps, stock & eligibility", "Donor card & dashboard"],
     featured: false
   }
+
+  ,{
+    id: "rapidcare",
+    name: "RapidCare Ambulance",
+    category: "Health",
+    type: "Ambulance booking service",
+    description: "A navy dispatch-console ambulance service for Bangladesh: 14 units across 12 cities searchable by type and readiness, a four-step booking flow for emergency-now or scheduled transfers with distance-based fare estimates in ৳, and live trip tracking through dispatched, en route, arrived, on board and at-hospital stages with crew details and ETA countdown. Stations, paramedic crew, partner hospitals, membership plans with promo checkout, first-aid guides and a patient dashboard with bookings, saved addresses and emergency contacts complete the service.",
+    image: "images/rapidcare.jpg",
+    imageAlt: "A RapidCare ambulance ready for dispatch in Bangladesh",
+    url: "https://mdtamimhasan4375-prog.github.io/rapidcare/",
+    tags: ["14 units, 12 cities", "4-step booking, fare estimate", "Live trip tracking + ETA", "Membership & dashboard"],
+    featured: false
+  }
 ];
