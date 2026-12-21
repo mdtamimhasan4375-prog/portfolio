@@ -1110,4 +1110,17 @@ window.PORTFOLIO_PROJECTS = [
     tags: ["12 care types, 12 caregivers", "Care-needs check + weekly plan", "Cost estimator, open prices", "Assessment booking & dashboard"],
     featured: false
   }
+
+  ,{
+    id: "labquick",
+    name: "LabQuick",
+    category: "Health",
+    type: "Diagnostic lab test booking",
+    description: "A crisp white, cobalt and teal diagnostic laboratory for Bangladesh built around a test-finder hero: 32 tests with open ৳ prices, sample type, fasting guidance and report times, searchable and filterable by category, plus 6 health check packages. Booking runs three steps for home sample collection or a centre visit with real dates, conflict-aware slots, promo codes and a confirmation reference; the report portal opens with reference and mobile number to a status timeline and a printable report with values and reference ranges. Ten centres, preparation guides, saved tests and a patient dashboard with bookings and reports complete the service.",
+    image: "images/labquick.jpg",
+    imageAlt: "Blue laboratory test tubes at LabQuick diagnostics",
+    url: "https://mdtamimhasan4375-prog.github.io/labquick/",
+    tags: ["32 tests, open ৳ prices", "Home collection booking", "Report portal + print", "6 packages & dashboard"],
+    featured: false
+  }
 ];
