@@ -1058,4 +1058,17 @@ window.PORTFOLIO_PROJECTS = [
     tags: ["18 services, honest ৳ fees", "Therapist matcher + 4-step booking", "Wellbeing self-check & breathing", "Sliding scale, groups & dashboard"],
     featured: false
   }
+
+  ,{
+    id: "nutripath",
+    name: "NutriPath",
+    category: "Health",
+    type: "Nutrition & diet planning",
+    description: "A cream, deep-green and citrus nutrition clinic in Dhaka with online diet planning across Bangladesh — 12 programs from weight care and PCOS to diabetes, pregnancy and sports fuelling, each with honest ৳ prices, and 8 named dietitians. Booking runs in steps with real dates and conflict-aware slots; BMI, calorie and macro tools use real Mifflin–St Jeor math; a seven-day meal-plan builder generates plans from a 20-recipe dataset with meal swaps and an aggregated grocery list; and plans, promo checkout, weight chart, water tracker and streaks live in the member dashboard.",
+    image: "images/nutripath.jpg",
+    imageAlt: "A colourful nourish bowl at NutriPath nutrition clinic",
+    url: "https://mdtamimhasan4375-prog.github.io/nutripath/",
+    tags: ["12 programs, 8 dietitians", "BMI, calorie & macro tools", "7-day meal planner + grocery list", "Booking, checkout & dashboard"],
+    featured: false
+  }
 ];
