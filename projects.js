@@ -1097,4 +1097,17 @@ window.PORTFOLIO_PROJECTS = [
     tags: ["14 units, 12 cities", "4-step booking, fare estimate", "Live trip tracking + ETA", "Membership & dashboard"],
     featured: false
   }
+
+  ,{
+    id: "careathome",
+    name: "CareAtHome",
+    category: "Health",
+    type: "Home nursing care service",
+    description: "A warm cream, deep-teal and peach home nursing service for Bangladesh: 12 care types from skilled nursing and dementia care to overnight, live-in, mother-and-newborn and respite, each with open ৳ prices, plus 12 named nurses and caregivers searchable by skill, area and hourly rate. A four-question care-needs check builds a suggested weekly care plan with a day-by-day timetable, a cost estimator prices hours, days and weeks, and free home-assessment booking, care guides, shortlist and a family dashboard with bookings and care plan complete the service.",
+    image: "images/careathome.jpg",
+    imageAlt: "A CareAtHome nurse visiting an elderly man at home",
+    url: "https://mdtamimhasan4375-prog.github.io/careathome/",
+    tags: ["12 care types, 12 caregivers", "Care-needs check + weekly plan", "Cost estimator, open prices", "Assessment booking & dashboard"],
+    featured: false
+  }
 ];
