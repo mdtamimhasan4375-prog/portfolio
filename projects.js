@@ -1045,4 +1045,17 @@ window.PORTFOLIO_PROJECTS = [
     tags: ["18 treatments, honest ৳ prices", "4-step booking, 8 therapists", "Symptom checker & red flags", "Exercise streaks & dashboard"],
     featured: false
   }
+
+  ,{
+    id: "mindharbor",
+    name: "MindHarbor",
+    category: "Health",
+    type: "Mental health therapy platform",
+    description: "A warm ivory-and-plum therapy practice in Dhanmondi with secure video sessions across Bangladesh — 18 services from anxiety and couples to teen, trauma, postpartum and psychiatry, each with honest ৳ fees, and 9 named therapists filterable by specialty, language, format and fee. A six-question matcher suggests three therapists with reasons and next openings; booking runs four steps with real dates and conflict-aware slots; and a two-part wellbeing self-check scores mood and anxiety with non-diagnostic guidance and clear crisis signposting. Guided 4-4-6 breathing, a sliding-scale fee calculator, session packs with promo checkout, group enrolment, a journal, publishable client stories and a dashboard with mood journal and streaks complete the platform.",
+    image: "images/mindharbor.jpg",
+    imageAlt: "A calm therapy session at MindHarbor in Dhanmondi",
+    url: "https://mdtamimhasan4375-prog.github.io/mindharbor/",
+    tags: ["18 services, honest ৳ fees", "Therapist matcher + 4-step booking", "Wellbeing self-check & breathing", "Sliding scale, groups & dashboard"],
+    featured: false
+  }
 ];
