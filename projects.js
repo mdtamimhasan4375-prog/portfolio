@@ -1186,4 +1186,16 @@ window.PORTFOLIO_PROJECTS = [
     tags: ["EPI schedule & reminders", "Dose tracking & progress ring", "Growth & comfort logs", "Printable record"],
     featured: false
   }
+  ,{
+    id: "goldenyears",
+    name: "GoldenYears Care",
+    category: "Health",
+    type: "Elderly care home",
+    description: "A warm cream, deep-green and gold elderly care home group for Bangladesh with nine homes from Dhanmondi to Sylhet, searchable by city and care type with favourites and detail views. Four care levels — Independent, Assisted, Memory Care and Respite — carry an all-inclusive monthly cost calculator in taka with suite choices and extras. Families book free in-person or video tours with a booking reference, reserve seats at weekly activities from Rabindra sangeet to carrom leagues, and follow everything in a family dashboard with tours, activities, favourite homes, payments and care-team messaging. Family Plus and Pro portal plans check out with promo codes via bKash, Nagad or card.",
+    image: "images/goldenyears.jpg",
+    imageAlt: "An elderly couple embracing warmly at GoldenYears Care",
+    url: "https://mdtamimhasan4375-prog.github.io/goldenyears/",
+    tags: ["9 homes & tour booking", "Care cost calculator", "Activities & seat booking", "Family dashboard"],
+    featured: false
+  }
 ];
