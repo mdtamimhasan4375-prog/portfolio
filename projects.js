@@ -1162,4 +1162,16 @@ window.PORTFOLIO_PROJECTS = [
     tags: ["Sleep score & stages", "Hypnogram & 14-night history", "Smart alarm & insights", "Soundscapes & sleep timer"],
     featured: false
   }
+  ,{
+    id: "lunacycle",
+    name: "LunaCycle",
+    category: "Health",
+    type: "Women's health tracker",
+    description: "A gentle rose-and-plum women's health tracker for Bangladesh built around a cycle ring: today's phase and tip, next period, estimated ovulation and fertile window from your own history. The month calendar shades period, predicted, fertile, ovulation and PMS days, and tapping any day shows its log. Daily logging covers flow, 20 symptoms in four groups, mood, energy, pain, waking temperature, water and notes; insights reveal cycle-length history, symptom patterns, mood by phase and flow distribution. An 18-article reviewed health library, discreet reminders, a printable doctor report, CSV export, delete-all-data controls and ৳ Plus plans with promo-code bKash, Nagad and card checkout complete the app — with predictions clearly labelled estimates, never contraception.",
+    image: "images/lunacycle.jpg",
+    imageAlt: "A woman resting peacefully among soft flowers in LunaCycle",
+    url: "https://mdtamimhasan4375-prog.github.io/lunacycle/",
+    tags: ["Cycle ring & calendar", "Symptom & mood logging", "Pattern insights", "Doctor report"],
+    featured: false
+  }
 ];
