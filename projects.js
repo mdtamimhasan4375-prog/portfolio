@@ -1149,4 +1149,17 @@ window.PORTFOLIO_PROJECTS = [
     tags: ["24 guided sessions", "Breathing player & sleep timer", "6 courses, day-by-day", "Mood journal & streaks"],
     featured: false
   }
+
+  ,{
+    id: "dreamtrack",
+    name: "DreamTrack",
+    category: "Health",
+    type: "Sleep tracking app",
+    description: "A midnight-navy sleep tracker for Bangladesh built around one big score ring: last night's score with deep, light, REM and awake stages, a stage-by-stage hypnogram, and a 14-night history you can search, filter, sort, add to, edit and delete. Insights compare weeks, bedtime consistency and sleep debt, and show which habits — exercise, reading, no caffeine — actually raise your score. A smart-alarm bedtime calculator, wind-down checklist, live-generated soundscapes (monsoon rain, Cox's Bazar shore, ceiling-fan hum) with a sleep timer, and ৳ Plus plans with promo-code bKash, Nagad and card checkout complete the app.",
+    image: "images/dreamtrack.jpg",
+    imageAlt: "A calm dark DreamTrack bedroom ready for sleep",
+    url: "https://mdtamimhasan4375-prog.github.io/dreamtrack/",
+    tags: ["Sleep score & stages", "Hypnogram & 14-night history", "Smart alarm & insights", "Soundscapes & sleep timer"],
+    featured: false
+  }
 ];
