@@ -1136,4 +1136,17 @@ window.PORTFOLIO_PROJECTS = [
     tags: ["18 classes, 42 weekly sessions", "Live schedule & booking", "Memberships & credits", "Breathing tool & dashboard"],
     featured: false
   }
+
+  ,{
+    id: "stillmind",
+    name: "StillMind",
+    category: "Health",
+    type: "Meditation app",
+    description: "A deep-indigo meditation app for Bangladesh built around a slow breathing circle: 24 guided sessions across stress, sleep, focus, anxiety, morning, body scan and mindfulness, searchable and filterable by category, duration and level, with favourites that persist. The player pairs a progress ring and 4–4–6 breathing guide with WebAudio ambient tones, a sleep timer and completion logging; six multi-day courses track day-by-day progress, and eight sleep stories and soundscapes — a haor night train, monsoon rain — sit in a darker moon register. Mood check-ins with recommendations, a journal, streaks and a 7-day activity chart, daily goals and reminders, and ৳ subscription plans with promo-code bKash, Nagad and card checkout complete the app.",
+    image: "images/stillmind.jpg",
+    imageAlt: "A StillMind meditation session at dawn",
+    url: "https://mdtamimhasan4375-prog.github.io/stillmind/",
+    tags: ["24 guided sessions", "Breathing player & sleep timer", "6 courses, day-by-day", "Mood journal & streaks"],
+    featured: false
+  }
 ];
