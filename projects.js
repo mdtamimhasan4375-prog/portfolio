@@ -1222,4 +1222,16 @@ window.PORTFOLIO_PROJECTS = [
     tags: ["12 language courses", "Playable lessons, XP & streaks", "Placement test & tutors", "Learner dashboard"],
     featured: false
   }
+  ,{
+    id: "kidquest",
+    name: "KidQuest Learning",
+    category: "Education",
+    type: "Kids learning platform",
+    description: "A playful quest-based learning platform for children aged 4–12 with 12 courses across Math, English, Bangla, Science, Coding, Art, Geography and Music, searchable and filterable by subject and age band with favourites and unit-by-unit curriculum. A winding 10-node quest map runs mini-quizzes from a 25-question bank that earn stars, XP, streaks and badges, while a parent area tracks child profiles, subject progress, weekly activity and screen-time goals. Plans check out monthly or yearly with promo codes via bKash, Nagad or card, six teachers take free-trial bookings, and a family dashboard keeps enrolments, badges, bookings and payments in one place.",
+    image: "images/kidquest.jpg",
+    imageAlt: "Children raising hands in a bright KidQuest Learning classroom",
+    url: "https://mdtamimhasan4375-prog.github.io/kidquest/",
+    tags: ["12 courses, ages 4–12", "Quest map, stars & badges", "Parent dashboard", "Trial classes & plans"],
+    featured: false
+  }
 ];
