@@ -1198,4 +1198,16 @@ window.PORTFOLIO_PROJECTS = [
     tags: ["9 homes & tour booking", "Care cost calculator", "Activities & seat booking", "Family dashboard"],
     featured: false
   }
+  ,{
+    id: "codesprint",
+    name: "CodeSprint Academy",
+    category: "Education",
+    type: "Coding bootcamp",
+    description: "A dark terminal-inspired coding bootcamp for Bangladesh with 12 career programs — full-stack, React, Node, Python and data, Flutter, DevOps, QA, AI/ML and freelancing — searchable and filterable by track, level and format, each with week-by-week curriculum, cohort dates and seats left. Eight mentors, graduate outcomes with a salary chart and project showcase, a three-step admissions application with a scholarship quiz worth up to 30%, instalment calculator and promo checkout via bKash, Nagad or card, plus a student dashboard with lesson checklists, progress, assignments and payments complete the academy.",
+    image: "images/codesprint.jpg",
+    imageAlt: "Developers coding together at CodeSprint Academy",
+    url: "https://mdtamimhasan4375-prog.github.io/codesprint/",
+    tags: ["12 programs & curriculum", "Admissions & scholarship quiz", "Mentors & outcomes", "Student dashboard"],
+    featured: false
+  }
 ];
