@@ -1210,4 +1210,16 @@ window.PORTFOLIO_PROJECTS = [
     tags: ["12 programs & curriculum", "Admissions & scholarship quiz", "Mentors & outcomes", "Student dashboard"],
     featured: false
   }
+  ,{
+    id: "lingualeap",
+    name: "LinguaLeap",
+    category: "Education",
+    type: "Language learning platform",
+    description: "A bright gamified language learning platform for Bangladesh with 12 courses — IELTS, Spoken English, JLPT Japanese, TOPIK Korean, Goethe German, DELF French and more — searchable and filterable by level and category with favourites and unit-by-unit curriculum. A playable lesson path with multiple-choice, match-pairs and word-bank exercises earns XP and streaks, a 10-question placement test maps learners to CEFR A1–C1, and eight tutors take trial-session bookings with real time slots. Plans check out monthly or yearly with promo codes via bKash, Nagad or card, and a learner dashboard tracks XP, streak calendar, enrolled courses, bookings, payments and achievements.",
+    image: "images/lingualeap.jpg",
+    imageAlt: "A learner in an online language lesson at LinguaLeap",
+    url: "https://mdtamimhasan4375-prog.github.io/lingualeap/",
+    tags: ["12 language courses", "Playable lessons, XP & streaks", "Placement test & tutors", "Learner dashboard"],
+    featured: false
+  }
 ];
