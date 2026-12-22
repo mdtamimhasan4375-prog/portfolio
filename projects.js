@@ -1174,4 +1174,16 @@ window.PORTFOLIO_PROJECTS = [
     tags: ["Cycle ring & calendar", "Symptom & mood logging", "Pattern insights", "Doctor report"],
     featured: false
   }
+  ,{
+    id: "vaxtrack",
+    name: "VaxTrack Kids",
+    category: "Health",
+    type: "Child vaccination tracker",
+    description: "A cheerful sky-blue vaccination tracker for Bangladesh parents built on the national EPI schedule: BCG at birth, Pentavalent, PCV, OPV and fIPV at 6, 10 and 14 weeks, MR at 9 months and MR with typhoid at 15 months. Add each child once and every due date is worked out from their date of birth, with a progress ring, next-dose countdown and due, overdue and given states. Mark doses given with centre, batch and notes, set reminder lead times, log growth with a chart and post-vaccine comfort checks, browse a 14-article parent library and 12 vaccination centres, then print the record or export CSV — with clear notes to always follow the dates on the child's EPI card. ৳ Plus plans with promo-code bKash, Nagad and card checkout complete the app.",
+    image: "images/vaxtrack.jpg",
+    imageAlt: "A smiling baby held safely in a parent's arms in VaxTrack Kids",
+    url: "https://mdtamimhasan4375-prog.github.io/vaxtrack/",
+    tags: ["EPI schedule & reminders", "Dose tracking & progress ring", "Growth & comfort logs", "Printable record"],
+    featured: false
+  }
 ];
