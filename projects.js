@@ -1258,4 +1258,16 @@ window.PORTFOLIO_PROJECTS = [
     tags: ["12 verified tutors", "Compare & free trial booking", "Packages, promo & payments", "Learner dashboard"],
     featured: false
   }
+  ,{
+    id: "melodyhouse",
+    name: "MelodyHouse",
+    category: "Education",
+    type: "Music school",
+    description: "A warm concert-hall styled music school for Dhaka with 12 lesson programs — Piano, Guitar, Violin, Vocals & Rabindra Sangeet, Harmonium, Tabla, Drums, Keyboard, Ukulele, Flute & Bansuri, Music Theory and Kids Music — searchable and filterable by category, age and mode with favourites and curriculum modals. Eight teachers take free trial bookings from live weekly slots, tuition plans check out monthly or by term with promo codes via bKash, Nagad or card, and a practice room adds a practice log with weekly goal ring and streaks, a WebAudio metronome with tap tempo and a note-trainer quiz, plus recital RSVPs and a student dashboard.",
+    image: "images/melodyhouse.jpg",
+    imageAlt: "A grand piano at MelodyHouse music school",
+    url: "https://mdtamimhasan4375-prog.github.io/melodyhouse/",
+    tags: ["12 lesson programs", "8 teachers & trial booking", "Practice room & metronome", "Recitals & dashboard"],
+    featured: false
+  }
 ];
