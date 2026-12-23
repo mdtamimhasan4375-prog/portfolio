@@ -1282,4 +1282,16 @@ window.PORTFOLIO_PROJECTS = [
     tags: ["12 art & design courses", "8 instructors & trial booking", "Gallery wall & studio tools", "Exhibitions & dashboard"],
     featured: false
   }
+  ,{
+    id: "drivesafe",
+    name: "DriveSafe Academy",
+    category: "Education",
+    type: "Driving school",
+    description: "A navy-and-amber driving school for Mirpur, Dhaka with 12 courses — Beginner Automatic & Manual, Intensive 10-Day, Refresher, BRTA Test Preparation, Theory & Road Signs, Women-Only Batches, Highway & Long-Drive, Parking Mastery, Defensive Driving, Corporate Driver Training and single pay-as-you-go lessons — searchable and filterable by category and gearbox with favourites and syllabus modals. Eight instructors take bookings from live weekly slots with pickup across 12 zones, promo codes and bKash, Nagad or card payment, while a theory room adds a road-sign guide and a 10-question quiz with a saved best score, a pricing estimator and a student dashboard.",
+    image: "images/drivesafe.jpg",
+    imageAlt: "A DriveSafe Academy instructor guiding a learner at the wheel",
+    url: "https://mdtamimhasan4375-prog.github.io/drivesafe/",
+    tags: ["12 driving courses", "8 instructors & slot booking", "Theory quiz & road signs", "Pickup zones & dashboard"],
+    featured: false
+  }
 ];
