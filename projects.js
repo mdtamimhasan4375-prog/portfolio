@@ -1318,4 +1318,17 @@ window.PORTFOLIO_PROJECTS = [
     tags: ["18 scholarships", "Explainable match score", "Deadline tracker", "Advisor booking"],
     featured: false
   }
+,
+  {
+    id: "dormnest",
+    name: "DormNest",
+    category: "Education",
+    type: "Student hostel / dorm booking",
+    description: "A warm terracotta-and-teal student hostel booking platform for Bangladesh with 18 verified hostels across 8 cities — Dhaka, Chattogram, Rajshahi, Khulna, Sylhet, Mymensingh, Barishal and Cumilla — searchable and filterable by city, gender, room type, budget and amenities with favourites, sorting and a 3-hostel compare tray. Each hostel opens a gallery, house rules and resident reviews with a full booking flow: room type, move-in date, stay length, meal and laundry add-ons, promo codes and bKash, Nagad or card payment with an instant booking reference. A roommate-matching quiz scores lifestyle compatibility, campus visits book from live time slots, membership plans activate monthly or yearly, and a student dashboard keeps bookings, visits, payments and favourites in one place.",
+    image: "images/dormnest.jpg",
+    imageAlt: "A bright DormNest student hostel common room with bunk beds",
+    url: "https://mdtamimhasan4375-prog.github.io/dormnest/",
+    tags: ["18 hostels · 8 cities", "Booking with promo codes", "Roommate matching", "Visit slots & dashboard"],
+    featured: false
+  }
 ];
