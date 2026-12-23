@@ -1305,5 +1305,17 @@ window.PORTFOLIO_PROJECTS = [
     url: "https://mdtamimhasan4375-prog.github.io/littlesteps/",
     tags: ["8 preschool programs", "Tour & teacher booking", "Online admissions", "Parent portal"],
     featured: false
+  },
+  {
+    id: "scholarpath",
+    name: "ScholarPath",
+    category: "Education",
+    type: "Scholarship finder",
+    description: "A scholarship finder for Bangladeshi students with 18 featured awards across 16 countries — searchable and filterable by country, degree level, field and funding with detail modals, saved lists and application tracking. A six-question profile produces an explainable match score for every scholarship, showing each eligibility verdict and reason, while the deadline tracker adds countdowns, stages and tick-off document checklists. Eight advisors take slot bookings, and Starter, Pro and Mentor plans check out with promo codes via bKash, Nagad or card, all kept in a personal dashboard.",
+    image: "images/scholarpath.jpg",
+    imageAlt: "Graduates throwing their caps into the air outside a university building",
+    url: "https://mdtamimhasan4375-prog.github.io/scholarpath/",
+    tags: ["18 scholarships", "Explainable match score", "Deadline tracker", "Advisor booking"],
+    featured: false
   }
 ];
