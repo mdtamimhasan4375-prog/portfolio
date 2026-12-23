@@ -1270,4 +1270,16 @@ window.PORTFOLIO_PROJECTS = [
     tags: ["12 lesson programs", "8 teachers & trial booking", "Practice room & metronome", "Recitals & dashboard"],
     featured: false
   }
+  ,{
+    id: "canvaslab",
+    name: "CanvasLab",
+    category: "Education",
+    type: "Art & design school",
+    description: "A bold studio-styled art & design school for Banani, Dhaka with 12 courses — Drawing Foundations, Oil & Acrylic Painting, Watercolour, Graphic Design, UI/UX with Figma, Digital Illustration, Pottery, Sculpture, Calligraphy, Photography, Kids Art Club and Portfolio Prep — searchable and filterable by category, level and mode with favourites and week-by-week curriculum modals. Eight working-artist instructors take free trial bookings from live weekly slots, a student gallery wall collects likes, and Studio tools add a sketchpad with undo and saved sketches, a colour-palette generator with saved palettes and a daily drawing challenge with streaks. Exhibitions take RSVPs, tuition plans check out monthly or by term with promo codes via bKash, Nagad or card, and a student dashboard tracks bookings, payments, sketches and favourites.",
+    image: "images/canvaslab.jpg",
+    imageAlt: "An artist painting at an easel in the CanvasLab studio",
+    url: "https://mdtamimhasan4375-prog.github.io/canvaslab/",
+    tags: ["12 art & design courses", "8 instructors & trial booking", "Gallery wall & studio tools", "Exhibitions & dashboard"],
+    featured: false
+  }
 ];
