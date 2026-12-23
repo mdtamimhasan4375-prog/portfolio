@@ -1246,4 +1246,16 @@ window.PORTFOLIO_PROJECTS = [
     tags: ["12 exam tracks", "Timed mock tests & analytics", "Study planner & mentors", "Learner dashboard"],
     featured: false
   }
+  ,{
+    id: "tutorbridge",
+    name: "TutorBridge",
+    category: "Education",
+    type: "Tutor marketplace",
+    description: "A trusted tutor marketplace for Bangladesh with 12 NID-verified tutor profiles across Mathematics, Physics, Chemistry, Biology, English, Bangla, ICT & Coding and Accounting, searchable and filterable by subject, class, mode and price with favourites and side-by-side compare. Each tutor profile carries reviews, education and a weekly availability grid leading into a full booking flow — free trial lesson or lesson packages with promo codes via bKash, Nagad or card — plus a subjects hub, pricing cost estimator, become-a-tutor earnings calculator and application, and a learner dashboard tracking bookings, saved tutors and messages.",
+    image: "images/tutorbridge.jpg",
+    imageAlt: "A verified TutorBridge tutor teaching a student",
+    url: "https://mdtamimhasan4375-prog.github.io/tutorbridge/",
+    tags: ["12 verified tutors", "Compare & free trial booking", "Packages, promo & payments", "Learner dashboard"],
+    featured: false
+  }
 ];
