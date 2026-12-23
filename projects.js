@@ -1293,5 +1293,17 @@ window.PORTFOLIO_PROJECTS = [
     url: "https://mdtamimhasan4375-prog.github.io/drivesafe/",
     tags: ["12 driving courses", "8 instructors & slot booking", "Theory quiz & road signs", "Pickup zones & dashboard"],
     featured: false
+  },
+  {
+    id: "littlesteps",
+    name: "LittleSteps Preschool",
+    category: "Education",
+    type: "Kindergarten / preschool",
+    description: "A warm, playful kindergarten for ages 2–6 in Sector 6, Uttara, Dhaka with 8 programs — Toddler Playgroup, Nursery, Pre-KG, Kindergarten, Montessori Morning, After-School Care, Weekend Art & Music Club and Summer Camp — searchable and filterable by age and category with favourites and daily-schedule modals. Parents check age eligibility by date of birth, book campus tours and teacher meetings from live slots, and apply online with an instant reference code, while transparent taka tuition adds a fee calculator with sibling discounts, transport and meal add-ons and bKash, Nagad or card payment. Eight teachers, a photo gallery with lightbox and a parent portal keep applications, bookings, receipts, child profiles and notices in one place.",
+    image: "images/littlesteps.jpg",
+    imageAlt: "A LittleSteps teacher giving high-fives to children at the activity table",
+    url: "https://mdtamimhasan4375-prog.github.io/littlesteps/",
+    tags: ["8 preschool programs", "Tour & teacher booking", "Online admissions", "Parent portal"],
+    featured: false
   }
 ];
