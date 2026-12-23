@@ -1234,4 +1234,16 @@ window.PORTFOLIO_PROJECTS = [
     tags: ["12 courses, ages 4–12", "Quest map, stars & badges", "Parent dashboard", "Trial classes & plans"],
     featured: false
   }
+  ,{
+    id: "prepmaster",
+    name: "PrepMaster",
+    category: "Education",
+    type: "Exam preparation platform",
+    description: "A focused exam-preparation platform for Bangladeshi aspirants with 12 tracks — BCS, Bank Job, SSC, HSC, university, medical and engineering admission, IELTS, GRE, GMAT, NTRCA and primary teacher — searchable and filterable by category and level with favourites and full syllabus modals. A playable timed mock test runs a 24-question bank with question palette, mark-for-review, negative marking, percentile results and per-question explanations, feeding a study planner with daily targets, subject progress and weak-topic recommendations. Eight mentors take counselling bookings, plans check out monthly or yearly with promo codes via bKash, Nagad or card, and a learner dashboard tracks enrolments, mock history, streaks, bookings, payments and achievements.",
+    image: "images/prepmaster.jpg",
+    imageAlt: "A student preparing for competitive exams at PrepMaster",
+    url: "https://mdtamimhasan4375-prog.github.io/prepmaster/",
+    tags: ["12 exam tracks", "Timed mock tests & analytics", "Study planner & mentors", "Learner dashboard"],
+    featured: false
+  }
 ];
