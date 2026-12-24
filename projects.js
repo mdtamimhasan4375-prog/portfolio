@@ -1342,5 +1342,17 @@ window.PORTFOLIO_PROJECTS = [
     url: "https://mdtamimhasan4375-prog.github.io/scholarpress/",
     tags: ["12 journals · 24 articles", "Submission wizard & waivers", "Peer review hub", "Citations & dashboard"],
     featured: false
+  },
+  {
+    id: "quizarena",
+    name: "QuizArena",
+    category: "Education",
+    type: "Online quiz / trivia platform",
+    description: "A high-energy trivia arena in electric indigo, lime and coral with 18 timed quizzes across 8 categories — science, history, geography, sports, cinema, literature, Bangladesh and technology — built on 80 hand-written questions with explanations. Every round runs against a countdown with speed-and-streak scoring, 50:50, +10-second and skip lifelines, instant answer feedback and a full review. A daily challenge with live countdown feeds day streaks, XP levels and 8 unlockable badges, daily, weekly and all-time leaderboards raise a champions podium, QuizArena Studio lets players publish their own quizzes, and Free, Arena Pro and Classroom plans check out with promo codes via bKash, Nagad or card — all tracked in a personal dashboard.",
+    image: "images/quizarena.jpg",
+    imageAlt: "Friends laughing together at a QuizArena team quiz night",
+    url: "https://mdtamimhasan4375-prog.github.io/quizarena/",
+    tags: ["18 quizzes · 80 questions", "Timer, streaks & lifelines", "Daily challenge & badges", "Leaderboard & quiz studio"],
+    featured: false
   }
 ];
