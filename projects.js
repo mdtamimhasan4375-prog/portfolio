@@ -1392,4 +1392,17 @@ window.PORTFOLIO_PROJECTS = [
     tags: ["16 airports · 5 airlines", "Fare calendar & filters", "Seat map & e-ticket checkout", "Price alerts & SkyPoints"],
     featured: false
   }
+  ,
+  {
+    id: "railroute",
+    name: "RailRoute",
+    category: "Travel",
+    type: "Train ticket booking platform",
+    description: "A deep-green, teal and amber train ticket booking platform for Bangladesh with 21 stations and 12 train services across Shovan Chair, First Class, Snigdha and AC Berth classes. Search swaps stations in one tap, a fare calendar highlights cheaper days, and filters and sorting narrow trains by departure time, price, duration and rating. Booking opens a coach and seat map with window and aisle seats, meal, insurance and baggage extras, promo codes and bKash, Nagad or card checkout with an instant PNR e-ticket, while Manage Booking handles ticket lookup, date changes and clear cancellation refunds — with price alerts, saved routes and passengers, RailClub membership and RailPoints tracked in a personal dashboard.",
+    image: "images/railroute.jpg",
+    imageAlt: "Train arriving at a station platform on RailRoute",
+    url: "https://mdtamimhasan4375-prog.github.io/railroute/",
+    tags: ["21 stations · 12 trains", "Coach & seat map", "PNR e-ticket checkout", "Price alerts & RailPoints"],
+    featured: false
+  }
 ];
