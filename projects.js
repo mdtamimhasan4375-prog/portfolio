@@ -1330,5 +1330,17 @@ window.PORTFOLIO_PROJECTS = [
     url: "https://mdtamimhasan4375-prog.github.io/dormnest/",
     tags: ["18 hostels · 8 cities", "Booking with promo codes", "Roommate matching", "Visit slots & dashboard"],
     featured: false
+  },
+  {
+    id: "scholarpress",
+    name: "ScholarPress",
+    category: "Education",
+    type: "Research journal platform",
+    description: "An open-access academic publishing platform in deep ink, burgundy and gold with 12 peer-reviewed journals — medicine, computing, environment, humanities and more — each showing impact factor, acceptance rate, decision speed and article charges, searchable and filterable by field with a 3-journal compare tray. A 24-article library offers keyword search, journal and type filters, sorting, reading-list saves, APA and BibTeX citation export and full-text downloads. Authors submit through a 4-step wizard with draft saving and waiver requests, reviewers accept invitations and score manuscripts on four criteria, special-issue calls count down to their deadlines, and Reader, Author Plus and Institution plans check out with promo codes — all tracked in a researcher dashboard with five editorial stages.",
+    image: "images/scholarpress.jpg",
+    imageAlt: "Researchers reading in a wood-panelled university library on ScholarPress",
+    url: "https://mdtamimhasan4375-prog.github.io/scholarpress/",
+    tags: ["12 journals · 24 articles", "Submission wizard & waivers", "Peer review hub", "Citations & dashboard"],
+    featured: false
   }
 ];
