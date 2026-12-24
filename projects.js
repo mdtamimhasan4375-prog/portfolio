@@ -1366,5 +1366,17 @@ window.PORTFOLIO_PROJECTS = [
     url: "https://mdtamimhasan4375-prog.github.io/recalldeck/",
     tags: ["12 decks · 120 cards", "Flip-card spaced repetition", "Deck studio & CSV import", "Streaks, stats & dashboard"],
     featured: false
+  }  ,
+  {
+    id: "pathfinder",
+    name: "PathFinder Careers",
+    category: "Education",
+    type: "Career counseling service",
+    description: "A warm ivory, deep-teal and amber career counseling platform for Bangladesh with 12 services from SSC/HSC stream selection and BCS roadmaps to study-abroad and freelancing guidance, 8 counselors, a playable 12-question aptitude assessment with career-cluster match scores, 8 step-by-step career pathway roadmaps with salary ranges, a 5-step booking wizard with live slots and promo checkout, 9 career guides, plans, and a personal dashboard tracking bookings, results, saved paths and goals.",
+    image: "images/pathfinder.jpg",
+    imageAlt: "Career counselor guiding a student at PathFinder Careers",
+    url: "https://mdtamimhasan4375-prog.github.io/pathfinder/",
+    tags: ["12 services · 8 counselors", "Aptitude assessment", "8 career roadmaps", "Booking wizard & dashboard"],
+    featured: false
   }
 ];
