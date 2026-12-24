@@ -1354,5 +1354,17 @@ window.PORTFOLIO_PROJECTS = [
     url: "https://mdtamimhasan4375-prog.github.io/quizarena/",
     tags: ["18 quizzes · 80 questions", "Timer, streaks & lifelines", "Daily challenge & badges", "Leaderboard & quiz studio"],
     featured: false
+  },
+  {
+    id: "recalldeck",
+    name: "RecallDeck",
+    category: "Education",
+    type: "Flashcards / study tool",
+    description: "A paper-and-ink flashcard platform in cream, cobalt, coral and mustard with 12 curated decks — Spanish, GRE vocabulary, anatomy, world capitals, chemistry, physics, JavaScript, history, biology, Bangla–English, medical terminology and mental math — holding 120 hand-written cards. Study sessions flip cards in 3D and grade recall Again, Hard, Good or Easy, feeding an SM-2-style scheduler that sets each card's next review, due counts and mastery bars. A searchable, filterable deck library, a deck studio with card editor and CSV import/export, streak and retention stats with weekly bars and a study calendar, and Free, Plus and Classroom plans with promo-code checkout complete the platform — all tracked in a personal dashboard.",
+    image: "images/recalldeck.jpg",
+    imageAlt: "Students studying together with RecallDeck flashcards",
+    url: "https://mdtamimhasan4375-prog.github.io/recalldeck/",
+    tags: ["12 decks · 120 cards", "Flip-card spaced repetition", "Deck studio & CSV import", "Streaks, stats & dashboard"],
+    featured: false
   }
 ];
