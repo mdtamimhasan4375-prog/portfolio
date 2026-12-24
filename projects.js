@@ -1379,4 +1379,17 @@ window.PORTFOLIO_PROJECTS = [
     tags: ["12 services · 8 counselors", "Aptitude assessment", "8 career roadmaps", "Booking wizard & dashboard"],
     featured: false
   }
+  ,
+  {
+    id: "skybooker",
+    name: "SkyBooker",
+    category: "Travel",
+    type: "Flight booking platform",
+    description: "A deep-navy, sky-blue and orange flight booking platform for Bangladesh with round-trip and one-way search across 16 airports and 5 airlines, a fare calendar that highlights the cheapest day, filters for stops, airline, departure time, price and refundable fares, and sorting by best, cheapest, fastest or earliest. Flight details open fare families, checkout adds a seat-selection map, baggage, meal and insurance extras, promo codes and bKash, Nagad or card payment with an instant e-ticket, and Manage Booking handles online check-in, boarding passes, extra baggage, date changes and clear refunds — with price alerts, saved routes and travellers, SkyClub membership and SkyPoints tracked in a personal dashboard.",
+    image: "images/skybooker.jpg",
+    imageAlt: "Aircraft wing above the clouds on a SkyBooker flight",
+    url: "https://mdtamimhasan4375-prog.github.io/skybooker/",
+    tags: ["16 airports · 5 airlines", "Fare calendar & filters", "Seat map & e-ticket checkout", "Price alerts & SkyPoints"],
+    featured: false
+  }
 ];
