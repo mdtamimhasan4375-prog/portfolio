@@ -1417,4 +1417,17 @@ window.PORTFOLIO_PROJECTS = [
     tags: ["16 cities · 14 operators", "Seat maps & fare calendar", "E-ticket checkout", "Price alerts & GoPoints"],
     featured: false
   }
+  ,
+  {
+    id: "waveride",
+    name: "WaveRide Ferries",
+    category: "Travel",
+    type: "Ferry & launch booking platform",
+    description: "A harbour-navy, aqua and sand ferry and launch booking platform for Bangladesh covering 12 river and sea ports from Dhaka Sadarghat to Saint Martin, with 14 sailings across Deck, Economy AC, Business, Cabin and VIP Cabin classes. Search swaps ports in one tap, a 7-day fare calendar highlights the cheapest day, and filters for vessel type, class, departure time, fare and amenities plus four sort orders narrow every sailing. Booking is a guided four-step flow with a seat and cabin map, vehicle deck add-on for motorbikes and cars, meal, insurance and baggage extras, promo codes and bKash, Nagad or card checkout with an instant WR e-ticket, while Manage Booking handles reference lookup, date changes and clear time-based cancellation refunds — with 9 boat tours, price alerts, saved routes and passengers, WaveClub membership and WavePoints tracked in a personal dashboard.",
+    image: "images/waveride.jpg",
+    imageAlt: "Ferry crossing blue water under a bright sky on WaveRide Ferries",
+    url: "https://mdtamimhasan4375-prog.github.io/waveride/",
+    tags: ["12 ports · 14 sailings", "Seat & cabin map", "Vehicle deck booking", "Boat tours & WavePoints"],
+    featured: false
+  }
 ];
