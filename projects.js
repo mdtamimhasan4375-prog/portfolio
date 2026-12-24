@@ -1404,5 +1404,17 @@ window.PORTFOLIO_PROJECTS = [
     url: "https://mdtamimhasan4375-prog.github.io/railroute/",
     tags: ["21 stations · 12 trains", "Coach & seat map", "PNR e-ticket checkout", "Price alerts & RailPoints"],
     featured: false
+  },
+  {
+    id: "busgo",
+    name: "BusGo Travel",
+    category: "Travel",
+    type: "Bus ticket booking platform",
+    description: "A deep-plum, coral and cream bus ticket booking platform for Bangladesh covering 16 cities and 14 operators across AC, Non-AC, Sleeper and Business Class coaches. Search swaps cities in one tap, a 7-day fare calendar highlights the cheapest day, and filters for operator, coach type, departure time, price and amenities plus four sort orders narrow every departure. Booking opens colour-coded seat maps for 2+2, 2+1 and sleeper layouts with ladies seats, boarding and dropping point pickers, meal, insurance and baggage extras, promo codes and bKash, Nagad or card checkout with an instant e-ticket, while Manage Booking handles reference lookup, date changes and clear time-based cancellation refunds — with price alerts, saved routes and passengers, BusGo Club membership and GoPoints tracked in a personal dashboard.",
+    image: "images/busgo.jpg",
+    imageAlt: "Coaches lined up at a terminal at dusk on BusGo Travel",
+    url: "https://mdtamimhasan4375-prog.github.io/busgo/",
+    tags: ["16 cities · 14 operators", "Seat maps & fare calendar", "E-ticket checkout", "Price alerts & GoPoints"],
+    featured: false
   }
 ];
