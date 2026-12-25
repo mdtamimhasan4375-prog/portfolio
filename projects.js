@@ -1443,4 +1443,17 @@ window.PORTFOLIO_PROJECTS = [
     tags: ["14 adventures · 6 regions", "Compare & wishlist", "Itineraries & departures", "Guides & TrailPoints"],
     featured: false
   }
+  ,
+  {
+    id: "campnest",
+    name: "CampNest",
+    category: "Travel",
+    type: "Camping & glamping booking platform",
+    description: "A deep pine, warm amber and cream camping and glamping booking platform for Bangladesh with 14 stays — Sajek cloud domes, Bandarban ridge pitches, Sreemangal tea-garden treehouses, Cox's Bazar and Saint Martin beach camps, Sundarbans-edge safari tents, Tanguar Haor lakeside pitches and Rangamati cabins. Date and guest search feeds filters for region, stay type, amenities, price and capacity with four sort orders, wishlist hearts and a compare-up-to-3 table. Each camp page shows gallery, pitch size, shade, bathroom distance, included and not-included lists, availability and a sticky booking panel with nights and total calculated live. Checkout handles guest details, gear, breakfast, firewood and kayak add-ons, promo codes, deposit-or-full payment by bKash, Nagad or card with an instant CN e-ticket, while Manage Booking covers reference lookup, rescheduling and time-based cancellation refunds — with experiences, seasonal pricing, CampClub tiers, price alerts, saved guests and CampPoints tracked in a personal dashboard.",
+    image: "images/campnest.jpg",
+    imageAlt: "Glowing tent under a starry night sky on CampNest",
+    url: "https://mdtamimhasan4375-prog.github.io/campnest/",
+    tags: ["14 camps · 8 regions", "Compare & wishlist", "Add-ons & promo codes", "CampClub & CampPoints"],
+    featured: false
+  }
 ];
