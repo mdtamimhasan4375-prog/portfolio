@@ -1516,5 +1516,17 @@ window.PORTFOLIO_PROJECTS = [
     url: "https://mdtamimhasan4375-prog.github.io/pedalcity/",
     tags: ["16 bikes · 8 guided tours", "Hourly pricing capped at day rate", "Size finder & ride planner", "PedalPoints dashboard"],
     featured: false
+  },
+  {
+    id: "sailaway",
+    name: "SailAway Rentals",
+    category: "Travel",
+    type: "Yacht & boat rental",
+    description: "A deep-navy, teal and coral yacht and boat rental platform for Bangladesh waters with 18 vessels — motor yachts, sailing yachts, catamarans, speedboats, houseboats, a fishing boat and traditional sampans — each with length, capacity, cabins, crew, year, rating, amenities and honest hourly, half-day, sunset, full-day and multi-day rates with refundable deposits shown up front. Search, type and port filters, capacity and budget sliders, six sort orders, favourites and compare-up-to-3 narrow the fleet across eight departure ports from Cox's Bazar and Saint Martin to Mongla for the Sundarbans, Barisal and Rangamati, every boat page carries a gallery, specs, inclusions and a live quote calculator, eight itineraries list stops and timings beside a trip planner that matches boats to guests, occasion and budget, and the three-step booking flow adds catering, BBQ, snorkelling, fishing, photographer and decoration extras with promo codes and bKash, Nagad, card or cash payment, an instant SA reference and SailPoints tiers in a personal dashboard.",
+    image: "images/sailaway.jpg",
+    imageAlt: "Yacht sailing on turquoise sea at golden hour on SailAway Rentals",
+    url: "https://mdtamimhasan4375-prog.github.io/sailaway/",
+    tags: ["18 boats · 8 ports", "Sunset & multi-day charters", "Live quote & trip planner", "SailPoints dashboard"],
+    featured: false
   }
 ];
