@@ -1479,5 +1479,17 @@ window.PORTFOLIO_PROJECTS = [
     url: "https://mdtamimhasan4375-prog.github.io/roamjournal/",
     tags: ["20 destination guides", "Trip planner & budget tools", "Write & publish stories", "Roam points dashboard"],
     featured: false
+  },
+  {
+    id: "visabridge",
+    name: "VisaBridge Consultancy",
+    category: "Travel",
+    type: "Visa consultancy platform",
+    description: "A deep navy, teal and amber visa consultancy platform from Dhaka covering 14 destinations — Canada, UK, USA, Australia, Germany, Japan, South Korea, Malaysia, Thailand, Singapore, UAE, France/Schengen, New Zealand and Ireland — with student, work, visit, business and family routes honestly compared by consultancy fee, indicative government fee, processing time and success rate. Search, region/type/fee/processing filters, six sort orders, wishlist hearts and a compare-up-to-3 table narrow every destination, and each destination page carries requirements, document lists, process steps and a sticky apply panel. A five-step scored eligibility assessment recommends routes without ever promising approval, a document checklist builder tracks progress by country, visa type and applicant profile, and the apply flow books a consultant slot with add-ons, promo codes and deposit-or-full payment by bKash, Nagad or card with an instant VB reference — with 6 consultants, success stories, pricing packages and a client dashboard tracking applications, appointments, checklist progress, wishlist and BridgePoints.",
+    image: "images/visabridge.jpg",
+    imageAlt: "Traveller with passport and boarding pass at the airport on VisaBridge Consultancy",
+    url: "https://mdtamimhasan4375-prog.github.io/visabridge/",
+    tags: ["14 destinations", "Eligibility assessment", "Document checklist builder", "Consultant booking & dashboard"],
+    featured: false
   }
 ];
