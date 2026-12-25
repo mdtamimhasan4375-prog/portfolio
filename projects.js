@@ -1467,5 +1467,17 @@ window.PORTFOLIO_PROJECTS = [
     url: "https://mdtamimhasan4375-prog.github.io/staynest/",
     tags: ["16 homes · 10 destinations", "Compare & wishlist", "Host tools & experiences", "StayClub & StayPoints"],
     featured: false
+  },
+  {
+    id: "roamjournal",
+    name: "RoamJournal",
+    category: "Travel",
+    type: "Travel blog & destination guides platform",
+    description: "A warm editorial travel journal with 20 long-form destination guides — Sajek, Cox's Bazar, Saint Martin, the Sundarbans, Sreemangal, Sylhet waterfalls, Rangamati, Bandarban, Old Dhaka, Kuakata, Tanguar Haor and Lawachara, plus Bali, Agra, Paris, Rome and London. The stories archive searches and filters by region, theme, budget and duration with five sort orders, and every guide carries a day-by-day itinerary timeline, budget breakdown table, packing list, save and like buttons, share copy-link, reader comments and a reading-progress bar. A destinations atlas, multi-stop trip planner with live budget estimates, budget calculator with saved estimates, authors page and site-wide search sit alongside a local account and dashboard tracking saved stories, reading history, trip plans, published stories, newsletter preferences and Roam points with reader levels — readers can even write and publish their own story into the archive.",
+    image: "images/roamjournal.jpg",
+    imageAlt: "Golden light over green hills and a winding road on RoamJournal",
+    url: "https://mdtamimhasan4375-prog.github.io/roamjournal/",
+    tags: ["20 destination guides", "Trip planner & budget tools", "Write & publish stories", "Roam points dashboard"],
+    featured: false
   }
 ];
