@@ -1430,4 +1430,17 @@ window.PORTFOLIO_PROJECTS = [
     tags: ["12 ports · 14 sailings", "Seat & cabin map", "Vehicle deck booking", "Boat tours & WavePoints"],
     featured: false
   }
+  ,
+  {
+    id: "trailblaze",
+    name: "TrailBlaze Adventures",
+    category: "Travel",
+    type: "Adventure tour operator platform",
+    description: "A deep forest-green, ember-orange and warm-sand adventure tour operator for Bangladesh with 14 guided expeditions — Keokradong and Sajek treks, Nafakhum waterfall chase, Sundarbans jungle safari, Saint Martin island camping, kayaking, rafting, caving, cycling, paragliding and rock climbing. Search and five filters (activity, region, difficulty, duration, price) with live match counts, four sort orders, wishlist hearts and a compare-up-to-3 table narrow every trip. Each adventure page carries a day-by-day itinerary with times and distances, included/not-included lists, meeting point, fitness and minimum-age guidance, upcoming departures with seats left and a sticky booking panel. Checkout handles traveller and emergency-contact details, gear/insurance/guide extras, promo codes, automatic group discounts, deposit-or-full payment by bKash, Nagad or card with an instant TB e-ticket, while Manage Booking covers reference lookup, rescheduling and time-based cancellation refunds — with 8 expert guides, price-drop alerts, saved travellers, TrailClub tiers and TrailPoints tracked in a personal dashboard.",
+    image: "images/trailblaze.jpg",
+    imageAlt: "Trekkers on a green mountain ridge under a wide sky on TrailBlaze Adventures",
+    url: "https://mdtamimhasan4375-prog.github.io/trailblaze/",
+    tags: ["14 adventures · 6 regions", "Compare & wishlist", "Itineraries & departures", "Guides & TrailPoints"],
+    featured: false
+  }
 ];
