@@ -1492,4 +1492,17 @@ window.PORTFOLIO_PROJECTS = [
     tags: ["14 destinations", "Eligibility assessment", "Document checklist builder", "Consultant booking & dashboard"],
     featured: false
   }
+  ,
+  {
+    id: "aeroride",
+    name: "AeroRide Transfers",
+    category: "Travel",
+    type: "Airport transfer booking platform",
+    description: "A sky-blue, deep-indigo and amber fixed-fare airport transfer service for Dhaka, running between Hazrat Shahjalal International Airport and Gulshan, Banani, Uttara, Dhanmondi, Mirpur, Motijheel, Gazipur, Savar and Narayanganj. A hero booking widget quotes an instant locked fare by route, date, passengers and vehicle class, while 13 vehicles — city and executive sedans, family and premium SUVs, an eco electric car, luxury saloons, a 10-seat microbus and an 18-seat grand coach — are searchable with class, seat and price filters, five sort orders and detail pages with live fare calculators. Fourteen popular routes carry fixed sedan fares with zone filtering and favourite-route hearts, and the five-step booking flow adds flight-number tracking, meet-and-greet name boards, child seats and other extras, passenger details and payment by bKash, Nagad, card or cash with promo codes and an instant AR booking reference — with AeroClub points, tiers, cancellations and rebooking in a personal dashboard.",
+    image: "images/aeroride.jpg",
+    imageAlt: "Aircraft at the airport terminal at sunset on AeroRide Transfers",
+    url: "https://mdtamimhasan4375-prog.github.io/aeroride/",
+    tags: ["13 vehicles · 14 fixed routes", "Flight tracking & meet and greet", "Extras & promo codes", "AeroClub points dashboard"],
+    featured: false
+  }
 ];
