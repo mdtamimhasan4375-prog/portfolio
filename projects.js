@@ -1504,5 +1504,17 @@ window.PORTFOLIO_PROJECTS = [
     url: "https://mdtamimhasan4375-prog.github.io/aeroride/",
     tags: ["13 vehicles · 14 fixed routes", "Flight tracking & meet and greet", "Extras & promo codes", "AeroClub points dashboard"],
     featured: false
+  },
+  {
+    id: "pedalcity",
+    name: "PedalCity",
+    category: "Travel",
+    type: "Bicycle rental & guided city tours",
+    description: "A lime, deep-forest and cream bicycle rental and guided city tour platform for Dhaka with 16 bikes — city cruisers, step-through classics, three e-bikes with stated range, a folding bike, aluminium and carbon road bikes, hybrid, mountain bike and kids balance-to-junior sizes — priced honestly by the hour, half day, full day, three days and week, with hour packages that automatically cap at the day rate and refundable deposits shown up front. Search, category chips, a day-price slider, five sort orders, favourites and compare-up-to-3 narrow the fleet, each bike page carries specs, a size chart and a live quote, and a height slider recommends your frame size. Eight guided tours — Old Dhaka heritage, Hatirjheel sunrise, Dhanmondi Lake, university culture, Buriganga riverside, Purbachal 300 Feet Road, Botanical Garden trails and a Gulshan-Banani night ride — list distance, difficulty, departures and route stops beside a pace-and-time ride planner, six pickup stations allow one-way returns, and the three-step booking flow adds child seats, panniers, delivery, private guides and picnic baskets with promo codes and bKash, Nagad, card or cash payment, an instant PC reference and PedalPoints tiers in a personal dashboard.",
+    image: "images/pedalcity.jpg",
+    imageAlt: "Group of cyclists riding together on a tree-lined Dhaka street on PedalCity",
+    url: "https://mdtamimhasan4375-prog.github.io/pedalcity/",
+    tags: ["16 bikes · 8 guided tours", "Hourly pricing capped at day rate", "Size finder & ride planner", "PedalPoints dashboard"],
+    featured: false
   }
 ];
