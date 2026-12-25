@@ -1455,5 +1455,17 @@ window.PORTFOLIO_PROJECTS = [
     url: "https://mdtamimhasan4375-prog.github.io/campnest/",
     tags: ["14 camps · 8 regions", "Compare & wishlist", "Add-ons & promo codes", "CampClub & CampPoints"],
     featured: false
+  },
+  {
+    id: "staynest",
+    name: "StayNest Homes",
+    category: "Travel",
+    type: "Homestay & vacation rental booking platform",
+    description: "A warm ivory, terracotta and deep-teal homestay and vacation rental platform for Bangladesh with 16 hand-checked homes across 10 destinations — Sajek hill homestays, Sreemangal tea-garden cottages, Cox's Bazar beach villas, Saint Martin island homes, Sylhet heritage houses, Rangamati lake houses and Dhaka city apartments. Destination, date and guest search feeds filters for region, home type, price, bedrooms and amenities with four sort orders, wishlist hearts and a compare-up-to-3 table. Each home page shows gallery, host profile with response rate, house rules, reviews and a sticky booking panel with nights, cleaning and service fees calculated live. Checkout handles guest details, breakfast, pickup and extra-bed add-ons, promo codes, deposit-or-full payment by bKash, Nagad or card with an instant SN e-ticket, while Manage Booking covers reference lookup, date changes and time-based cancellation refunds — with host earnings tools, experiences, price alerts, saved guests and StayClub tiers with StayPoints in a personal dashboard.",
+    image: "images/staynest.jpg",
+    imageAlt: "A warm, sunlit homestay living space on StayNest Homes",
+    url: "https://mdtamimhasan4375-prog.github.io/staynest/",
+    tags: ["16 homes · 10 destinations", "Compare & wishlist", "Host tools & experiences", "StayClub & StayPoints"],
+    featured: false
   }
 ];
