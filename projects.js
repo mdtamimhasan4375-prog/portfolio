@@ -1554,4 +1554,17 @@ window.PORTFOLIO_PROJECTS = [
     tags: ["22 locations · 8 cities", "Per-bag daily pricing", "Instant BD reference", "DropPoints dashboard"],
     featured: false
   }
+  ,
+  {
+    id: "guidelocal",
+    name: "GuideLocal",
+    category: "Travel",
+    type: "Local tour guide marketplace",
+    description: "A deep forest-green, sand and terracotta local tour guide marketplace for Bangladesh with 20 identity-verified guides across 10 destinations — Dhaka, Chattogram, Cox's Bazar, Sylhet, Khulna and the Sundarbans, Rajshahi, Barishal, Rangamati and Bandarban, Saint Martin and Kuakata — each with languages, specialities, experience, ratings, half-day and full-day BDT pricing, group limits and verified badges. Travellers search and filter by city, language, speciality, rating, group size and budget, save favourites, compare up to three guides, message a guide before booking and choose from 18 signature tour experiences, then book in three steps with extras, promo codes and bKash, Nagad, card or cash payment issuing an instant GL reference with free 48-hour cancellation. A become-a-guide earnings calculator and application flow, loyalty points tiers, booking management with clear refund rules and a full traveller dashboard complete the marketplace.",
+    image: "images/guidelocal.jpg",
+    imageAlt: "Travellers exploring a historic city street with a verified local guide on GuideLocal",
+    url: "https://mdtamimhasan4375-prog.github.io/guidelocal/",
+    tags: ["20 guides · 10 destinations", "18 signature tours", "Message & compare guides", "GL booking reference"],
+    featured: false
+  }
 ];
