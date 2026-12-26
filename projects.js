@@ -110,7 +110,7 @@ window.PORTFOLIO_PROJECTS = [
     url: "https://mdtamimhasan4375-prog.github.io/azurestay/",
     tags: ["Hotels", "Room booking", "Saved hotels", "Guest dashboard"],
     featured: false
-    },
+  },
   {
     id: "pixelforge",
     name: "PixelForge Studio",
@@ -1590,6 +1590,18 @@ window.PORTFOLIO_PROJECTS = [
     imageAlt: "Consultant preparing a client's tax return paperwork with a calculator on TaxEase Pro",
     url: "https://mdtamimhasan4375-prog.github.io/taxease/",
     tags: ["FY 2025-26 tax calculator", "12 verified consultants", "3-step booking", "Deadline countdown"],
+    featured: false
+  },
+  {
+    id: "ledgerly",
+    name: "Ledgerly",
+    category: "Finance",
+    type: "Accounting software for small businesses",
+    description: "A warm ledger-paper styled accounting platform for Bangladesh SMEs that turns the paper khata into a calm cloud workspace. The dashboard leads with cash, receivables, payables and monthly profit beside a six-month income-versus-expense chart and overdue alerts, while the invoice builder creates INV-numbered bills with line items, VAT, discount and a printable preview. Fourteen customers, twenty-five invoices and thirty-two expenses seed every new workspace, with customer balances, expense categories, profit-and-loss and cash-flow reports, CSV exports, backup and reset completing the books.",
+    image: "images/ledgerly.jpg",
+    imageAlt: "Small business owner doing accounts with a laptop and calculator on Ledgerly",
+    url: "https://mdtamimhasan4375-prog.github.io/ledgerly/",
+    tags: ["Invoice builder + VAT", "P&L & cash-flow reports", "Overdue alerts", "CSV export & backup"],
     featured: false
   }
 ];
