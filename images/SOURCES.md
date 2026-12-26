@@ -46,3 +46,4 @@ then verified visually for relevance before use.
 | breathspace.jpg | 8436627 | https://www.pexels.com/photo/8436627/ |
 | canvaslab.jpg | 6607759 | https://www.pexels.com/photo/6607759/ |
 | pedalcity.jpg | https://images.pexels.com/photos/16720293/pexels-photo-16720293.jpeg?auto=compress&cs=tinysrgb&w=1200 | Pexels License | 308 KB |
+| loanlens.jpg | https://www.pexels.com/photo/106399/ | Pexels License |
