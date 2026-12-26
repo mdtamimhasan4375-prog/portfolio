@@ -1579,5 +1579,17 @@ window.PORTFOLIO_PROJECTS = [
     url: "https://mdtamimhasan4375-prog.github.io/budgetbuddy/",
     tags: ["Bento money dashboard", "Colour-coded budgets", "Goals, bills & reports", "Privacy mode"],
     featured: false
+  },
+  {
+    id: "taxease",
+    name: "TaxEase Pro",
+    category: "Finance",
+    type: "Tax filing assistance",
+    description: "A deep-green and gold Bangladesh tax filing service that turns the November deadline rush into a calm, guided process. A live FY 2025-26 income tax calculator applies the real slabs, investment rebate and TDS credit with a full slab-by-slab breakdown, eight fixed-price services cover salary, freelancer, SME, company, VAT Mushak, e-TIN and notice support, and twelve verified consultants are searchable and filterable by speciality and city. Three-step booking with time slots and bKash, Nagad or card payment issues a TE reference, while the dashboard tracks the filing checklist, document vault, consultations and saved estimates beside a deadline countdown.",
+    image: "images/taxease.jpg",
+    imageAlt: "Consultant preparing a client's tax return paperwork with a calculator on TaxEase Pro",
+    url: "https://mdtamimhasan4375-prog.github.io/taxease/",
+    tags: ["FY 2025-26 tax calculator", "12 verified consultants", "3-step booking", "Deadline countdown"],
+    featured: false
   }
 ];
