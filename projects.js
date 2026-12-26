@@ -1567,4 +1567,17 @@ window.PORTFOLIO_PROJECTS = [
     tags: ["20 guides · 10 destinations", "18 signature tours", "Message & compare guides", "GL booking reference"],
     featured: false
   }
+,
+  {
+    id: "budgetbuddy",
+    name: "BudgetBuddy",
+    category: "Finance",
+    type: "Personal finance / budget tracker",
+    description: "A warm off-white, deep teal and amber personal finance tracker built for Bangladesh, turning salary, bazaar runs and bKash payments into one calm picture in taka. The bento dashboard shows balance, income, spending and savings rate beside a category donut and six-month trend, while eight colour-coded category budgets warn before overspending and a 50/30/20 planner sets healthy targets. Forty seeded transactions are searchable and filterable by type, category and account with CSV export, savings goals track progress to deadlines, recurring bills can be marked paid, and monthly reports, privacy mode, dark theme and full account pages complete the money companion.",
+    image: "images/budgetbuddy.jpg",
+    imageAlt: "Person planning a monthly budget with a calculator and notebook on BudgetBuddy",
+    url: "https://mdtamimhasan4375-prog.github.io/budgetbuddy/",
+    tags: ["Bento money dashboard", "Colour-coded budgets", "Goals, bills & reports", "Privacy mode"],
+    featured: false
+  }
 ];
