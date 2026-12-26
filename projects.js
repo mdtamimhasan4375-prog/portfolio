@@ -1529,4 +1529,17 @@ window.PORTFOLIO_PROJECTS = [
     tags: ["18 boats · 8 ports", "Sunset & multi-day charters", "Live quote & trip planner", "SailPoints dashboard"],
     featured: false
   }
+  ,
+  {
+    id: "tripshield",
+    name: "TripShield Insurance",
+    category: "Travel",
+    type: "Travel insurance plans, quotes & claims",
+    description: "A deep-teal, navy and amber travel insurance platform for Bangladeshi travellers with 12 plans — Essential and Complete single trip, Annual Multi-Trip, Family Explorer, Student Abroad, Business Traveller, Adventure & Sports, Cruise Cover, Senior Comfort, Backpacker Long-Stay, Schengen Visa Cover and Domestic Bangladesh Trip — each with BDT-per-day premiums, medical, cancellation, baggage, delay and liability limits, ratings, regions, age ranges, plain-language covered/not-covered lists and exclusions shown before payment. Search, type and region filters, a budget slider, six sort orders, favourites and compare-up-to-3 narrow the plans, every plan page carries a live premium calculator, and the quote flow prices all eligible plans for your dates, traveller ages and prepaid trip cost with six optional add-ons, promo codes and an itemised total before a three-step purchase by bKash, Nagad, card or cash issuing an instant TS policy reference. A 24-destination coverage checker flags visa insurance requirements and medical cost levels, claims are filed from a phone with a document checklist and tracked through a four-stage timeline, and ShieldPoints tiers, policy cancellation refunds, renewals and claim notes live in a personal dashboard.",
+    image: "images/tripshield.jpg",
+    imageAlt: "Aircraft at the departure gate ready for boarding on TripShield Insurance",
+    url: "https://mdtamimhasan4375-prog.github.io/tripshield/",
+    tags: ["12 plans · 24 destinations", "Instant quote & TS policy", "Mobile claims tracking", "ShieldPoints dashboard"],
+    featured: false
+  }
 ];
