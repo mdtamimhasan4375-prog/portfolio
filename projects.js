@@ -1541,5 +1541,17 @@ window.PORTFOLIO_PROJECTS = [
     url: "https://mdtamimhasan4375-prog.github.io/tripshield/",
     tags: ["12 plans · 24 destinations", "Instant quote & TS policy", "Mobile claims tracking", "ShieldPoints dashboard"],
     featured: false
+  },
+  {
+    id: "bagdrop",
+    name: "BagDrop Storage",
+    category: "Travel",
+    type: "Luggage storage booking service",
+    description: "A warm cream, plum and coral luggage-storage platform for travellers across Bangladesh with 22 bookable drop points in 8 cities — Dhaka, Chattogram, Cox's Bazar, Sylhet, Khulna, Rajshahi, Barishal and Saint Martin — spanning airports, railway and bus stations, city counters and café and hotel partners at ৳160–৳350 per bag per day. Search, city and type filters, a price slider, minimum rating, open-now and 24-hour toggles, ten feature filters and six sort orders narrow the network, favourites and compare-up-to-3 sit beside every card, and each location page carries a photo gallery, hours, capacity, amenities, traveller reviews and a live price calculator by bags, days and bag size. The three-step booking flow adds extra cover, wrapping, hotel pickup and priority handling with promo codes and bKash, Nagad, card or cash-at-counter payment, issuing an instant BD reference, while the dashboard manages cancellations with clear refund rules, one-day extensions and DropPoints loyalty tiers from Bronze to Platinum — and cafés and hotels can run the partner earnings calculator and apply to earn as storage hosts.",
+    image: "images/bagdrop.jpg",
+    imageAlt: "Rows of luggage lockers ready for travellers' bags on BagDrop Storage",
+    url: "https://mdtamimhasan4375-prog.github.io/bagdrop/",
+    tags: ["22 locations · 8 cities", "Per-bag daily pricing", "Instant BD reference", "DropPoints dashboard"],
+    featured: false
   }
 ];
