@@ -1603,5 +1603,17 @@ window.PORTFOLIO_PROJECTS = [
     url: "https://mdtamimhasan4375-prog.github.io/ledgerly/",
     tags: ["Invoice builder + VAT", "P&L & cash-flow reports", "Overdue alerts", "CSV export & backup"],
     featured: false
+  },
+  {
+    id: "covercompare",
+    name: "CoverCompare",
+    category: "Finance",
+    type: "Insurance comparison platform",
+    description: "A navy, teal and coral insurance comparison platform that puts 24 health, life, motor, home, travel and business plans from four insurers side by side with honest premiums, deductibles and claim-settlement rates. Category cards lead with the lowest premium, filters and sorting narrow the catalogue, and up to three plans compare in a spec table with best-value highlights. A 30-second calculator estimates a fair premium from age, cover and term with a budget check, while buying by bKash, Nagad or card, claims filing with live tracking, advisor booking and a personal dashboard complete the cover journey.",
+    image: "images/covercompare.jpg",
+    imageAlt: "Family walking together in a park on CoverCompare",
+    url: "https://mdtamimhasan4375-prog.github.io/covercompare/",
+    tags: ["24 plans compared", "Premium calculator", "Claims tracking", "Advisor booking"],
+    featured: false
   }
 ];
