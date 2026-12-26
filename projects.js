@@ -1615,5 +1615,17 @@ window.PORTFOLIO_PROJECTS = [
     url: "https://mdtamimhasan4375-prog.github.io/covercompare/",
     tags: ["24 plans compared", "Premium calculator", "Claims tracking", "Advisor booking"],
     featured: false
+  },
+  {
+    id: "loanlens",
+    name: "LoanLens",
+    category: "Finance",
+    type: "Loan calculator & comparison platform",
+    description: "A deep indigo, violet and amber loan platform that opens with a glassy EMI calculator — amount, rate and tenure sliders drive the monthly EMI, total interest, an affordability check against your income and a live amortization balance chart. Twenty-four personal, home, auto, business, education and agriculture loans from five lenders re-price to your amount and tenure, filter by type, lender and rate, and sort by rate, EMI or processing fee, with up to three compared side by side and a cheapest-overall verdict. A three-step application issues an LL reference, eight advisors take date-and-time bookings, and the dashboard tracks applications, saved calculations, favourites and an eligibility profile.",
+    image: "images/loanlens.jpg",
+    imageAlt: "Family home at dusk on LoanLens, the loan calculator and comparison platform",
+    url: "https://mdtamimhasan4375-prog.github.io/loanlens/",
+    tags: ["EMI + amortization chart", "24 loans compared", "Affordability check", "3-step application"],
+    featured: false
   }
 ];
