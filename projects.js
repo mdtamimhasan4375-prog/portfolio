@@ -1711,5 +1711,17 @@ window.PORTFOLIO_PROJECTS = [
     url: "https://mdtamimhasan4375-prog.github.io/homeloanguide/",
     tags: ["EMI calculator", "Lender comparison", "Advisor booking", "Eligibility checker"],
     featured: false
+  },
+  {
+    id: "scorescope",
+    name: "ScoreScope",
+    category: "Finance",
+    type: "Credit score checker",
+    description: "A graphite, electric-cyan and coral credit score checker for Bangladesh that opens on a live 300-850 estimator with an animated gauge, named score bands and weighted factor bars. A report explorer covers 15 accounts with search, filters, sorting, detail views and a dispute flow, while a what-if simulator projects pay-downs, missed payments and account changes before they happen. Seventeen matched offers support eligibility matching and three-way comparison, eight credit coaches can be filtered and booked, and a guarded workspace keeps saved scenarios, disputes, offers, bookings and alerts.",
+    image: "images/scorescope.jpg",
+    imageAlt: "Checking a credit score on a phone on ScoreScope, the credit score checker",
+    url: "https://mdtamimhasan4375-prog.github.io/scorescope/",
+    tags: ["Score gauge", "Report explorer", "What-if simulator", "Coach booking"],
+    featured: false
   }
 ];
