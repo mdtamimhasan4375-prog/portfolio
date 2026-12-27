@@ -1651,5 +1651,17 @@ window.PORTFOLIO_PROJECTS = [
     url: "https://mdtamimhasan4375-prog.github.io/sendswift/",
     tags: ["12-currency calculator", "4-step send flow", "Transfer tracking", "16 payout locations"],
     featured: false
+    },
+  {
+    id: "pocketbank",
+    name: "PocketBank",
+    category: "Finance",
+    type: "Mobile banking app",
+    description: "A royal-blue and lime mobile bank for Bangladesh that opens with a live phone preview — balance hide/show, quick actions and recent activity — plus a savings growth calculator. Inside the app, Current, Savings (6.75%) and Student accounts sit under one total balance with spending insights and notifications. Sending money to saved people is free and instant with a PB reference, money requests can be paid or declined, due bills and any-operator recharge take seconds, and cards freeze, unfreeze and take daily-limit sliders in one tap. Savings goals, a searchable activity statement with CSV download, and full profile and security settings complete the bank in your pocket.",
+    image: "images/pocketbank.jpg",
+    imageAlt: "Paying by phone at a café table on PocketBank, the mobile banking app",
+    url: "https://mdtamimhasan4375-prog.github.io/pocketbank/",
+    tags: ["Send & request money", "Bills & recharge", "Card freeze & limits", "Savings goals"],
+    featured: false
   }
 ];
