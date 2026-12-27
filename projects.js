@@ -1663,5 +1663,17 @@ window.PORTFOLIO_PROJECTS = [
     url: "https://mdtamimhasan4375-prog.github.io/pocketbank/",
     tags: ["Send & request money", "Bills & recharge", "Card freeze & limits", "Savings goals"],
     featured: false
+  },
+  {
+    id: "paynest",
+    name: "PayNest HR",
+    category: "SaaS & Analytics",
+    type: "Payroll & HR software",
+    description: "A warm plum and amber payroll and HR platform for Bangladeshi teams that opens with a live December payroll preview — gross, tax, provident fund and net — ready to approve in one click. Transparent per-employee pricing (৳149–৳399) comes with a monthly/yearly toggle and a team-size cost calculator, while the workspace runs the whole people operation: a searchable directory of 22 employees, a payroll flow that builds, reviews and approves a run with payslips and CSV export, attendance marking with department summaries, leave approvals that update balances, a hiring pipeline that turns candidates into employees, announcements, and full company and security settings.",
+    image: "images/paynest.jpg",
+    imageAlt: "A happy team gathered around a laptop on PayNest HR, the payroll and HR software",
+    url: "https://mdtamimhasan4375-prog.github.io/paynest/",
+    tags: ["Payroll run & payslips", "Attendance & leave", "Hiring pipeline", "Per-employee pricing"],
+    featured: false
   }
 ];
