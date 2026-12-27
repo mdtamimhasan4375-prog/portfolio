@@ -1639,5 +1639,17 @@ window.PORTFOLIO_PROJECTS = [
     url: "https://mdtamimhasan4375-prog.github.io/marketpulse/",
     tags: ["Candlestick charts", "24-stock screener", "Practice portfolio", "Price alerts"],
     featured: false
+  },
+  {
+    id: "sendswift",
+    name: "SendSwift",
+    category: "Finance",
+    type: "Remittance & money transfer platform",
+    description: "A bright emerald and coral remittance platform for sending money home to Bangladesh that opens with a live corridor calculator across 12 currencies, four delivery methods, tiered fees, promo codes and a savings comparison against a typical bank. Twelve corridors filter and sort by rate, fee and speed with favourites and rate alerts, while a four-step send flow validates Bangladeshi mobile numbers, takes bank, wallet, pickup or home-delivery details and issues an SS reference. Tracking follows a five-stage timeline, sixteen payout locations are searchable by city and type, and the dashboard keeps transfer history, a recipient address book, SwiftPoints tiers and rate alerts.",
+    image: "images/sendswift.jpg",
+    imageAlt: "Family together at home on SendSwift, the remittance platform",
+    url: "https://mdtamimhasan4375-prog.github.io/sendswift/",
+    tags: ["12-currency calculator", "4-step send flow", "Transfer tracking", "16 payout locations"],
+    featured: false
   }
 ];
