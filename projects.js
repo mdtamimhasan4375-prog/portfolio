@@ -1627,5 +1627,17 @@ window.PORTFOLIO_PROJECTS = [
     url: "https://mdtamimhasan4375-prog.github.io/loanlens/",
     tags: ["EMI + amortization chart", "24 loans compared", "Affordability check", "3-step application"],
     featured: false
+    },
+  {
+    id: "marketpulse",
+    name: "MarketPulse",
+    category: "Finance",
+    type: "Stock market dashboard & practice trading",
+    description: "A dark-terminal stock market dashboard that opens with a scrolling ticker tape, four market indices and a candlestick chart with moving average and volume for 24 listed companies across eight sectors. Top-movers tabs and a sector heatmap lead into a screener filtering by sector, move, P/E and dividend yield, with up to three companies compared side by side. Each stock page carries key statistics, a 52-week range bar, price alerts and a buy/sell order ticket with market and limit orders, while the practice portfolio tracks 10 lakh taka of virtual cash through an allocation donut, holdings P/L, pending-order cancellation and CSV export. Market news and an eight-lesson Investor Academy with SIP and position-size calculators complete the terminal.",
+    image: "images/marketpulse.jpg",
+    imageAlt: "Exchange ticker board with green and red prices on MarketPulse",
+    url: "https://mdtamimhasan4375-prog.github.io/marketpulse/",
+    tags: ["Candlestick charts", "24-stock screener", "Practice portfolio", "Price alerts"],
+    featured: false
   }
 ];
