@@ -1675,5 +1675,17 @@ window.PORTFOLIO_PROJECTS = [
     url: "https://mdtamimhasan4375-prog.github.io/paynest/",
     tags: ["Payroll run & payslips", "Attendance & leave", "Hiring pipeline", "Per-employee pricing"],
     featured: false
+  },
+  {
+    id: "spendtrack",
+    name: "SpendTrack",
+    category: "Finance",
+    type: "Expense management tool",
+    description: "An ink-teal and coral expense management platform for Bangladeshi teams that opens with a live receipt policy check — category, amount and receipt in, flags and totals out. The workspace follows every taka from capture to payout: 26 expenses with search, filters and CSV export, reports bundled and submitted in one click, manager approvals with reject reasons, reimbursements paid by bKash, Nagad or bank with references, department budgets with progress bars, editable policy rules that flag over-limit claims, and a mileage and per diem calculator. Per-user pricing runs ৳199–৳549 with a team-size cost calculator.",
+    image: "images/spendtrack.jpg",
+    imageAlt: "Finance team reviewing expense documents on SpendTrack, the expense management tool",
+    url: "https://mdtamimhasan4375-prog.github.io/spendtrack/",
+    tags: ["Receipt policy check", "Reports & approvals", "Reimbursements", "Budgets & policies"],
+    featured: false
   }
 ];
