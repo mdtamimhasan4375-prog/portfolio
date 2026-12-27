@@ -1687,5 +1687,17 @@ window.PORTFOLIO_PROJECTS = [
     url: "https://mdtamimhasan4375-prog.github.io/spendtrack/",
     tags: ["Receipt policy check", "Reports & approvals", "Reimbursements", "Budgets & policies"],
     featured: false
+  },
+  {
+    id: "wealthview",
+    name: "WealthView",
+    category: "Finance",
+    type: "Investment portfolio tracker",
+    description: "A midnight-navy and lime investment portfolio tracker with a private-bank feel that opens on a live portfolio value chart with range tabs, an allocation donut and top holdings with sparklines. Inside, 16 holdings across stocks, funds, bonds, gold and cash support search, filters, sorting and buy/sell trades that update quantity and average cost, alongside a transaction ledger with CSV export, a watchlist with price alerts, savings goals with projections, gainers/losers reports and ৳/$ currency settings. Pricing runs Free to ৳599 with a monthly/yearly toggle and a compound-growth calculator.",
+    image: "images/wealthview.jpg",
+    imageAlt: "City skyline at dusk on WealthView, the investment portfolio tracker",
+    url: "https://mdtamimhasan4375-prog.github.io/wealthview/",
+    tags: ["Holdings & trades", "Allocation donut", "Watchlist alerts", "Goals & reports"],
+    featured: false
   }
 ];
