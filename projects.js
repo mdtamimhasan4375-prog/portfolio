@@ -1699,5 +1699,17 @@ window.PORTFOLIO_PROJECTS = [
     url: "https://mdtamimhasan4375-prog.github.io/wealthview/",
     tags: ["Holdings & trades", "Allocation donut", "Watchlist alerts", "Goals & reports"],
     featured: false
+  },
+  {
+    id: "homeloanguide",
+    name: "HomeLoan Guide",
+    category: "Finance",
+    type: "Mortgage calculator & advisor",
+    description: "A warm brick, cream and deep-teal mortgage calculator and advisor site for Bangladeshi home buyers that opens on a live EMI calculator with neighbourhood price presets, a principal-versus-interest donut and an affordability meter against income. Four more calculators cover affordability, amortization with an extra-payment simulator and CSV export, rent vs buy and refinance savings, while 14 lenders support search, filters, sorting, three-way comparison and saved offers, and 9 advisors can be filtered and booked for consultations. An eight-step buying guide, eligibility-checker quiz and a guarded workspace with saved scenarios, bookings and notifications complete the project.",
+    image: "images/homeloanguide.jpg",
+    imageAlt: "A family home glowing at sunset on HomeLoan Guide, the mortgage calculator and advisor site",
+    url: "https://mdtamimhasan4375-prog.github.io/homeloanguide/",
+    tags: ["EMI calculator", "Lender comparison", "Advisor booking", "Eligibility checker"],
+    featured: false
   }
 ];
