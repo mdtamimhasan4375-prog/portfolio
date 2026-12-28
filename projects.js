@@ -1747,5 +1747,17 @@ window.PORTFOLIO_PROJECTS = [
     url: "https://mdtamimhasan4375-prog.github.io/coopfund/",
     tags: ["Savings & loans", "Samiti groups", "Eligibility checker", "Member dashboard"],
     featured: false
+  },
+  {
+    id: "podwave",
+    name: "PodWave",
+    category: "Music & Media",
+    type: "Podcast platform",
+    description: "A deep-ink, coral and amber podcast platform with a waveform identity: 22 original English and Bangla shows and 66 episodes with search, category and language filters and sorting, show pages with follow and RSS, and a full episode player with seek, speed control, chapters, synced transcript, sleep timer and a reorderable queue. A guarded listener library keeps continue-listening progress, follows, saved episodes, playlists and history, while Creator Studio publishing, charts, hosts, RSS feeds and Premium plans with checkout complete the project.",
+    image: "images/podwave.jpg",
+    imageAlt: "Podcast studio microphone and mixer on PodWave, the podcast platform",
+    url: "https://mdtamimhasan4375-prog.github.io/podwave/",
+    tags: ["Shows & episodes", "Player & queue", "Listener library", "Creator studio"],
+    featured: false
   }
 ];
