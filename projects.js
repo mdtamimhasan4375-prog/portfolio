@@ -1735,5 +1735,17 @@ window.PORTFOLIO_PROJECTS = [
     url: "https://mdtamimhasan4375-prog.github.io/walletwave/",
     tags: ["Send & request", "QR merchant pay", "Bill & top-up", "Savings pots"],
     featured: false
+  },
+  {
+    id: "coopfund",
+    name: "CoopFund",
+    category: "Finance",
+    type: "Microfinance / cooperative society",
+    description: "A harvest-cream, deep-green and terracotta member-owned microfinance cooperative for rural Bangladesh that opens on a live loan-instalment and savings-growth calculator with honest declining-balance numbers. Eight savings products and twelve loans — from weekly samiti savings and DPS to agriculture, livestock, women enterprise and seasonal monga loans — support search, filters, sorting, detail views, an eligibility checker and full apply/open flows. Eighteen samiti groups and twelve branches can be searched by district and meeting day, member stories come with bookkeeping and livestock training booking, and a guarded member dashboard handles deposits, withdrawals, share purchases, weekly instalment payment, applications and CSV statements.",
+    image: "images/coopfund.jpg",
+    imageAlt: "Terraced rice fields in morning light on CoopFund, the member-owned cooperative",
+    url: "https://mdtamimhasan4375-prog.github.io/coopfund/",
+    tags: ["Savings & loans", "Samiti groups", "Eligibility checker", "Member dashboard"],
+    featured: false
   }
 ];
