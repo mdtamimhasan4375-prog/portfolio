@@ -1795,5 +1795,17 @@ window.PORTFOLIO_PROJECTS = [
     url: "https://mdtamimhasan4375-prog.github.io/cinescope/",
     tags: ["Film database", "Ratings & reviews", "Watchlist & diary", "Top 25 chart"],
     featured: false
+    },
+  {
+    id: "readcircle",
+    name: "ReadCircle",
+    category: "Community & Social",
+    type: "Book review & reading community",
+    description: "A warm paper-cream, forest-green and burgundy reading community with serif headlines and book-spine cards: 24 original Bangla and English books with search, genre, language and mood filters and sorting, book pages with rating breakdowns, your own star rating, Want to Read / Currently Reading / Read / DNF shelves with page progress, and reviews you can write and publish instantly. Author directory with follows, eight reading clubs with joinable discussions, curated and personal lists, a yearly reading challenge with badges, Premium checkout and a personal dashboard with reading stats complete the platform.",
+    image: "images/readcircle.jpg",
+    imageAlt: "Ornate grand library hall on ReadCircle, the book review and reading community",
+    url: "https://mdtamimhasan4375-prog.github.io/readcircle/",
+    tags: ["Books & reviews", "Shelves & progress", "Reading clubs", "Yearly challenge"],
+    featured: false
   }
 ];
