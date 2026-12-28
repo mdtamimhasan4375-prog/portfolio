@@ -1723,5 +1723,17 @@ window.PORTFOLIO_PROJECTS = [
     url: "https://mdtamimhasan4375-prog.github.io/scorescope/",
     tags: ["Score gauge", "Report explorer", "What-if simulator", "Coach booking"],
     featured: false
+    },
+  {
+    id: "walletwave",
+    name: "WalletWave",
+    category: "Finance",
+    type: "Digital wallet",
+    description: "A deep-violet and lime digital wallet for Bangladesh built around how people actually pay: send money to any mobile number with a capped 0.5% fee, pay merchants by QR code for free, fetch and settle utility bills, top up every operator with automatic detection, and split shared bills with exact per-person shares. Goal-based savings pots, a freezable virtual card with spending limits, honest published fees and tiers, and a full activity ledger with receipts, search, filters and CSV export complete the project.",
+    image: "images/walletwave.jpg",
+    imageAlt: "Paying at a shop terminal with WalletWave, the digital wallet for Bangladesh",
+    url: "https://mdtamimhasan4375-prog.github.io/walletwave/",
+    tags: ["Send & request", "QR merchant pay", "Bill & top-up", "Savings pots"],
+    featured: false
   }
 ];
