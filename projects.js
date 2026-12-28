@@ -1759,5 +1759,17 @@ window.PORTFOLIO_PROJECTS = [
     url: "https://mdtamimhasan4375-prog.github.io/podwave/",
     tags: ["Shows & episodes", "Player & queue", "Listener library", "Creator studio"],
     featured: false
+  },
+  {
+    id: "liveloop",
+    name: "LiveLoop",
+    category: "Video & Streaming",
+    type: "Live streaming platform",
+    description: "A near-black violet live streaming platform with electric lime and magenta LIVE accents and a left icon rail: 18 Bangla and English channels and 24 streams across gaming, music, cooking, fitness, art, tech and travel, with search, category and language filters and sorting. The watch page runs a ticking uptime and viewer count beside a live chat you can post in, follows, subscriptions, hearts, Loop Coin gifts and saved clips, while Creator Studio lets you go live with your own stream, watch broadcaster stats tick up, end into replays and read analytics — plus schedule reminders, a coin wallet with ledger, Premium plans and checkout.",
+    image: "images/liveloop.jpg",
+    imageAlt: "Concert stage lights over a crowd on LiveLoop, the live streaming platform",
+    url: "https://mdtamimhasan4375-prog.github.io/liveloop/",
+    tags: ["Live channels", "Watch & chat", "Creator studio", "Coins & gifts"],
+    featured: false
   }
 ];
