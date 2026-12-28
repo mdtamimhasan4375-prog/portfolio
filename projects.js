@@ -1783,5 +1783,17 @@ window.PORTFOLIO_PROJECTS = [
     url: "https://mdtamimhasan4375-prog.github.io/arenaclash/",
     tags: ["Tournaments & brackets", "Team registration", "ELO leaderboard", "Organiser studio"],
     featured: false
+    },
+  {
+    id: "cinescope",
+    name: "CineScope",
+    category: "Video & Streaming",
+    type: "Movie database & reviews platform",
+    description: "A deep charcoal-black cinema platform with amber-gold and crimson accents and serif display headlines: 25 films across 15 genres and 14 languages including Bangla cinema, with live search, genre, decade, language and rating filters plus sorting and grid/list views. Every film page carries a rating breakdown, your own persistent star rating, watchlist and watched diary, reviews you can write and publish instantly, similar films and where-to-watch info. A Top 25 chart with rank movement, director and actor directory with filmographies, curated and personal lists, Premium checkout and a personal dashboard with viewing stats complete the platform.",
+    image: "images/cinescope.jpg",
+    imageAlt: "Cinema auditorium with glowing screen on CineScope, the movie database and reviews platform",
+    url: "https://mdtamimhasan4375-prog.github.io/cinescope/",
+    tags: ["Film database", "Ratings & reviews", "Watchlist & diary", "Top 25 chart"],
+    featured: false
   }
 ];
