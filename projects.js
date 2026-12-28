@@ -1771,5 +1771,17 @@ window.PORTFOLIO_PROJECTS = [
     url: "https://mdtamimhasan4375-prog.github.io/liveloop/",
     tags: ["Live channels", "Watch & chat", "Creator studio", "Coins & gifts"],
     featured: false
+  },
+  {
+    id: "arenaclash",
+    name: "ArenaClash",
+    category: "Gaming & Esports",
+    type: "Esports tournament platform",
+    description: "A charcoal-navy esports tournament arena with electric cyan and hot orange clipped-corner design: 22 tournaments across 6 original games with search, game, format, status and entry filters plus prize, date and slots sorting, tournament pages with visual brackets, prize-split tables, schedules and rules, and a five-step team registration flow with roster, promo codes and bKash, Nagad or card checkout. Sixteen teams, a 30-player ELO leaderboard with tier badges, live and upcoming matches with score reporting, an organiser studio that publishes new tournaments, organiser pricing and a player dashboard with check-in and prize ledger complete the platform.",
+    image: "images/arenaclash.jpg",
+    imageAlt: "Esports arena stage and crowd on ArenaClash, the tournament platform",
+    url: "https://mdtamimhasan4375-prog.github.io/arenaclash/",
+    tags: ["Tournaments & brackets", "Team registration", "ELO leaderboard", "Organiser studio"],
+    featured: false
   }
 ];
