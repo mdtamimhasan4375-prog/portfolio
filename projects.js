@@ -1880,4 +1880,17 @@ window.PORTFOLIO_PROJECTS = [
     tags: ["Case studies", "Pricing estimator", "Quote brief", "Careers"],
     featured: false
   }
+  ,
+  {
+    id: "panelpop",
+    name: "PanelPop Comics",
+    category: "Arts & Culture",
+    type: "Comic & webtoon platform",
+    description: "An ink-black, pop-yellow and hot-coral Dhaka comic and webtoon platform with halftone texture, thick panel borders and speech-bubble chips. Twenty original series across action, romance, fantasy, comedy, thriller, slice of life, sci-fi and horror by ten Bangladeshi creators are searchable with genre, status and format filters, sorting and grid/list views, with a daily update schedule and rankings charts. A vertical-scroll reader with dialogue panels, progress tracking and reading settings, coin unlocks, Premium plans with bKash, Nagad and card checkout, creator profiles, a Creator Studio submission flow, journal articles and a full reader dashboard complete the platform.",
+    image: "images/panelpop.jpg",
+    imageAlt: "Billboard-lit city street at night from PanelPop Comics' Neon Rickshaw series",
+    url: "https://mdtamimhasan4375-prog.github.io/panelpop/",
+    tags: ["Webtoon reader", "Coins & Premium", "Creator Studio", "Rankings"],
+    featured: false
+  }
 ];
