@@ -1842,5 +1842,17 @@ window.PORTFOLIO_PROJECTS = [
     url: "https://mdtamimhasan4375-prog.github.io/stagelight/",
     tags: ["Seat-map booking", "Shows & reviews", "Membership", "Box office checkout"],
     featured: false
+  },
+  {
+    id: "laughhouse",
+    name: "LaughHouse",
+    category: "Arts & Culture",
+    type: "Comedy club & stand-up events",
+    description: "A midnight-navy, acid-yellow and coral comedy club in Dhaka with marquee bulbs and ticket-stub cards: 12 original shows from stand-up specials and improv to roast nights and a family matinee, searchable with format, language and price filters. Show pages carry the full lineup, MC, age limit and audience reviews, and an interactive seat map across front tables, booths, general admission and balcony holds your seats through checkout with promo code, food pre-order, bKash, Nagad or card. Ten resident comedians to follow, Tuesday open-mic slot signup, stand-up and improv classes, a food and drinks menu, membership tiers with a savings calculator and a personal dashboard complete the club.",
+    image: "images/laughhouse.jpg",
+    imageAlt: "Microphone on a comedy club stage on LaughHouse, the comedy club and stand-up events site",
+    url: "https://mdtamimhasan4375-prog.github.io/laughhouse/",
+    tags: ["Seat-map booking", "Open mic signup", "Comedians & classes", "Membership"],
+    featured: false
   }
 ];
