@@ -1904,5 +1904,17 @@ window.PORTFOLIO_PROJECTS = [
     url: "https://mdtamimhasan4375-prog.github.io/stocklens/",
     tags: ["Photo licensing", "Lightboxes", "Contributors", "Instant downloads"],
     featured: false
+    },
+  {
+    id: "cutcraft",
+    name: "CutCraft Studio",
+    category: "Photography & Creative",
+    type: "Video editing service",
+    description: "A cinematic dark-charcoal video editing studio with coral-red accents, lime timecode labels and film-strip project cards. Twenty-two portfolio films across YouTube, wedding, corporate, ads and social, music video and documentary are searchable with category and format filters, sorting and grid/list views, each with a full case study. Eight editors, eight services, monthly plans and a quote calculator (type, length, turnaround and add-ons) feed a booking brief and bKash, Nagad and card checkout with order tracking, revision requests, saved projects and a personal dashboard.",
+    image: "images/cutcraft.jpg",
+    imageAlt: "CutCraft Studio editing suite with mixing desk and purple lighting",
+    url: "https://mdtamimhasan4375-prog.github.io/cutcraft/",
+    tags: ["Video editing", "Quote calculator", "Booking & checkout", "Editor profiles"],
+    featured: false
   }
 ];
