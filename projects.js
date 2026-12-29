@@ -1830,5 +1830,17 @@ window.PORTFOLIO_PROJECTS = [
     url: "https://mdtamimhasan4375-prog.github.io/heritagemuseum/",
     tags: ["Collection search", "Timed tickets", "Exhibitions & events", "Membership"],
     featured: false
+  },
+  {
+    id: "stagelight",
+    name: "StageLight Theatre",
+    category: "Arts & Culture",
+    type: "Theater & performing arts",
+    description: "A deep burgundy, black and warm-gold marquee theatre on Bailey Road, Dhaka, with three halls and 12 original productions — drama, musicals, dance, comedy and family shows — searchable with genre, hall and month filters and sorting. Show pages carry cast and crew, performance dates with live seats-left, audience reviews you can write, and an interactive seat map across stalls, balcony and boxes that holds your seats through checkout with promo code, bKash, Nagad or card. Membership tiers with a pays-off calculator, saved shows and a personal dashboard for tickets and reviews complete the venue.",
+    image: "images/stagelight.jpg",
+    imageAlt: "Ornate theatre hall with red seats on StageLight Theatre, the theater and performing arts site",
+    url: "https://mdtamimhasan4375-prog.github.io/stagelight/",
+    tags: ["Seat-map booking", "Shows & reviews", "Membership", "Box office checkout"],
+    featured: false
   }
 ];
