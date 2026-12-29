@@ -1892,5 +1892,17 @@ window.PORTFOLIO_PROJECTS = [
     url: "https://mdtamimhasan4375-prog.github.io/panelpop/",
     tags: ["Webtoon reader", "Coins & Premium", "Creator Studio", "Rankings"],
     featured: false
+  },
+  {
+    id: "stocklens",
+    name: "StockLens",
+    category: "Photography & Creative",
+    type: "Stock photography marketplace",
+    description: "A deep-teal and amber stock photography marketplace with a light gallery design and masonry photo grid. Thirty-four licensed photos across nature, city, people, food, business, travel, animals, architecture and abstract categories are searchable with category, orientation and colour filters, sorting and grid/list views. Photo pages offer watermarked previews with Standard and Extended licences and size options, alongside collections, contributor profiles, a sell-your-photos earnings calculator and submission flow, credit packs and subscriptions, lightboxes, and bKash, Nagad and card checkout with instant licensed downloads and a personal dashboard.",
+    image: "images/stocklens.jpg",
+    imageAlt: "Mountain lake reflection photograph from the StockLens collection",
+    url: "https://mdtamimhasan4375-prog.github.io/stocklens/",
+    tags: ["Photo licensing", "Lightboxes", "Contributors", "Instant downloads"],
+    featured: false
   }
 ];
