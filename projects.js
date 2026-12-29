@@ -1854,5 +1854,17 @@ window.PORTFOLIO_PROJECTS = [
     url: "https://mdtamimhasan4375-prog.github.io/laughhouse/",
     tags: ["Seat-map booking", "Open mic signup", "Comedians & classes", "Membership"],
     featured: false
+  }  ,
+  {
+    id: "novapulse",
+    name: "DJ NovaPulse",
+    category: "Music & Media",
+    type: "DJ & music artist portfolio",
+    description: "A midnight-plum, ultraviolet and mint artist site for Dhaka DJ NovaPulse, with a spinning vinyl motif, marquee tour ticker and animated waveform player that synthesises original loops in the browser at each track's own BPM and key. Sixteen releases and eight live mixes are searchable with genre, type and BPM filters; track pages carry credits, likes, playlists and downloads. Fourteen 2027 tour dates across Bangladesh, Kolkata, Dubai, Kuala Lumpur and London sell tickets through one cart with merch and fan-club membership, promo code, bKash, Nagad or card. A booking fee estimator, validated promoter inquiry, press kit (EPK) with downloadable photos and tech rider, gallery and personal dashboard complete the artist hub.",
+    image: "images/novapulse.jpg",
+    imageAlt: "DJ performing under club lights on DJ NovaPulse, the DJ and music artist portfolio site",
+    url: "https://mdtamimhasan4375-prog.github.io/novapulse/",
+    tags: ["Live audio player", "Tour tickets", "Booking & EPK", "Merch & fan club"],
+    featured: false
   }
 ];
