@@ -1867,4 +1867,17 @@ window.PORTFOLIO_PROJECTS = [
     tags: ["Live audio player", "Tour tickets", "Booking & EPK", "Merch & fan club"],
     featured: false
   }
+  ,
+  {
+    id: "frameforge",
+    name: "FrameForge Animation",
+    category: "Arts & Culture",
+    type: "Animation studio",
+    description: "An ink-navy, coral and sunny-yellow Dhaka animation studio with storyboard-frame cards, film-strip perforations and frame-counter chips. Eighteen case studies across 2D, 3D, motion graphics, explainer, TV commercial, kids series and VFX are searchable with category and style filters, sorting, grid/list views and saved favourites; each project opens a full brief, approach, credits and results page. Eight services feed a quote basket, an interactive pricing estimator builds a live taka range by type, duration, complexity, characters, voiceover and rush, and a four-step brief, 30 percent booking-deposit checkout with promo code, careers applications, studio journal and personal dashboard complete the studio.",
+    image: "images/frameforge.jpg",
+    imageAlt: "Animators at work in the FrameForge Animation studio in Dhaka",
+    url: "https://mdtamimhasan4375-prog.github.io/frameforge/",
+    tags: ["Case studies", "Pricing estimator", "Quote brief", "Careers"],
+    featured: false
+  }
 ];
