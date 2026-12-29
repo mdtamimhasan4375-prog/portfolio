@@ -1818,6 +1818,17 @@ window.PORTFOLIO_PROJECTS = [
     imageAlt: "Art gallery interior with framed paintings on GalleryNine, the art gallery and exhibition site",
     url: "https://mdtamimhasan4375-prog.github.io/gallerynine/",
     tags: ["Artworks & filters", "Exhibition tickets", "Artists", "Cart & checkout"],
+  },
+  {
+    id: "heritagemuseum",
+    name: "Heritage Museum",
+    category: "Arts & Culture",
+    type: "Museum website",
+    description: "A deep teal, terracotta and sand history museum in Shahbagh, Dhaka, with archival labels and a Bengal-history timeline: 26 collection objects from terracotta and jamdani to punch-marked coins and palm-leaf manuscripts, searchable with era, category and material filters, object pages with provenance and zoom, six exhibitions, nine talks, workshops and guided tours with RSVP, timed-entry ticket booking with slot availability and promo code, school programmes, membership tiers with a pays-off calculator, a museum shop with cart and checkout, and a personal dashboard for tickets, orders and saved objects.",
+    image: "images/heritagemuseum.jpg",
+    imageAlt: "Grand museum gallery hall on Heritage Museum, the history museum website",
+    url: "https://mdtamimhasan4375-prog.github.io/heritagemuseum/",
+    tags: ["Collection search", "Timed tickets", "Exhibitions & events", "Membership"],
     featured: false
   }
 ];
