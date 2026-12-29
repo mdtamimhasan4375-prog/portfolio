@@ -1807,5 +1807,17 @@ window.PORTFOLIO_PROJECTS = [
     url: "https://mdtamimhasan4375-prog.github.io/readcircle/",
     tags: ["Books & reviews", "Shelves & progress", "Reading clubs", "Yearly challenge"],
     featured: false
+  },
+  {
+    id: "gallerynine",
+    name: "GalleryNine",
+    category: "Arts & Culture",
+    type: "Art gallery & exhibition",
+    description: "An elegant ivory, charcoal and brass museum-style gallery in Gulshan, Dhaka: 28 original artworks with search, medium, category and price filters and sorting, artwork pages with a zoom lightbox, favourites, cart and checkout with promo code, 12 artists with follow, six exhibitions with date and time-slot ticket booking, membership tiers and a personal dashboard with orders, tickets and favourites.",
+    image: "images/gallerynine.jpg",
+    imageAlt: "Art gallery interior with framed paintings on GalleryNine, the art gallery and exhibition site",
+    url: "https://mdtamimhasan4375-prog.github.io/gallerynine/",
+    tags: ["Artworks & filters", "Exhibition tickets", "Artists", "Cart & checkout"],
+    featured: false
   }
 ];
