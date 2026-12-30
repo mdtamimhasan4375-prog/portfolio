@@ -1952,5 +1952,18 @@ window.PORTFOLIO_PROJECTS = [
     url: "https://mdtamimhasan4375-prog.github.io/flowfix/",
     tags: ["20 services, 10 plumbers", "Booking wizard & checkout", "Plans + price calculator", "Area checker & dashboard"],
     featured: false
+  }  ,
+  {
+    id: "voltfix",
+    name: "VoltFix Electric",
+    category: "Home & Local Services",
+    type: "Electrician service booking",
+    description: "A charcoal-black and electric-yellow electrician service for Dhaka with bolt motifs and bold uppercase type. Twenty services from emergency power faults and short-circuit repair to DB boards, house rewiring, IPS and generator work, each with flat ৳ pricing, inclusions and reviews; ten electrician profiles to favourite and request by name. A four-step booking wizard with urgency levels, time slots and add-ons flows into promo-code checkout with bKash, Nagad, card or cash-after-service, while care plans come with a live price calculator, a 20-neighbourhood area checker and a personal dashboard with reschedule, cancel, ratings and CSV export.",
+    image: "images/voltfix.jpg",
+    imageAlt: "VoltFix electrician working on a breaker panel",
+    url: "https://mdtamimhasan4375-prog.github.io/voltfix/",
+    tags: ["20 services, 10 electricians", "Booking wizard & checkout", "Care plans + price calculator", "Area checker & dashboard"],
+    featured: false
   }
+
 ];
