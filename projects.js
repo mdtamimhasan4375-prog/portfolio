@@ -1916,5 +1916,17 @@ window.PORTFOLIO_PROJECTS = [
     url: "https://mdtamimhasan4375-prog.github.io/cutcraft/",
     tags: ["Video editing", "Quote calculator", "Booking & checkout", "Editor profiles"],
     featured: false
+  },
+  {
+    id: "fanverse",
+    name: "FanVerse",
+    category: "Community & Social",
+    type: "Fan community / fandom hub",
+    description: "A warm-cream and deep-plum fandom hub with violet/coral gradients, sticker chips and a scrolling universe marquee. Twelve original fictional universes — series, anime, books, gaming, music and sport — each with members, moderators, house rules and a live discussion feed. Watch parties, a convention, quiz nights and cook-alongs take RSVPs with seat selection and bKash, Nagad and card payment; eight fan creators can be followed; a merch shop with cart, promo code and checkout, three membership tiers, a trivia quiz with saved scores, community polls and a personal dashboard complete the platform.",
+    image: "images/fanverse.jpg",
+    imageAlt: "Festival crowd celebrating under streamers at a FanVerse event",
+    url: "https://mdtamimhasan4375-prog.github.io/fanverse/",
+    tags: ["Fan communities", "Watch parties & RSVP", "Quiz & polls", "Merch shop"],
+    featured: false
   }
 ];
