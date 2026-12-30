@@ -1928,5 +1928,17 @@ window.PORTFOLIO_PROJECTS = [
     url: "https://mdtamimhasan4375-prog.github.io/fanverse/",
     tags: ["Fan communities", "Watch parties & RSVP", "Quiz & polls", "Merch shop"],
     featured: false
+  },
+  {
+    id: "sparkleclean",
+    name: "SparkleClean",
+    category: "Home & Local Services",
+    type: "Cleaning service booking",
+    description: "A fresh white, deep-teal and mint cleaning service for Dhaka with sunny amber accents and bubble motifs. Twenty services from regular and deep cleaning to sofa shampoo, disinfection and laundry, each with flat ৳ pricing, inclusions and reviews; ten background-checked cleaner profiles to follow and request by name. A four-step booking wizard with live price summary, add-ons and time slots flows into promo-code checkout with bKash, Nagad, card or cash-after-service, while weekly, fortnightly and monthly plans come with a live price calculator, a 20-neighbourhood area checker and a personal dashboard with reschedule, cancel, ratings and CSV export.",
+    image: "images/sparkleclean.jpg",
+    imageAlt: "SparkleClean team cleaning a bright modern Dhaka home",
+    url: "https://mdtamimhasan4375-prog.github.io/sparkleclean/",
+    tags: ["20 services, 10 cleaners", "Booking wizard & checkout", "Plans + price calculator", "Area checker & dashboard"],
+    featured: false
   }
 ];
