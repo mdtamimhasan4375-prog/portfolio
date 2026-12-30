@@ -1992,4 +1992,18 @@ window.PORTFOLIO_PROJECTS = [
     featured: false
   }
 
+  ,
+  {
+    id: "fixithub",
+    name: "FixItHub",
+    category: "Home & Local Services",
+    type: "Home repair marketplace",
+    description: "A warm forest-green and terracotta home repair marketplace for Dhaka built around one question — what needs fixing? Twenty repair services across eight trades show honest typical price ranges, and twelve verified independent pros can be searched, filtered, favourited and compared side by side. Posting a job through the six-step wizard returns three matched pro quotes to accept or decline, while direct booking, a live price estimator, promo-code checkout with bKash, Nagad, card or cash after service, a 20-neighbourhood area checker and a personal dashboard with reschedule, cancel, ratings and CSV export complete the marketplace.",
+    image: "images/fixithub.jpg",
+    imageAlt: "FixItHub technician repairing a home fixture",
+    url: "https://mdtamimhasan4375-prog.github.io/fixithub/",
+    tags: ["20 services, 12 verified pros", "Post a job & compare quotes", "Price guide estimator", "Compare pros & dashboard"],
+    featured: false
+  }
+
 ];
