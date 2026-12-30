@@ -1940,5 +1940,17 @@ window.PORTFOLIO_PROJECTS = [
     url: "https://mdtamimhasan4375-prog.github.io/sparkleclean/",
     tags: ["20 services, 10 cleaners", "Booking wizard & checkout", "Plans + price calculator", "Area checker & dashboard"],
     featured: false
+  },
+  {
+    id: "flowfix",
+    name: "FlowFix Plumbing",
+    category: "Home & Local Services",
+    type: "Plumbing service booking",
+    description: "A navy blueprint-grid plumbing service for Dhaka with water-cyan and safety-orange accents and an emergency callout strip. Twenty services from leak repair and drain unblocking to geyser, water pump and full repiping, each with flat ৳ pricing, inclusions and reviews; ten plumber profiles to favourite and request by name. A four-step booking wizard with urgency levels, time slots and add-ons flows into promo-code checkout with bKash, Nagad, card or cash-after-service, while monthly, quarterly and yearly maintenance plans come with a live price calculator, a 20-neighbourhood area checker and a personal dashboard with reschedule, cancel, ratings and CSV export.",
+    image: "images/flowfix.jpg",
+    imageAlt: "FlowFix plumber repairing pipework under a sink",
+    url: "https://mdtamimhasan4375-prog.github.io/flowfix/",
+    tags: ["20 services, 10 plumbers", "Booking wizard & checkout", "Plans + price calculator", "Area checker & dashboard"],
+    featured: false
   }
 ];
