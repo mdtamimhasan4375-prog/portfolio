@@ -1978,5 +1978,18 @@ window.PORTFOLIO_PROJECTS = [
     tags: ["22 services, 10 crew", "Booking wizard & checkout", "Packages + price calculator", "Area checker & dashboard"],
     featured: false
   }
+  ,
+  {
+    id: "washnest",
+    name: "WashNest Laundry",
+    category: "Home & Local Services",
+    type: "Laundry & dry cleaning booking",
+    description: "A fresh sky-blue and indigo laundry and dry-cleaning service for Dhaka with aqua foam and bubble motifs. Twenty services with clear per-kg and per-piece ৳ pricing — wash & fold, wash & iron, dry-clean suits and sarees, duvets, curtains, shoes and wedding wear — plus a laundry-bag builder, four-step pickup booking wizard and promo-code checkout with bKash, Nagad, card or cash on delivery. Monthly plans come with a live price calculator, alongside a 20-neighbourhood area checker, order tracking by reference and a personal dashboard with reschedule, cancel, ratings and CSV export.",
+    image: "images/washnest.jpg",
+    imageAlt: "WashNest specialist folding clothes in a modern laundromat",
+    url: "https://mdtamimhasan4375-prog.github.io/washnest/",
+    tags: ["20 services, 10 specialists", "Laundry bag & booking wizard", "Plans + price calculator", "Area checker & dashboard"],
+    featured: false
+  }
 
 ];
