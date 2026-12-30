@@ -2006,4 +2006,18 @@ window.PORTFOLIO_PROJECTS = [
     featured: false
   }
 
+  ,
+  {
+    id: "greenscape",
+    name: "GreenScape Gardens",
+    category: "Home & Local Services",
+    type: "Landscaping service",
+    description: "A deep forest-green and lime landscaping studio for Dhaka with arch-shaped photography and serif display type. Eighteen services from rooftop and balcony gardens to lawns, irrigation and green walls carry honest from-prices, while twelve completed projects are tagged by neighbourhood and year and eight designers can be searched and favourited. A live cost estimator itemises any garden by type, area and features, a sixteen-plant shop checks out with promo codes via bKash, Nagad, card or cash, and recurring maintenance plans, a four-step site-visit booking wizard, a 20-neighbourhood area checker and a personal dashboard complete the studio.",
+    image: "images/greenscape.jpg",
+    imageAlt: "GreenScape Gardens landscaped garden in Dhaka",
+    url: "https://mdtamimhasan4375-prog.github.io/greenscape/",
+    tags: ["18 services, 12 projects", "Cost estimator & plant shop", "Maintenance plans calculator", "Area checker & dashboard"],
+    featured: false
+  }
+
 ];
