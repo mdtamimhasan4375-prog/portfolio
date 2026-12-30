@@ -1965,5 +1965,18 @@ window.PORTFOLIO_PROJECTS = [
     tags: ["20 services, 10 electricians", "Booking wizard & checkout", "Care plans + price calculator", "Area checker & dashboard"],
     featured: false
   }
+  ,
+  {
+    id: "moveeasy",
+    name: "MoveEasy",
+    category: "Home & Local Services",
+    type: "Moving & packing service booking",
+    description: "A warm cream, deep-teal and coral moving and packing service for Dhaka with a dotted-route motif and instant quote entry in the hero. Twenty-two flat-৳ services from 1–5 room home shifting and office relocation to packing, piano and intercity moves, each with inclusions and reviews; ten crew profiles to favourite and request by name. A four-step booking wizard flows into promo-code checkout with bKash, Nagad, card or cash-after-service, while packages come with a live price calculator, a 20-neighbourhood area checker and a personal dashboard with reschedule, cancel, ratings and CSV export.",
+    image: "images/moveeasy.jpg",
+    imageAlt: "MoveEasy crew carrying boxes during a home move",
+    url: "https://mdtamimhasan4375-prog.github.io/moveeasy/",
+    tags: ["22 services, 10 crew", "Booking wizard & checkout", "Packages + price calculator", "Area checker & dashboard"],
+    featured: false
+  }
 
 ];
