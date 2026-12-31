@@ -2033,5 +2033,18 @@ window.PORTFOLIO_PROJECTS = [
     tags: ["18 treatments, 12-pest library", "Same-day booking wizard", "Cost estimator & product shop", "Protection plans & dashboard"],
     featured: false
   }
+  ,
+  {
+    id: "securewatch",
+    name: "SecureWatch",
+    category: "Home & Local Services",
+    type: "Security guard & CCTV service",
+    description: "A charcoal and signal-amber security company for Dhaka with a monitoring-console feel. Twelve services from manned guarding, mobile patrol and event security to CCTV installation, access control and 24/7 monitoring carry honest taka pricing, and eight industry sectors explain exactly what each site needs. An itemised quote builder prices guards, shifts, cameras and monitoring, a four-step site-survey wizard takes promo codes via bKash, Nagad, card or cash, and a CCTV equipment shop, monitoring plans, guard profiles, careers, a 20-area coverage checker and a client dashboard with patrol and incident reports complete the service.",
+    image: "images/securewatch.jpg",
+    imageAlt: "SecureWatch CCTV cameras watching over a Dhaka property",
+    url: "https://mdtamimhasan4375-prog.github.io/securewatch/",
+    tags: ["12 services, 8 sectors", "Quote builder & survey wizard", "CCTV shop & monitoring plans", "Patrol reports & dashboard"],
+    featured: false
+  }
 
 ];
