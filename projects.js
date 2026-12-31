@@ -2084,6 +2084,18 @@ window.PORTFOLIO_PROJECTS = [
     url: "https://mdtamimhasan4375-prog.github.io/stitchperfect/",
     tags: ["18 tailor services", "Live cost estimator", "Fitting booking wizard", "Fabric shop & membership"],
     featured: false
+  },
+  {
+    id: "eventcraft",
+    name: "EventCraft",
+    category: "Wedding & Events",
+    type: "Event management company",
+    description: "A midnight-plum and coral-amber event management company for Dhaka with confetti-dot and stage-light motifs. Eighteen event services — weddings, holud, conferences, product launches, concerts, catering and décor — carry honest taka pricing beside a budget estimator with itemised contingency, eight planner profiles and a twelve-event portfolio gallery. A four-step booking wizard checks date availability and venue capacity, planning packages, an equipment-hire shop with bKash, Nagad, card or cash checkout, and a customer dashboard with bookings, orders and estimates complete the company.",
+    image: "images/eventcraft.jpg",
+    imageAlt: "EventCraft concert stage with amber light beams over a crowd",
+    url: "https://mdtamimhasan4375-prog.github.io/eventcraft/",
+    tags: ["18 event services", "Budget estimator", "Booking wizard", "Planner profiles"],
+    featured: false
   }
 
 ];
