@@ -2046,5 +2046,18 @@ window.PORTFOLIO_PROJECTS = [
     tags: ["12 services, 8 sectors", "Quote builder & survey wizard", "CCTV shop & monitoring plans", "Patrol reports & dashboard"],
     featured: false
   }
+  ,
+  {
+    id: "shineauto",
+    name: "ShineAuto Spa",
+    category: "Home & Local Services",
+    type: "Car wash & detailing studio",
+    description: "A deep-charcoal and electric-cyan car wash and detailing studio for Dhaka with a glossy, foam-and-gloss feel. Sixteen services and six packages priced honestly by vehicle size — sedan, SUV and 7-seater — sit beside a ceramic coating and PPF page, a before-and-after gallery, and a booking wizard that prices add-ons live and locks a real time slot. A car-care shop with promo checkout via bKash, Nagad, card or cash, membership wash plans with a savings calculator, a 20-area coverage checker and a My Garage dashboard with bookings, vehicles and orders complete the studio.",
+    image: "images/shineauto.jpg",
+    imageAlt: "ShineAuto Spa foam wash over a car in Dhaka",
+    url: "https://mdtamimhasan4375-prog.github.io/shineauto/",
+    tags: ["16 services, 6 packages by vehicle size", "Ceramic coating & before/after gallery", "Booking wizard & car-care shop", "Membership plans & My Garage"],
+    featured: false
+  }
 
 ];
