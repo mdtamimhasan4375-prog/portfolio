@@ -2098,4 +2098,17 @@ window.PORTFOLIO_PROJECTS = [
     featured: false
   }
 
+,
+  {
+    id: "soundwave",
+    name: "SoundWave Rentals",
+    category: "Wedding & Events",
+    type: "Sound & lighting rental service",
+    description: "A deep-navy stage-themed sound and lighting rental service for Dhaka with electric cyan-to-magenta gradients and animated equalizer motifs. Eighteen hire rigs — line arrays, PA speakers, subwoofers, mixers, wireless mics, DJ decks, moving heads, lasers, LED walls and backline — carry honest per-day taka pricing with specs and coverage, beside six show packages and a quote estimator that sizes a rig from guest count with an itemised estimate. A four-step booking wizard checks date availability and takes a 30% deposit via bKash, Nagad, card or cash, and an accessories shop, crew profiles, show gallery, 20-area coverage checker and customer dashboard with bookings, orders and estimates complete the service.",
+    image: "images/soundwave.jpg",
+    imageAlt: "SoundWave Rentals arena stage with LED screens and magenta-cyan beams",
+    url: "https://mdtamimhasan4375-prog.github.io/soundwave/",
+    tags: ["18 rental rigs, 6 show packages", "Quote estimator by guest count", "Booking wizard with date check", "Crew profiles & show gallery"],
+    featured: false
+  }
 ];
