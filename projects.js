@@ -2059,5 +2059,18 @@ window.PORTFOLIO_PROJECTS = [
     tags: ["16 services, 6 packages by vehicle size", "Ceramic coating & before/after gallery", "Booking wizard & car-care shop", "Membership plans & My Garage"],
     featured: false
   }
+  ,
+  {
+    id: "gearhead",
+    name: "GearHead Garage",
+    category: "Home & Local Services",
+    type: "Auto repair workshop",
+    description: "A deep-charcoal and amber auto repair workshop for Dhaka with an industrial, hazard-stripe feel. Twenty repair services — engine diagnostics, brakes, clutch, AC, suspension and more — carry honest taka pricing by vehicle type, beside a cost estimator that breaks down labour and genuine or aftermarket parts, and a maintenance reminder calculator that flags overdue service. A four-step booking wizard locks a real time slot, maintenance packages and membership plans sit next to a parts shop with bKash, Nagad, card or cash checkout, mechanic profiles, a jobs gallery and a My Garage dashboard with vehicles, bookings and orders complete the workshop.",
+    image: "images/gearhead.jpg",
+    imageAlt: "GearHead Garage mechanic repairing a car in a Dhaka workshop",
+    url: "https://mdtamimhasan4375-prog.github.io/gearhead/",
+    tags: ["20 repair services, pricing by vehicle type", "Cost estimator & service reminder", "Booking wizard & parts shop", "Membership plans & My Garage"],
+    featured: false
+  }
 
 ];
