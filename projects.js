@@ -2072,5 +2072,18 @@ window.PORTFOLIO_PROJECTS = [
     tags: ["20 repair services, pricing by vehicle type", "Cost estimator & service reminder", "Booking wizard & parts shop", "Membership plans & My Garage"],
     featured: false
   }
+  ,
+  {
+    id: "stitchperfect",
+    name: "StitchPerfect",
+    category: "Home & Local Services",
+    type: "Tailor & alteration service",
+    description: "An ivory, burgundy and gold tailor studio for Dhaka with stitched-dash motifs and a measuring-tape accent. Eighteen bespoke and alteration services — suits, panjabi sets, blouses, gowns, hemming, resizing and embroidery — carry honest taka pricing beside a live cost estimator, eight master tailor profiles and a twelve-piece lookbook. A four-step fitting-booking wizard with measurement fields, membership plans, a fabric and accessories shop with bKash, Nagad, card or cash checkout, and a customer dashboard with bookings, orders and estimates complete the studio.",
+    image: "images/stitchperfect.jpg",
+    imageAlt: "StitchPerfect tailor measuring fabric in a Dhaka studio",
+    url: "https://mdtamimhasan4375-prog.github.io/stitchperfect/",
+    tags: ["18 tailor services", "Live cost estimator", "Fitting booking wizard", "Fabric shop & membership"],
+    featured: false
+  }
 
 ];
