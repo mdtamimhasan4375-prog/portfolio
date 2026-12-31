@@ -2020,4 +2020,18 @@ window.PORTFOLIO_PROJECTS = [
     featured: false
   }
 
+  ,
+  {
+    id: "pestshield",
+    name: "PestShield",
+    category: "Home & Local Services",
+    type: "Pest control service",
+    description: "A deep navy, teal and amber pest control service for Dhaka built around same-day emergency visits and tap-to-call. Eighteen treatments from cockroach, termite and bed bug to mosquito, rodent and restaurant IPM carry honest from-prices in taka, a twelve-pest identification library explains warning signs and risk, and eight technicians can be searched, favourited and compared. A live cost estimator itemises any property, a four-step booking wizard takes promo codes via bKash, Nagad, card or cash, and protection plans, a sixteen-product shop, a 20-area coverage checker and a personal dashboard complete the service.",
+    image: "images/pestshield.jpg",
+    imageAlt: "PestShield pest control technician at work in Dhaka",
+    url: "https://mdtamimhasan4375-prog.github.io/pestshield/",
+    tags: ["18 treatments, 12-pest library", "Same-day booking wizard", "Cost estimator & product shop", "Protection plans & dashboard"],
+    featured: false
+  }
+
 ];
