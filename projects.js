@@ -2110,5 +2110,17 @@ window.PORTFOLIO_PROJECTS = [
     url: "https://mdtamimhasan4375-prog.github.io/soundwave/",
     tags: ["18 rental rigs, 6 show packages", "Quote estimator by guest count", "Booking wizard with date check", "Crew profiles & show gallery"],
     featured: false
+  },
+  {
+    id: "studioframe",
+    name: "StudioFrame",
+    category: "Photography & Creative",
+    type: "Photography studio booking",
+    description: "A warm ivory and burnt-orange editorial photography studio booking service for Dhaka with film-strip and aperture motifs. Eighteen studio spaces — portrait, product, fashion, newborn, podcast and video, wedding, food and corporate headshot — carry honest hourly, half-day and full-day taka rates with amenities, date-wise availability slots and reviews, beside six shoot packages and eight photographer profiles. A four-step booking wizard checks slot availability and takes a 30% deposit via bKash, Nagad, card or cash, with a quote estimator, add-ons shop and customer dashboard completing the studio.",
+    image: "images/studioframe.jpg",
+    imageAlt: "StudioFrame photography studio with softbox lighting and backdrop",
+    url: "https://mdtamimhasan4375-prog.github.io/studioframe/",
+    tags: ["18 studio spaces", "Booking wizard with slot check", "Quote estimator", "Photographer profiles & gallery"],
+    featured: false
   }
 ];
