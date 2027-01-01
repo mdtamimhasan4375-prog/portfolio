@@ -2182,5 +2182,17 @@ window.PORTFOLIO_PROJECTS = [
     url: "https://mdtamimhasan4375-prog.github.io/summithalls/",
     tags: ["18 Dhaka halls", "6 layout capacities", "Booking wizard", "Delegate packages"],
     featured: false
+  },
+  {
+    id: "volunteerbridge",
+    name: "VolunteerBridge",
+    category: "Community & Social",
+    type: "Volunteer matching platform",
+    description: "A warm deep-teal and coral volunteer matching platform for Bangladesh with cause-coloured badges and spots-filled progress bars. Twenty-four open roles across Dhaka, Chattogram, Khulna, Rajshahi, Sylhet and more — plus remote roles — carry live search, cause/format/commitment filters and sorting, beside twelve partner organisations, a skill-matching quiz with match percentages, volunteer-day events with RSVP and volunteer stories. A two-step application flow with reference codes, an hours log with levels and badges, and organisation role-posting complete the service.",
+    image: "images/volunteerbridge.jpg",
+    imageAlt: "VolunteerBridge volunteers working together in the community",
+    url: "https://mdtamimhasan4375-prog.github.io/volunteerbridge/",
+    tags: ["24 open roles", "12 partner organisations", "Skill matcher quiz", "Hours log & badges"],
+    featured: false
   }
 ];
