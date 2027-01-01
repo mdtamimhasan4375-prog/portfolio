@@ -2146,5 +2146,17 @@ window.PORTFOLIO_PROJECTS = [
     url: "https://mdtamimhasan4375-prog.github.io/rushdocs/",
     tags: ["12 courier services", "Instant quote calculator", "Booking wizard with tracking ID", "24-area coverage checker"],
     featured: false
+  },
+  {
+    id: "storespace",
+    name: "StoreSpace",
+    category: "Home & Local Services",
+    type: "Storage & warehouse rental",
+    description: "A deep teal and graphite self-storage and warehouse rental service for Dhaka with safety-yellow roller-door motifs and honest taka pricing. Eighteen units — student lockers, household rooms, climate-controlled storage, drive-up units, document archive rooms, vehicle bays and business warehouse bays — carry dimensions, volume, what-fits guides and monthly, quarterly and yearly rates, beside an item-by-item size estimator that recommends the smallest fitting unit. A four-step reservation wizard takes the first month plus a refundable deposit via bKash, Nagad, card or cash across six guarded facilities, with a packing-supplies shop and customer dashboard completing the service.",
+    image: "images/storespace.jpg",
+    imageAlt: "StoreSpace storage aisle with roller-door units",
+    url: "https://mdtamimhasan4375-prog.github.io/storespace/",
+    tags: ["18 storage units", "Size estimator", "Reservation wizard", "6 Dhaka facilities"],
+    featured: false
   }
 ];
