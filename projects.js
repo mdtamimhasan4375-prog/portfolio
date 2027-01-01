@@ -2170,5 +2170,17 @@ window.PORTFOLIO_PROJECTS = [
     url: "https://mdtamimhasan4375-prog.github.io/worknest/",
     tags: ["18 coworking spaces", "5 Dhaka branches", "Booking wizard with promo codes", "Hourly meeting rooms"],
     featured: false
+  },
+  {
+    id: "summithalls",
+    name: "SummitHalls",
+    category: "Wedding & Events",
+    type: "Conference venue booking",
+    description: "A deep navy, slate and brass conference-venue booking service for Dhaka with architectural column motifs and tidy spec tables. Eighteen halls across Gulshan, Banani, Dhanmondi, Uttara, Mirpur, Motijheel and more carry capacities for six layouts — theatre, classroom, boardroom, U-shape, banquet and cocktail — with hourly, half-day and full-day taka pricing, beside six delegate packages and an itemised estimator. A four-step booking wizard with 30% deposit, date-wise availability, site-visit tours, catering and an add-ons shop with promo codes complete the service.",
+    image: "images/summithalls.jpg",
+    imageAlt: "SummitHalls summit stage with speaker and audience",
+    url: "https://mdtamimhasan4375-prog.github.io/summithalls/",
+    tags: ["18 Dhaka halls", "6 layout capacities", "Booking wizard", "Delegate packages"],
+    featured: false
   }
 ];
