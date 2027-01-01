@@ -2194,5 +2194,17 @@ window.PORTFOLIO_PROJECTS = [
     url: "https://mdtamimhasan4375-prog.github.io/volunteerbridge/",
     tags: ["24 open roles", "12 partner organisations", "Skill matcher quiz", "Hours log & badges"],
     featured: false
+  },
+  {
+    id: "paraconnect",
+    name: "ParaConnect",
+    category: "Community & Social",
+    type: "Neighborhood community / notice board",
+    description: "A warm corkboard-style neighbourhood notice board for Dhaka paras, with pinned-note cards, red pin dots and dashed tape strips on cream paper. Twenty-eight notices across eight categories and twelve neighbourhoods carry live search, filters, sorting, comments and favourites, beside twelve community events with RSVP, a twelve-listing local marketplace with basket and checkout, neighbour helper profiles, clubs and groups, and a safety-alerts directory. Posting a notice, messaging neighbours and a personal dashboard complete the board.",
+    image: "images/paraconnect.jpg",
+    imageAlt: "ParaConnect neighbours standing together in their para",
+    url: "https://mdtamimhasan4375-prog.github.io/paraconnect/",
+    tags: ["28 notices", "12 community events", "Local marketplace", "Safety alerts"],
+    featured: false
   }
 ];
