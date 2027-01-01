@@ -2134,5 +2134,17 @@ window.PORTFOLIO_PROJECTS = [
     url: "https://mdtamimhasan4375-prog.github.io/printpoint/",
     tags: ["18 print products", "Live price configurator", "Order wizard with artwork upload", "Estimator & add-ons shop"],
     featured: false
+    },
+  {
+    id: "rushdocs",
+    name: "RushDocs",
+    category: "Home & Local Services",
+    type: "Same-day document courier",
+    description: "A navy-and-amber express document courier for Dhaka with dashed route-line motifs and honest taka pricing. Twelve services — same-day documents, 2-hour express, legal, passport and visa papers, bank documents, medical reports, tender submission and intercity overnight — carry zone-by-weight rate tables and reviews, beside an instant quote calculator and a five-step booking wizard that issues a tracking ID with live status timeline. A 24-area coverage checker, courier-supplies shop and customer dashboard with bookings and orders complete the service.",
+    image: "images/rushdocs.jpg",
+    imageAlt: "RushDocs courier rider delivering documents across Dhaka",
+    url: "https://mdtamimhasan4375-prog.github.io/rushdocs/",
+    tags: ["12 courier services", "Instant quote calculator", "Booking wizard with tracking ID", "24-area coverage checker"],
+    featured: false
   }
 ];
