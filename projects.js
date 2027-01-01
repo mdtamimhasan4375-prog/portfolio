@@ -2206,5 +2206,17 @@ window.PORTFOLIO_PROJECTS = [
     url: "https://mdtamimhasan4375-prog.github.io/paraconnect/",
     tags: ["28 notices", "12 community events", "Local marketplace", "Safety alerts"],
     featured: false
+  },
+  {
+    id: "alumnicircle",
+    name: "AlumniCircle",
+    category: "Education",
+    type: "Alumni association",
+    description: "A collegiate burgundy, ivory and antique-gold alumni association for the fictional Northgate College, Dhaka, with crest motifs and class-year ribbon badges. Twenty-four members across batches 1998-2024 and cities from Dhaka to London, Toronto and Sydney are searchable by batch, city and industry with full profile pages, beside ten reunion and chapter events with RSVP, eight mentors with a match quiz, four scholarship giving campaigns with progress bars and donation flow, eight city chapters, alumni stories and class notes, and membership plans with checkout.",
+    image: "images/alumnicircle.jpg",
+    imageAlt: "AlumniCircle graduates celebrating at Northgate College",
+    url: "https://mdtamimhasan4375-prog.github.io/alumnicircle/",
+    tags: ["24-member directory", "Events & RSVP", "Mentor match quiz", "Scholarship giving"],
+    featured: false
   }
 ];
