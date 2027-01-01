@@ -2158,5 +2158,17 @@ window.PORTFOLIO_PROJECTS = [
     url: "https://mdtamimhasan4375-prog.github.io/storespace/",
     tags: ["18 storage units", "Size estimator", "Reservation wizard", "6 Dhaka facilities"],
     featured: false
+  },
+  {
+    id: "worknest",
+    name: "WorkNest Spaces",
+    category: "Home & Local Services",
+    type: "Coworking space booking",
+    description: "A warm cream, deep green and terracotta coworking service for Dhaka with editorial serif typography and plant-filled, arch-shaped imagery. Eighteen spaces — hot desks, dedicated desks, private offices, meeting rooms, focus booths and event spaces — across five branches in Gulshan, Banani, Dhanmondi, Uttara and Mirpur DOHS carry taka pricing by the day, month and hour, beside six membership plans with quarterly and yearly savings. A four-step booking wizard with add-ons and promo codes, hourly meeting-room slots, community events with RSVP, tour booking and a member dashboard with Nest Points complete the service.",
+    image: "images/worknest.jpg",
+    imageAlt: "WorkNest Spaces loft coworking floor with desks and plants",
+    url: "https://mdtamimhasan4375-prog.github.io/worknest/",
+    tags: ["18 coworking spaces", "5 Dhaka branches", "Booking wizard with promo codes", "Hourly meeting rooms"],
+    featured: false
   }
 ];
