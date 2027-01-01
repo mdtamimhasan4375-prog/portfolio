@@ -2122,5 +2122,17 @@ window.PORTFOLIO_PROJECTS = [
     url: "https://mdtamimhasan4375-prog.github.io/studioframe/",
     tags: ["18 studio spaces", "Booking wizard with slot check", "Quote estimator", "Photographer profiles & gallery"],
     featured: false
+  },
+  {
+    id: "printpoint",
+    name: "PrintPoint",
+    category: "Home & Local Services",
+    type: "Printing press & print shop",
+    description: "A CMYK-themed printing press and print shop for Dhaka with crop-mark motifs and honest taka pricing. Eighteen print products — business cards, flyers, banners, posters, brochures, stickers, packaging, wedding cards, books, tees, mugs and calendars — carry a live configurator for size, paper, finish and quantity tiers with ready dates and reviews, beside an itemised price estimator and a four-step order wizard with artwork upload and 40% advance via bKash, Nagad, card or cash. An add-ons shop, 16-area coverage checker, print journal and customer dashboard with orders and saved estimates complete the press.",
+    image: "images/printpoint.jpg",
+    imageAlt: "PrintPoint printing press with fresh printed sheets",
+    url: "https://mdtamimhasan4375-prog.github.io/printpoint/",
+    tags: ["18 print products", "Live price configurator", "Order wizard with artwork upload", "Estimator & add-ons shop"],
+    featured: false
   }
 ];
