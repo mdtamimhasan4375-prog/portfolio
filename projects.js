@@ -2242,5 +2242,17 @@ window.PORTFOLIO_PROJECTS = [
     url: "https://mdtamimhasan4375-prog.github.io/runtogether/",
     tags: ["12 races", "Bib registration", "Results & splits", "Pace calculator"],
     featured: false
+  },
+  {
+    id: "chapterchat",
+    name: "ChapterChat",
+    category: "Community & Social",
+    type: "Book club community",
+    description: "A warm plum, mustard and cream book-club community for Bangladesh with speech-bubble cards and chapter-tab badges. Twelve clubs across Dhaka, Sylhet, Chattogram, Khulna and online read eighteen original Bangla and English titles, with chapter-locked spoiler-safe discussion rooms, next-book voting, author evenings and silent reading parties with RSVP. A 2027 reading challenge with goals, page logging, badges and a leaderboard, a three-step club builder, membership plans with promo checkout and a personal shelf dashboard complete the community.",
+    image: "images/chapterchat.jpg",
+    imageAlt: "ChapterChat members celebrating a finished book in the library",
+    url: "https://mdtamimhasan4375-prog.github.io/chapterchat/",
+    tags: ["12 book clubs", "Spoiler-safe discussions", "Reading challenge", "Next-book voting"],
+    featured: false
   }
 ];
