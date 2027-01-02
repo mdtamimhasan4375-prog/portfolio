@@ -2230,5 +2230,17 @@ window.PORTFOLIO_PROJECTS = [
     url: "https://mdtamimhasan4375-prog.github.io/kickstart/",
     tags: ["12 age-group programs", "8 licensed coaches", "Free trial booking", "Fixtures & league table"],
     featured: false
+  },
+  {
+    id: "runtogether",
+    name: "RunTogether Events",
+    category: "Fitness",
+    type: "Marathon & running events platform",
+    description: "A sunrise coral and ink-navy race-bib style marathon platform for Bangladesh, with dashed route-line motifs, bib-number chips and big condensed numerals. Twelve 2027 races from 5K fun runs to a 50K ultra across Dhaka, Chattogram, Sylhet, Cox's Bazar and beyond carry live search, filters and sorting, beside three-step registration with generated bib numbers, searchable results with split times, training plans with a pace calculator, running clubs with weekly group runs, and a race-gear shop with cart and checkout.",
+    image: "images/runtogether.jpg",
+    imageAlt: "RunTogether Events runners at sunrise",
+    url: "https://mdtamimhasan4375-prog.github.io/runtogether/",
+    tags: ["12 races", "Bib registration", "Results & splits", "Pace calculator"],
+    featured: false
   }
 ];
