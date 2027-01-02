@@ -2266,5 +2266,17 @@ window.PORTFOLIO_PROJECTS = [
     url: "https://mdtamimhasan4375-prog.github.io/peacecenter/",
     tags: ["18 programs", "8 rooms to hire", "Weekly timetable", "Fee assistance"],
     featured: false
+  },
+  {
+    id: "cleanearth",
+    name: "CleanEarth Drive",
+    category: "Community & Social",
+    type: "Environmental cleanup initiative",
+    description: "A volunteer cleanup movement for Bangladesh's beaches, rivers, parks and streets in fresh green and teal, with animated impact counters and a before-and-after shoreline slider. Eighteen upcoming drives carry search, type, area and month filters with sorting, free spot reservation, waitlists and live spots-left bars, beside report-a-spot with community support, team registration, role pledges, donation impact presets with kit add-ons, public impact results with a waste breakdown, and a full local account dashboard with hours and badges.",
+    image: "images/cleanearth.jpg",
+    imageAlt: "CleanEarth Drive volunteers collecting litter together",
+    url: "https://mdtamimhasan4375-prog.github.io/cleanearth/",
+    tags: ["18 cleanup drives", "Report a spot", "Impact results", "Team signup"],
+    featured: false
   }
 ];
