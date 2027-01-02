@@ -2254,5 +2254,17 @@ window.PORTFOLIO_PROJECTS = [
     url: "https://mdtamimhasan4375-prog.github.io/chapterchat/",
     tags: ["12 book clubs", "Spoiler-safe discussions", "Reading challenge", "Next-book voting"],
     featured: false
+  },
+  {
+    id: "peacecenter",
+    name: "PeaceCenter Community",
+    category: "Community & Social",
+    type: "Community center",
+    description: "A warm cream, deep teal and terracotta neighbourhood community centre for Dhaka with arch-shaped photo masks and a live today-at-the-centre card. Eighteen programs for kids, youth, adults and seniors across fitness, arts and education carry search, filters and sorting, beside a weekly timetable with day switcher, eight hireable rooms with a three-step booking and cost calculator, twelve events with RSVP, membership plans with a fee-assistance calculator, volunteer roles and outcome-tied giving.",
+    image: "images/peacecenter.jpg",
+    imageAlt: "PeaceCenter Community neighbours together outdoors",
+    url: "https://mdtamimhasan4375-prog.github.io/peacecenter/",
+    tags: ["18 programs", "8 rooms to hire", "Weekly timetable", "Fee assistance"],
+    featured: false
   }
 ];
