@@ -2218,5 +2218,17 @@ window.PORTFOLIO_PROJECTS = [
     url: "https://mdtamimhasan4375-prog.github.io/alumnicircle/",
     tags: ["24-member directory", "Events & RSVP", "Mentor match quiz", "Scholarship giving"],
     featured: false
+  },
+  {
+    id: "kickstart",
+    name: "KickStart Academy",
+    category: "Fitness",
+    type: "Football academy / sports club",
+    description: "A deep pitch-green and volt-lime football academy for Dhaka with diagonal stripe and pitch-line motifs and scoreboard-style headings. Twelve age-group programs from Minis 4-6 to U18 Elite, girls academy, goalkeeper and futsal squads across five venues carry live search, filters and sorting, beside eight licensed coaches, a weekly training timetable, fixtures, results and league tables. A three-step free-trial booking with birth-year age-group finder, membership plans with sibling-discount calculator and checkout, a kit shop with cart, holiday camps with RSVP and a player dashboard complete the club.",
+    image: "images/kickstart.jpg",
+    imageAlt: "KickStart Academy young players in a match",
+    url: "https://mdtamimhasan4375-prog.github.io/kickstart/",
+    tags: ["12 age-group programs", "8 licensed coaches", "Free trial booking", "Fixtures & league table"],
+    featured: false
   }
 ];
